@@ -239,6 +239,12 @@ def fcol(title, links):
     return f"<div><h2>{E(title)}</h2><ul>{items}</ul></div>"
 
 
+# Efeito "Agentic build" (cursores montando a página na primeira visita do dia).
+# Para tirar o efeito, apague o arquivo agentic-build.html.
+_ab = os.path.join(ROOT, "agentic-build.html")
+AGENTIC = open(_ab, encoding="utf-8").read() if os.path.exists(_ab) else ""
+
+
 def layout(title, body, desc="", path="", og_img="", extra_head=""):
     c = CFG
     canon = (SITE_URL + BASE + path) if SITE_URL else ""
@@ -291,7 +297,7 @@ def layout(title, body, desc="", path="", og_img="", extra_head=""):
   <span class="soc"><a href="{E(c["facebook"])}" target="_blank" rel="noopener" aria-label="Facebook">{ICON["fb"]}</a><a href="{E(c["instagram"])}" target="_blank" rel="noopener" aria-label="Instagram">{ICON["ig"]}</a></span></div></div>
 <a class="wa-float" href="{wa_link}" target="_blank" rel="noopener" aria-label="Contato WhatsApp">{ICON["wa"]}</a>
 <script src="{BASE}assets/app.js" defer></script>
-</body>
+{AGENTIC}</body>
 </html>'''
 
 

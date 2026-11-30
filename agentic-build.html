@@ -1,0 +1,287 @@
+<!-- Agentic build: inicio. Para remover o efeito, apague daqui ate "Agentic build: fim". -->
+<style id="ab-style">
+.ab-layer{position:absolute;left:0;top:0;width:100%;height:0;overflow:hidden;pointer-events:none;z-index:2147483000}
+.ab-c{position:absolute;left:0;top:0;opacity:0;pointer-events:none;will-change:transform;transition:transform .4s cubic-bezier(.5,0,.2,1),opacity .25s}
+.ab-c svg{display:block;width:18px;height:22px;overflow:visible;transform-origin:1px 1px;transition:transform .1s;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35))}
+.ab-c.ab-click svg{transform:scale(.78)}
+.ab-c span{position:absolute;left:13px;top:19px;font:700 10px/1.25 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#000;padding:2px 6px;border-radius:5px;white-space:nowrap;box-shadow:0 1px 2px rgba(0,0,0,.25)}
+.ab-sq{position:absolute;left:0;top:0;box-sizing:border-box;border:1.5px dashed #2ecc71;background:rgba(46,204,113,.08);pointer-events:none}
+.ab-sq i{position:absolute;width:7px;height:7px;box-sizing:border-box;background:#fff;border:1.5px solid #2ecc71}
+.ab-sq i:nth-child(1){left:-4px;top:-4px}.ab-sq i:nth-child(2){right:-4px;top:-4px}.ab-sq i:nth-child(3){left:-4px;bottom:-4px}.ab-sq i:nth-child(4){right:-4px;bottom:-4px}
+[data-ab=wait],[data-ab=queued]{opacity:0!important}
+.ab-flash{outline:2px solid #2ecc71!important;outline-offset:-2px;transition:outline-color .45s}
+.ab-flash.ab-fade{outline-color:transparent!important}
+@media print{[data-ab]{opacity:1!important;clip-path:none!important}.ab-layer{display:none}}
+</style>
+<script id="ab-script">
+(function () {
+  "use strict";
+  var CFG = {
+    // Partes que comecam escondidas e sao "montadas" pelos cursores
+    parts: [
+      ".hd", ".hero", ".st", ".pt", ".tabs", ".card", ".cta", ".ucard", ".hor", ".acomp", ".newsf", ".links", ".pgn",
+      ".crumb", ".imh", ".gal .main", ".thumbs .th", ".specs", ".desc", ".feat", ".imb h2", ".contact",
+      ".filtros", ".count", ".lead", ".wform", ".bancos li", ".map", ".empty",
+      ".ft .fcols > div", ".fbar"
+    ],
+    oncePerDay: true,          // so na primeira visita do dia (por navegador)
+    storageKey: "agenticBuildDia"
+  };
+  var LABELS = ["Modelando", "Fatiando", "Imprimindo", "Pintando", "Lixando", "Colando", "Montando", "Embalando", "Enviando", "Medindo", "Calibrando", "Aquecendo", "Esfriando", "Polindo", "Testando", "Ajustando", "Cortando", "Furando", "Encaixando", "Revisando", "Desenhando", "Escalando", "Girando", "Suportes", "Preenchendo", "Limpando", "Secando", "Conferindo", "Etiquetando", "Fotografando", "Separando", "Nivelando", "Trocando cor"];
+  var COLORS = ["#2ecc71", "#ffffff", "#f0b04a", "#7fd6ff", "#ff8fb1", "#c9a7ff"];
+  var FLY = 400, HOLD = 120, PULL = 550, START = 0.42; // 16% do tamanho = inset de 42% de cada lado
+
+  var force = /[?&]agentic\b/.test(location.search);
+  if (!force) {
+    if (!window.IntersectionObserver || !window.MutationObserver) return;
+    if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent)) return;
+    if (CFG.oncePerDay) {
+      try {
+        var d = new Date(), hoje = d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate();
+        if (localStorage.getItem(CFG.storageKey) === hoje) return;
+        localStorage.setItem(CFG.storageKey, hoje);
+      } catch (e) { return; }
+    }
+  }
+
+  var SEL = CFG.parts.join(",");
+  var sleep = function (ms) { return new Promise(function (r) { setTimeout(r, ms); }); };
+  // cubic-bezier(.5,0,.2,1)
+  function bezier(x1, y1, x2, y2) {
+    function c(a, b, u) { return 3 * a * u * (1 - u) * (1 - u) + 3 * b * u * u * (1 - u) + u * u * u; }
+    return function (t) {
+      if (t <= 0) return 0; if (t >= 1) return 1;
+      var lo = 0, hi = 1, u = t;
+      for (var i = 0; i < 22; i++) { u = (lo + hi) / 2; if (c(x1, x2, u) < t) lo = u; else hi = u; }
+      return c(y1, y2, u);
+    };
+  }
+  var ease = bezier(.5, 0, .2, 1);
+
+  var layer = document.createElement("div");
+  layer.className = "ab-layer";
+  layer.setAttribute("aria-hidden", "true");
+  document.body.appendChild(layer);
+  function fitLayer() {
+    layer.style.height = "0";
+    var h = Math.max(document.documentElement.scrollHeight, document.body.scrollHeight);
+    layer.style.height = h + "px";
+  }
+  function origin() { return layer.getBoundingClientRect(); }
+
+  // Cursores
+  function Cursor(i) {
+    var col = COLORS[i % COLORS.length];
+    var el = document.createElement("div");
+    el.className = "ab-c";
+    el.innerHTML = '<svg viewBox="0 0 18 22"><path d="M1 1 L1 17 L5.2 13.3 L8 19.6 L10.9 18.4 L8.2 12.2 L13.6 12.2 Z" fill="' + col + '" stroke="#000" stroke-width="1.2" stroke-linejoin="round"/></svg><span style="background:' + col + '">' + LABELS[i % LABELS.length] + "</span>";
+    layer.appendChild(el);
+    this.el = el; this.shown = false; this.job = null; this.role = null;
+  }
+  Cursor.prototype.place = function (x, y, anim) {
+    this.el.style.transition = anim ? "" : "none";
+    this.el.style.transform = "translate(" + x.toFixed(1) + "px," + y.toFixed(1) + "px)";
+  };
+  Cursor.prototype.fly = function (x, y) {
+    if (!this.shown) {
+      var o = origin(), left = Math.random() < .5;
+      var sx = left ? -o.left - 60 : -o.left + innerWidth + 20;
+      var sy = -o.top + Math.random() * innerHeight;
+      this.place(sx, sy, false);
+      void this.el.offsetWidth;
+      this.shown = true;
+      this.el.style.opacity = "1";
+    }
+    this.place(x, y, true);
+  };
+  Cursor.prototype.click = function () {
+    var el = this.el;
+    el.classList.add("ab-click");
+    setTimeout(function () { el.classList.remove("ab-click"); }, HOLD);
+  };
+  Cursor.prototype.hide = function () {
+    this.el.style.opacity = "0"; this.shown = false; this.job = null; this.role = null;
+    // sem cursores na tela: a camada volta a altura zero para nao aumentar a pagina
+    setTimeout(function () {
+      if (!cursors.some(function (c) { return c.shown; }) && !layer.querySelector(".ab-sq")) layer.style.height = "0";
+    }, 300);
+  };
+  var cursors = [];
+  for (var i = 0; i < LABELS.length; i++) cursors.push(new Cursor(i));
+
+  // Medidas em coordenadas da pagina (relativas a camada), recortadas por faixas que rolam
+  function scrollAncestors(el) {
+    var out = [];
+    for (var p = el.parentElement; p && p !== document.body && p !== document.documentElement; p = p.parentElement) {
+      var cs = getComputedStyle(p);
+      if ((cs.overflowX !== "visible" && p.scrollWidth > p.clientWidth + 1) || (cs.overflowY !== "visible" && p.scrollHeight > p.clientHeight + 1)) out.push(p);
+    }
+    return out;
+  }
+  function measure(el, anc) {
+    var r = el.getBoundingClientRect();
+    var L = r.left, T = r.top, R = r.right, B = r.bottom;
+    for (var k = 0; k < anc.length; k++) {
+      var a = anc[k].getBoundingClientRect();
+      L = Math.max(L, a.left); T = Math.max(T, a.top); R = Math.min(R, a.right); B = Math.min(B, a.bottom);
+    }
+    if (R - L < 2 || B - T < 2) return null;
+    var o = origin();
+    return { x: L - o.left, y: T - o.top, w: R - L, h: B - T };
+  }
+  function onScreen(el) {
+    var r = el.getBoundingClientRect();
+    return r.width > 0 && r.height > 0 && r.bottom > 0 && r.right > 0 && r.top < innerHeight && r.left < innerWidth;
+  }
+  function inset(r, k) { return { x: r.x + r.w * k, y: r.y + r.h * k, w: r.w * (1 - 2 * k), h: r.h * (1 - 2 * k) }; }
+
+  // Fila de partes visiveis
+  var queue = [], timer = 0;
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) {
+      var el = e.target;
+      if (e.isIntersecting && el.dataset.ab === "wait") { el.dataset.ab = "queued"; queue.push(el); }
+      else if (!e.isIntersecting && el.dataset.ab === "queued") { el.dataset.ab = "wait"; queue.splice(queue.indexOf(el), 1); }
+    });
+    schedule();
+  }, { rootMargin: "0px 0px -6% 0px", threshold: 0 });
+
+  function schedule() { if (!timer) timer = setTimeout(run, 40); }
+
+  function run() {
+    timer = 0;
+    var cand = queue.filter(function (el) {
+      if (!el.isConnected) return false;
+      if (!onScreen(el)) { el.dataset.ab = "wait"; return false; } // continua observada
+      return true;
+    });
+    queue = queue.filter(function (el) { return el.dataset.ab === "queued" && el.isConnected; });
+    if (!cand.length) return;
+    cand.sort(function (a, b) {
+      var ra = a.getBoundingClientRect(), rb = b.getBoundingClientRect();
+      return (ra.top - rb.top) || (ra.left - rb.left);
+    });
+    // livres primeiro, depois os que estao sumindo, depois os ajudantes (podem ser "roubados")
+    var rank = function (c) { return !c.role ? 0 : c.role === "linger" ? 1 : c.role === "helper" ? 2 : 9; };
+    var avail = cursors.filter(function (c) { return rank(c) < 9; }).sort(function (a, b) { return rank(a) - rank(b); });
+    var n = Math.min(cand.length, Math.floor(avail.length / 2));
+    if (!n) return;
+    var jobs = [];
+    for (var k = 0; k < n; k++) jobs.push({ part: cand[k], a: avail.shift(), b: avail.shift(), helpers: [] });
+    var free = avail.filter(function (c) { return !c.role; });
+    free.forEach(function (c, j) { jobs[j % n].helpers.push(c); });
+    jobs.forEach(function (j) { build(j.part, j.a, j.b, j.helpers); });
+  }
+
+  function animate(ms, fn) {
+    return new Promise(function (res) {
+      var t0 = performance.now();
+      (function step(now) {
+        var t = Math.min(1, (now - t0) / ms);
+        fn(ease(t));
+        if (t < 1) requestAnimationFrame(step); else res();
+      })(t0);
+    });
+  }
+
+  function release(c, job, delay) {
+    c.role = "linger";
+    setTimeout(function () { if (c.job === job) c.hide(); schedule(); }, delay);
+  }
+
+  function helperLoop(h, job, part, anc) {
+    (function go() {
+      if (h.job !== job || part.dataset.ab !== "build") return;
+      var r = measure(part, anc);
+      if (!r) return;
+      h.fly(r.x + r.w * (.08 + .84 * Math.random()), r.y + r.h * (.08 + .84 * Math.random()));
+      setTimeout(function () {
+        if (h.job !== job || part.dataset.ab !== "build") return;
+        h.click();
+        setTimeout(go, HOLD + 80 + Math.random() * 260);
+      }, FLY);
+    })();
+  }
+
+  function build(part, a, b, helpers) {
+    var idx = queue.indexOf(part);
+    if (idx >= 0) queue.splice(idx, 1);
+    io.unobserve(part);
+    part.dataset.ab = "build";
+    part.style.clipPath = "inset(50%)";
+    var job = {};
+    a.job = b.job = job; a.role = b.role = "handle";
+    helpers.forEach(function (h) { h.job = job; h.role = "helper"; });
+    fitLayer();
+    var anc = scrollAncestors(part);
+    var r = measure(part, anc);
+
+    function abort() {
+      part.style.clipPath = ""; part.dataset.ab = "wait"; io.observe(part);
+      [a, b].concat(helpers).forEach(function (c) { if (c.job === job) release(c, job, 0); });
+    }
+    if (!r) { abort(); return; }
+
+    var s = inset(r, START);
+    a.fly(s.x, s.y); b.fly(s.x + s.w, s.y + s.h);
+    helpers.forEach(function (h) { helperLoop(h, job, part, anc); });
+
+    sleep(FLY).then(function () {
+      r = measure(part, anc);
+      if (!r || !onScreen(part)) { abort(); return; }
+      var sq = document.createElement("div");
+      sq.className = "ab-sq";
+      sq.innerHTML = "<i></i><i></i><i></i><i></i>";
+      layer.appendChild(sq);
+      var set = function (bx) {
+        sq.style.transform = "translate(" + bx.x.toFixed(1) + "px," + bx.y.toFixed(1) + "px)";
+        sq.style.width = bx.w.toFixed(1) + "px"; sq.style.height = bx.h.toFixed(1) + "px";
+        if (a.job === job) a.place(bx.x, bx.y, false);
+        if (b.job === job) b.place(bx.x + bx.w, bx.y + bx.h, false);
+      };
+      set(inset(r, START));
+      part.style.clipPath = "inset(" + START * 100 + "% round 10px)";
+      a.click(); b.click();
+      return sleep(HOLD).then(function () {
+        return animate(PULL, function (e) {
+          var rr = measure(part, anc) || r; // mede de novo a cada quadro
+          var k = START * (1 - e);
+          set(inset(rr, k));
+          part.style.clipPath = "inset(" + (k * 100).toFixed(2) + "% round 10px)";
+        });
+      }).then(function () {
+        sq.remove();
+        part.style.clipPath = "";
+        part.dataset.ab = "done";
+        part.classList.add("ab-flash");
+        setTimeout(function () { part.classList.add("ab-fade"); }, 250);
+        setTimeout(function () { part.classList.remove("ab-flash", "ab-fade"); }, 750);
+        [a, b].concat(helpers).forEach(function (c) { if (c.job === job) release(c, job, 500 + Math.random() * 400); });
+        schedule();
+      });
+    }).catch(function () {
+      part.style.clipPath = ""; part.dataset.ab = "done";
+    });
+  }
+
+  // Marca as partes (inclusive as criadas depois por JavaScript)
+  function mark(root) {
+    if (!root || root.nodeType !== 1 || root === layer) return;
+    var list = root.matches(SEL) ? [root] : [];
+    list = list.concat(Array.prototype.slice.call(root.querySelectorAll(SEL)));
+    list.forEach(function (el) {
+      if (el.dataset.ab) return;
+      var up = el.parentElement && el.parentElement.closest("[data-ab]");
+      if (up && up.dataset.ab !== "done") return; // ja vai aparecer junto com a parte de fora
+      el.dataset.ab = "wait";
+      io.observe(el);
+    });
+  }
+  mark(document.body);
+  new MutationObserver(function (ms) {
+    ms.forEach(function (m) { m.addedNodes.forEach(mark); });
+  }).observe(document.body, { childList: true, subtree: true });
+})();
+</script>
+<!-- Agentic build: fim -->
