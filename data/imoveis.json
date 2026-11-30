@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30T16:45:39.766Z",
+ "gerado": "2026-11-30T18:43:02.564Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1032,42 +1032,6 @@
    ],
    "corretor": "Telecasa",
    "publicadoEm": "2026-08-27T15:33:36"
-  },
-  {
-   "id": "kenlo-86175118",
-   "codigo": "CA0154",
-   "titulo": "Casa com 2 dormitórios à venda, 65 m² por R$ 265.000,00 - Conjunto Manoel Mendes - Uberaba/MG",
-   "pretensao": "Venda",
-   "tipo": "Casa",
-   "valorVenda": 265000,
-   "areaUtil": 65,
-   "areaTotal": 200,
-   "quartos": 2,
-   "banheiros": 1,
-   "vagas": 3,
-   "descricao": "2 quartos1 banheiros Sala CozinhaÁrea de serviço Garagem para 1 carro coberto e 2 descobertos  De 65m² área construída 200m² terraValor $$$265.000",
-   "caracteristicas": "Lavanderia",
-   "bairro": "Conjunto Manoel Mendes",
-   "cidade": "Uberaba",
-   "aceitaNegociacao": false,
-   "destaque": true,
-   "fotos": [
-    "https://lh3.googleusercontent.com/EKPQXQD50naK4MjsStThgU3JJOpvJH0ABjMsX9I4hYCkRQ9KiJQrknyBo7PAw1vEofw2F-BV-b3WSFvb3pGZ3gk084JlEA8-fCL2klM3SZjdkofR=w1920-h1080",
-    "https://lh3.googleusercontent.com/0nmQoyfssp755KH3ERGaU86BCPMOLnMjOWLu-sxNwW4q0LtL2O6pquAFApa8d5_MrxL3aalR5rlfcmgbOELkOX4IbOfHCzjsjxo58CUpPo7-Bw=w1920-h1080",
-    "https://lh3.googleusercontent.com/NohoVJF3t3buq0nV47NjS6E3UJb2ZqqRv7dk7XOZsst2wzkZb9gKVbm9fhtfON09t2pVc1LWrRyLBnqo17h_q6zZGtXa5WmwIFTu1Ne5pqhTI5I=w1920-h1080",
-    "https://lh3.googleusercontent.com/mts6olRqHeySO-7SwviOm83eziYvvb4tow_zW2AocYgATmUkGIKuRQlkm06yFVOMmxx3rpHLBQctYOawXIwIBfKnCxEdPZJsb9l8M_RlQZtotEFa=w1920-h1080",
-    "https://lh3.googleusercontent.com/XftZgi_7I5wwdneA2f_bciHjEh5_JYKOkXnpijwBZ35QaaN6NzcJGTFi3mxOaHUK9u36Bf_Nd-kVc-r8xNsTzahsXWVOJXIA534wBljUi7a58Q=w1920-h1080",
-    "https://lh3.googleusercontent.com/gpIzJvLlWh7OGlBltmzjneXSYhJVR9jywc9vUym3O-5W9d0jACP8zOhCUD9uCw_Ze66zM4WPo9y_GmxPKr4wYmGuUAylV8ZzWdmNk0blE_buWiE=w1920-h1080",
-    "https://lh3.googleusercontent.com/-I6EnrAR2SrnkdXprVn__sHROs815BIdlAyTvIj_noyXtB4McL7XHJBI5Nt5tHHxuYRgXVMwlanXW_XH-xwzxjrG5Tb6ta5NCiFyDAKowr5461M=w1920-h1080",
-    "https://lh3.googleusercontent.com/oVPNnXuAAmvvkocPVHuRswdTjnRTVG5tWqGLGloUtuIA9HA6Op__QxXyhVoncVqknoqdjBPjHK3e4GaAmBFRRvtz9xnOMt3y22on6if748DhWCk=w1920-h1080",
-    "https://lh3.googleusercontent.com/GQhyeF0uFia1jcjEVZSabYIB2uhCvrX9a4Z5GG9q9hvIVSVRjlqYHBV3IjUxvBCQgI1AWpv5HfJN3yMTx066eN_lted6MdPj4qd0svrrCtPpOA=w1920-h1080",
-    "https://lh3.googleusercontent.com/GQhyeF0uFia1jcjEVZSabYIB2uhCvrX9a4Z5GG9q9hvIVSVRjlqYHBV3IjUxvBCQgI1AWpv5HfJN3yMTx066eN_lted6MdPj4qd0svrrCtPpOA=w1920-h1080",
-    "https://lh3.googleusercontent.com/Sy1oeyueEWkkIfHS7srYhvVF-xeOp5CWY6_HZBLO-gxBhuMwFuarCjDbbLKii206fhYiyNmYv_katJlq9XYQUzvO4PC8ka3dEtWRQO2n9JNGi1c=w1920-h1080",
-    "https://lh3.googleusercontent.com/2xEI6kZ0-57cI5LXCTd0TLRb3Jdsez73dKc1T6mFl5BmeS4mWSOG3fJdw0Uj9oivYKtbWGDsJvJ6YxfBhDsEi9Z3wukpA8GXKDQ2C7TPaYKzB_c=w1920-h1080",
-    "https://lh3.googleusercontent.com/Ojj9_aPstflkfTZqmkaRAjcOhmT5cmkGhSte33Zd__Kk7Djbw2JwZFJ5H0_1AaIlILSPEoQAV9JY-nPgW1HbjXceD6RHyugUJNkeuYJlDS4OlQ=w1920-h1080"
-   ],
-   "corretor": "Telecasa",
-   "publicadoEm": "2026-08-27T14:36:57"
   },
   {
    "id": "kenlo-84233661",
