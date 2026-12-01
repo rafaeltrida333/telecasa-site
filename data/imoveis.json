@@ -1,7 +1,36 @@
 {
- "gerado": "2026-12-01T19:52:46.995Z",
+ "gerado": "2026-12-01T20:37:05.662Z",
  "substituiKenlo": true,
  "imoveis": [
+  {
+   "id": "crm-2v1eitg3aidm636",
+   "codigo": "CA0165",
+   "titulo": "Casa à venda, 125 m² - Jardim Maria Alice",
+   "pretensao": "Venda",
+   "tipo": "Casa",
+   "valorVenda": 450000,
+   "areaUtil": 125,
+   "areaTotal": 262,
+   "descricao": "Casa com 02 quartos, sala, cozinha e banheiro e com uma belíssima área de lazer ao fundo, com piscina, banheiro, churrasqueira e uma bela varanda. Garagem coberta para 03 carros, casa com cerca elétrica, concertina, câmeras de segurança e sistema de monitoramento 24 horas.\r\nCasa muito bem acabada com planejados e acabamentos de primeira qualidade.",
+   "caracteristicas": "Churrasqueira, Piscina, Banheiro, Cozinha",
+   "bairro": "Jardim Maria Alice",
+   "cidade": "Uberaba",
+   "aceitaNegociacao": false,
+   "destaque": false,
+   "fotos": [
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_",
+    "2v1eitg3aidm636_mg_uberaba_jardim_maria_alice_rua_manoel_de_oliveira_leite_casa_"
+   ],
+   "corretor": "Telecasa",
+   "publicadoEm": "2026-12-01T20:37:02"
+  },
   {
    "id": "crm-v5qh5k49k0u7ym6",
    "codigo": "CA0164",
