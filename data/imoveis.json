@@ -1,7 +1,35 @@
 {
- "gerado": "2026-12-01T13:54:30.622Z",
+ "gerado": "2026-12-01T19:52:26.973Z",
  "substituiKenlo": true,
  "imoveis": [
+  {
+   "id": "crm-v5qh5k49k0u7ym6",
+   "codigo": "CA0164",
+   "titulo": "Casa à venda, 90 m² - Boa Vista",
+   "pretensao": "Venda",
+   "tipo": "Casa",
+   "valorVenda": 275000,
+   "areaUtil": 90,
+   "areaTotal": 300,
+   "descricao": "Casa com 4 dormitórios 2 banheiros à venda por R$ 275.000 - Boa Vista - Uberaba/MG",
+   "bairro": "Boa Vista",
+   "cidade": "Uberaba",
+   "aceitaNegociacao": false,
+   "destaque": false,
+   "fotos": [
+    "v5qh5k49k0u7ym6_1uaiyclzem7_3yi3s7tu4m",
+    "v5qh5k49k0u7ym6_238phzvcc1s_fybi0vvnno",
+    "v5qh5k49k0u7ym6_3ar1a8kxyd3_9ld5pk7ttq",
+    "v5qh5k49k0u7ym6_4xxdnooz1e3_nxdmxrert8",
+    "v5qh5k49k0u7ym6_5b2359nngy8_ljpicw996q",
+    "v5qh5k49k0u7ym6_6l3un8ps6fy_gbv0yu2qeb",
+    "v5qh5k49k0u7ym6_7uhcqrlhyfn_wianvhj6ew",
+    "v5qh5k49k0u7ym6_88z19vzp10a_lb8b663096",
+    "v5qh5k49k0u7ym6_940jcwma1tk_1bwtkk6c94"
+   ],
+   "corretor": "Telecasa",
+   "publicadoEm": "2026-12-01T19:52:15"
+  },
   {
    "id": "crm-fv476816u9y7na2",
    "codigo": "CA0163",
