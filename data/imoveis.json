@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-03T18:31:24.896Z",
+ "gerado": "2026-12-03T18:31:30.957Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2100,10 +2100,9 @@
    "id": "kenlo-84232837",
    "codigo": "CA0141",
    "titulo": "Casa com 3 dormitórios à venda por R$ 750.000 - Olinda - Uberaba/MG",
-   "pretensao": "Venda e aluguel",
+   "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 750000,
-   "valorAluguel": 4200,
    "quartos": 3,
    "suites": 1,
    "banheiros": 3,
