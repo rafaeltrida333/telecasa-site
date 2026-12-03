@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-01T20:37:10.850Z",
+ "gerado": "2026-12-03T18:31:24.896Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -857,10 +857,9 @@
    "id": "kenlo-86176680",
    "codigo": "AP0097",
    "titulo": "Apartamento com 2 dormitórios - venda por R$ 180.000,00 ou aluguel por R$ 1.600,00/mês - Santa Maria - Uberaba/MG",
-   "pretensao": "Venda e aluguel",
+   "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 180000,
-   "valorAluguel": 1600,
    "areaTotal": 44.4,
    "quartos": 2,
    "banheiros": 1,
