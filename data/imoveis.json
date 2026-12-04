@@ -1,7 +1,37 @@
 {
- "gerado": "2026-12-04T14:37:44.289Z",
+ "gerado": "2026-12-04T15:55:05.330Z",
  "substituiKenlo": true,
  "imoveis": [
+  {
+   "id": "crm-4c4isn5ihqezh2g",
+   "codigo": "CA0167",
+   "titulo": "Casa para alugar, 250 m² - Boa Vista",
+   "pretensao": "Aluguel",
+   "tipo": "Casa",
+   "valorAluguel": 8500,
+   "condominio": 760,
+   "areaUtil": 250,
+   "areaTotal": 360,
+   "descricao": "Residência de Alto Padrão no Condomínio Cyrella 1 – 250 m²\r\nValor já inclui condomínio e IPTU!\r\n\r\nDestaques da casa:\r\n\r\nÁrea construída: 250 m²;\r\n\r\n4 quartos (com armários) e 3 banheiros;\r\n\r\nConforto e praticidade: Ar-condicionado, cozinha com armários, área de serviço e varanda;\r\n\r\nGaragem: Espaço para 5 ou mais carros.\r\n\r\nO condomínio oferece:\r\n\r\nPortaria e segurança 24h em área totalmente murada;\r\n\r\nPiscina e academia para toda a família.",
+   "caracteristicas": "Banheiro, Closet, Cozinha, Dormitórios",
+   "bairro": "Boa Vista",
+   "cidade": "Uberaba",
+   "aceitaNegociacao": false,
+   "empreendimento": "Cyrella 1",
+   "destaque": false,
+   "fotos": [
+    "4c4isn5ihqezh2g_untitled_2ip42rvs1z",
+    "4c4isn5ihqezh2g_586674587496937_1_quwp93g5qp",
+    "4c4isn5ihqezh2g_601668822570125_1_wf43uq8ko0",
+    "4c4isn5ihqezh2g_616628588381524_1_l8iraneo0v",
+    "4c4isn5ihqezh2g_625629104538700_bm443g2ryt",
+    "4c4isn5ihqezh2g_637625469540289_1_6e32647tls",
+    "4c4isn5ihqezh2g_651698464539564_1_iyfm4q3yhq",
+    "4c4isn5ihqezh2g_597625340712110_1_qee04japa1"
+   ],
+   "corretor": "Telecasa",
+   "publicadoEm": "2026-12-04T15:54:58"
+  },
   {
    "id": "crm-3y9l6w6oh2f5dyw",
    "codigo": "CA0166",
