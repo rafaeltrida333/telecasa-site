@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T20:09:04.551Z",
+ "gerado": "2026-12-07T20:13:05.934Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1562,16 +1562,18 @@
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 240000,
+   "condominio": 419,
+   "areaUtil": 42,
    "areaTotal": 46,
    "quartos": 2,
    "banheiros": 1,
    "vagas": 1,
    "descricao": "Vende apto 303 no segundo andar, Torre 3, bloco D,    Churrasqueira, academia, salão de festa, piscina, car wash, portaria 24hrs.Valor: 250.000,00  Condominio: 450,00",
-   "caracteristicas": "Churrasqueira, Copa, Armários na cozinha, Portão eletrônico",
+   "caracteristicas": "Portão eletrônico, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Cozinha, Copa, Armários na cozinha",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
-   "andar": 2,
+   "andar": "2",
    "empreendimento": "Jardim do Lago",
    "destaque": false,
    "fotos": [
