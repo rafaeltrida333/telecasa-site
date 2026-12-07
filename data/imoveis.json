@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T18:05:55.397Z",
+ "gerado": "2026-12-07T18:26:02.825Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2071,9 +2071,9 @@
    "id": "kenlo-84397236",
    "codigo": "CA0144",
    "titulo": "Casa com 2 dormitórios à venda, 55 m² por R$ 260.000 - Ilha Bella - Uberaba/MG",
-   "pretensao": "Venda",
+   "pretensao": "Aluguel",
    "tipo": "Casa",
-   "valorVenda": 260000,
+   "valorAluguel": 1200,
    "areaUtil": 55,
    "areaTotal": 200,
    "quartos": 2,
