@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T20:40:55.366Z",
+ "gerado": "2026-12-07T20:41:50.801Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2071,10 +2071,9 @@
    "id": "kenlo-84518740",
    "codigo": "CA0147",
    "titulo": "Casa com 3 dormitórios, 250 m² - venda por R$ 900.000,00 ou aluguel por R$ 5.800,00/mês - Jardim São Bento - Uberaba/MG",
-   "pretensao": "Venda e aluguel",
+   "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 900000,
-   "valorAluguel": 5800,
    "areaUtil": 250,
    "areaTotal": 336,
    "quartos": 3,
