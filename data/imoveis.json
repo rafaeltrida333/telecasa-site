@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07T20:39:26.037Z",
+ "gerado": "2026-12-07T20:39:42.352Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -891,7 +891,7 @@
    "bairro": "Loteamento Reserva Ushuaia",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
-   "andar": 2,
+   "andar": "2",
    "empreendimento": "Park Andino",
    "destaque": true,
    "fotos": [
