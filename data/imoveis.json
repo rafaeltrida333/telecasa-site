@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:30:07.652Z",
+ "gerado": "2026-12-08T17:32:01.680Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -351,12 +351,16 @@
   {
    "id": "crm-ekwehsa6zq98jth",
    "codigo": "AP0110",
-   "titulo": "Apartamento à venda, 130 m² - Vila Maria Helena",
+   "titulo": "Apartamento a venda Vila Maria Helena - 3 Quartos sendo 1 suite.",
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 490000,
    "condominio": 270,
+   "iptu": 0,
    "areaUtil": 130,
+   "quartos": 3,
+   "suites": 1,
+   "banheiros": 2,
    "vagas": 2,
    "descricao": "Apartamento \r\nVila Maria Helena\r\n2º andar\r\n3 Quartos, sendo 1 suíte\r\nTodos com armarios de madeira\r\nSala, Copa, Cozinha, Area de serviço e Varanda\r\n2 vagas na garagem + 1 comodo de dispensa na garagem. \r\nPiso todo em sinteco\r\nArea util 130m²\r\nArea total com garagem e dispensa 160m²\r\nDá financiamento, proprietário morando nele ainda.",
    "caracteristicas": "Depósito, Elevador, Interfone, Banheiro, Cozinha, Dormitórios",
