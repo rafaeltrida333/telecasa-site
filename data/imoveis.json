@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:23:02.689Z",
+ "gerado": "2026-12-08T18:23:33.883Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1072,11 +1072,13 @@
    "tipo": "Casa",
    "valorVenda": 2800000,
    "valorAluguel": 12000,
+   "iptu": 0,
    "areaUtil": 223.88,
    "areaTotal": 416,
    "quartos": 3,
    "suites": 3,
    "banheiros": 3,
+   "vagas": 4,
    "descricao": "CASA DAMHA 2Aluguel ou VendaR$ 2.800.000,00 - VendaR$ 12.000,00 -  Aluguel (incluso energia) Area Construida: 223.88m²Terreno: 416m²  -3 SUÍTES C PLANEJADOS E AR CONDICIONADO-SALA PRINCIPAL PÉ DIREITO DUPLO-SALA DE TV-COZINHA PLANEJADA-ÁREA GOURMET COM BLINDEX-JACUZZI -LAVANDERIA-ÁGUA QUENTE EM TODAS TORNEIRAS-PORTAS E PORTAIS TODAS JATOBÁ-55 PLACAS ENERGIA SOLARESTUDA TROCA COM OUTRO TERRENO OU CARRO",
    "caracteristicas": "Piscina, Churrasqueira, Varanda gourmet, Lavabo, Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Closet, Armário na sala, Armário na área de serviço, Piso porcelanato, Ar-condicionado, Aquecimento solar, Hidromassagem, Escritório, Condomínio fechado",
    "bairro": "Damha Residencial Uberaba II",
