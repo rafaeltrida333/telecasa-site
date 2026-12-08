@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T19:35:06.708Z",
+ "gerado": "2026-12-08T19:55:29.095Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1452,11 +1452,18 @@
    "pretensao": "Venda",
    "tipo": "Chácara",
    "valorVenda": 150000,
+   "iptu": 0,
    "areaTotal": 1000,
+   "quartos": 0,
+   "suites": 0,
+   "banheiros": 0,
+   "vagas": 0,
    "descricao": "CHÁCARA MORAA DO VERDE, 1.000 METROS, MURADA, COM PORTÃO SOCIAL E GARAGEM, SRNSD 500 MTS DO ASFALTO. ÓTIMO ACESSO. EXCELENTE LOCALIZAÇÃO.  JÁ POSSUI PADRÃO 220 DA CEMIG",
    "bairro": "Jardim Belo Horizonte",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "0",
+   "empreendimento": "Mirada do verde",
    "destaque": false,
    "fotos": [
     "https://lh3.googleusercontent.com/ZBrkIqgcBegTfFGGB_z_7VUCk8jxMF9zQcqUOJ0OpnHwRNhNzfYveSWD2LOryapdhuJrzrYqLsJ0ky8WPPQx7fGbpf2NjsdOVLGP8dProzA0i3Y=w1920-h1080",
