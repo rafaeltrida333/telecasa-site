@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:38:01.376Z",
+ "gerado": "2026-12-08T17:39:40.511Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1618,12 +1618,15 @@
    "tipo": "Apartamento",
    "valorAluguel": 1100,
    "condominio": 450,
+   "iptu": 0,
    "areaUtil": 42,
    "areaTotal": 42,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
-   "descricao": "Apartamento novo / não morou ninguém 2 quartos 1 banheiro COM BOXSalaCozinha com COOKTOP",
-   "caracteristicas": "Piscina, Churrasqueira, Área de serviço, Armários na cozinha, Armários no banheiro, Armário na área de serviço, Jardim de inverno, Solário, Quadra poliesportiva",
+   "vagas": 1,
+   "descricao": "Um apartamento para alugar no bairro Jardim do Lago, em Uberaba, com as informações abaixo. São 42 m² de área construída em um terreno de 42 m². Tem 2 quartos, 1 banheiro e 1 vaga de garagem. Lazer com academia, churrasqueira, piscina, playground e quadra poliesportiva. Também tem interfone. Fica no condomínio Vitta Jardim do Lago. Aluguel de R$ 1.100,00 por mês. Condomínio de R$ 450,00. Imóvel desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
+   "caracteristicas": "Interfone, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Área de serviço, Armários na cozinha, Armários no banheiro, Armário na área de serviço, Jardim de inverno, Solário",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
