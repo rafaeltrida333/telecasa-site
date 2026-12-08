@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:05:53.913Z",
+ "gerado": "2026-12-08T18:07:52.613Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -552,17 +552,18 @@
   {
    "id": "crm-dkquwncnlnh2uje",
    "codigo": "AP0107",
-   "titulo": "Apartamento com 3 quartos para alugar, 70 m² - VILA CELESTE",
+   "titulo": "Apartamento para alugar, bairro Vila Celeste, 70 m² de área útil. Com 3 quartos (sendo 1 suíte)",
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 1500,
    "condominio": 250,
+   "iptu": 0,
    "areaUtil": 70,
    "quartos": 3,
    "suites": 1,
    "banheiros": 3,
    "vagas": 2,
-   "descricao": "APTO 03 QUARTOS, SENDO UMA SUITE. SALA AMPLA, SACADA, BANHEIRO SOCIAL, COZINHA, ÁREA DE SERVIÇOS, BANHEIRO. ARMÁRIOS NOS QUARTOS, BANHEIRO E COZINHA. GARAGEM 2 CARROS.",
+   "descricao": "Conheça este apartamento para alugar, localizado no bairro Vila Celeste, em Uberaba. São 70 m² de área útil. Conta com 3 quartos (sendo 1 suíte), 3 banheiros e 2 vagas de garagem. Conta ainda com interfone e portão eletrônico. Armários em: banheiro, cozinha e dormitórios. Aluguel de R$ 1.500,00 por mês. Condomínio de R$ 250,00. O imóvel está desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente.",
    "caracteristicas": "Interfone, Portão eletrônico, Banheiro, Cozinha, Dormitórios",
    "bairro": "VILA CELESTE",
    "cidade": "UBERABA",
