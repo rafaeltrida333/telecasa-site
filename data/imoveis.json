@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:58:28.148Z",
+ "gerado": "2026-12-08T18:58:53.679Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1048,7 +1048,9 @@
    "areaUtil": 293,
    "areaTotal": 410,
    "quartos": 4,
+   "suites": 0,
    "banheiros": 3,
+   "vagas": 0,
    "descricao": "Conheça esta casa à venda e para locação, localizada no bairro Centro, em Uberaba. São 293 m² de área construída em um terreno de 410 m². Tem 4 quartos e 3 banheiros. Valor de venda de R$ 450.000,00 e aluguel de R$ 2.600,00 por mês. Aceita financiamento. Imóvel desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
    "caracteristicas": "Copa, Armários na cozinha, Armários no banheiro",
    "bairro": "Centro",
