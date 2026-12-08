@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:16:26.048Z",
+ "gerado": "2026-12-08T17:17:24.293Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -267,10 +267,11 @@
   {
    "id": "crm-40csyqyj7rz3q5w",
    "codigo": "AP0112",
-   "titulo": "Apartamento a venda 03 quartos (sendo 01 suíte) - Em frente ao Piscinão",
+   "titulo": "Apartamento a venda - 03 quartos (sendo 01 suíte) Em frente ao Piscinão",
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 560000,
+   "condominio": 0,
    "iptu": 0,
    "areaUtil": 72,
    "quartos": 3,
