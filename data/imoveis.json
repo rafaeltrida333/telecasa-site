@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:55:13.405Z",
+ "gerado": "2026-12-08T18:56:51.755Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -828,12 +828,15 @@
    "tipo": "Apartamento",
    "valorVenda": 250000,
    "valorAluguel": 1500,
+   "iptu": 0,
+   "areaUtil": 76,
    "areaTotal": 76.5,
    "quartos": 3,
    "suites": 1,
    "banheiros": 2,
-   "descricao": "Apartamento térreo, 76,5m², com 3 quartos, sendo uma suite, banheiro social, sala, cozinha, lavanderia. 1 vaga de garagem. Aluguel 1.500 cond. 200,00Venda 250.000",
-   "caracteristicas": "Lavanderia, Armários na cozinha, Armários no banheiro, Armários nos quartos, Portão eletrônico",
+   "vagas": 2,
+   "descricao": "Ótima opção de apartamento à venda e para locação no bairro Santa Maria, em Uberaba. A área total é de 76,5 m². São 3 quartos (sendo 1 suíte) e 2 banheiros. Fica no Edificio Anápolis. Valor de venda de R$ 250.000,00 e aluguel de R$ 1.500,00 por mês. Aceita financiamento. O imóvel está desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
+   "caracteristicas": "Banheiro, Cozinha, Dormitórios, Lavanderia, Armários na cozinha, Armários no banheiro, Armários nos quartos, Portão eletrônico",
    "bairro": "Santa Maria",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
