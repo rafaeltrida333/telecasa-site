@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:55:15.344Z",
+ "gerado": "2026-12-08T18:03:51.585Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -103,13 +103,18 @@
   {
    "id": "crm-4c4isn5ihqezh2g",
    "codigo": "CA0167",
-   "titulo": "Casa para alugar, 250 m² - Cyrella 1",
+   "titulo": "Casa para alugar  - Condominio Cyrella 1",
    "pretensao": "Aluguel",
    "tipo": "Casa",
    "valorAluguel": 8500,
    "condominio": 760,
+   "iptu": 0,
    "areaUtil": 250,
    "areaTotal": 360,
+   "quartos": 3,
+   "suites": 1,
+   "banheiros": 2,
+   "vagas": 4,
    "descricao": "Residência de Alto Padrão no Condomínio Cyrella 1 – 250 m²\r\nValor já inclui condomínio e IPTU!\r\n\r\nDestaques da casa:\r\n\r\nÁrea construída: 250 m²;\r\n\r\n4 quartos (com armários) e 3 banheiros;\r\n\r\nConforto e praticidade: Ar-condicionado, cozinha com armários, área de serviço e varanda;\r\n\r\nGaragem: Espaço para 5 ou mais carros.\r\n\r\nO condomínio oferece:\r\n\r\nPortaria e segurança 24h em área totalmente murada;\r\n\r\nPiscina e academia para toda a família.",
    "caracteristicas": "Banheiro, Closet, Cozinha, Dormitórios",
    "bairro": "Cyrella 1",
