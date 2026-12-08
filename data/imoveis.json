@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:16:31.503Z",
+ "gerado": "2026-12-08T18:18:25.471Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -529,22 +529,24 @@
   {
    "id": "crm-532w3xovcowk93y",
    "codigo": "AP0108",
-   "titulo": "Apartamento com 3 quartos à venda, 86 m² - SÃO SEBASTIÃO",
+   "titulo": "apartamento à venda no bairro São Sebastião, em Uberaba, com as informações abaixo. São 86 m² de área útil. São 3 quartos (sendo 1 suíte)",
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 600000,
    "condominio": 650,
+   "iptu": 0,
    "areaUtil": 86,
    "quartos": 3,
    "suites": 1,
    "banheiros": 2,
-   "descricao": "Apartamento com 3 quartos, sendo uma suite com ar-condicionado, banheiro social, cozinha com planejados com area de serviço separada,sala e sacada com area gourmet.",
+   "descricao": "Um apartamento à venda no bairro São Sebastião, em Uberaba, com as informações abaixo. São 86 m² de área útil. São 3 quartos (sendo 1 suíte) e 2 banheiros. Valor de venda de R$ 600.000,00. Condomínio de R$ 650,00. Aceita financiamento. O imóvel está desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
    "bairro": "SÃO SEBASTIÃO",
    "cidade": "UBERABA",
    "aceitaNegociacao": false,
    "andar": "4º",
    "destaque": false,
    "fotos": [
+    "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_1gj7hvqwhf_44",
     "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_mawwj42d2s_48",
     "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_p71w8jxufx_473",
     "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_nzo8uv4r0s_472",
@@ -558,8 +560,7 @@
     "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_khvtdye5kw_451",
     "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_hbq38i6w35_45",
     "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_6udm403kec_442",
-    "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_9k10rs37kh_441",
-    "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_1gj7hvqwhf_44"
+    "532w3xovcowk93y_whats_app_image_2026_11_17_at_16_38_9k10rs37kh_441"
    ],
    "corretor": "Telecasa",
    "publicadoEm": "2026-11-23T20:27:43"
