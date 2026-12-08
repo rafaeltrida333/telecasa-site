@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T19:00:08.678Z",
+ "gerado": "2026-12-08T19:00:43.131Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -613,9 +613,12 @@
    "pretensao": "Aluguel",
    "tipo": "Casa",
    "valorAluguel": 1300,
+   "condominio": 0,
    "iptu": 216,
    "areaUtil": 55,
+   "areaTotal": 200,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 2,
    "descricao": "Casa para alugar no bairro Nossa Senhora da Abadia, em Uberaba. São 55 m² de área construída. São 2 quartos, 1 banheiro e 2 vagas de garagem. Aluguel de R$ 1.300,00 por mês. IPTU de R$ 216,00. Imóvel desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
