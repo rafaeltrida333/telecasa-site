@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T11:19:02.420Z",
+ "gerado": "2026-12-08T11:25:52.184Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -65,7 +65,7 @@
    "banheiros": 1,
    "vagas": 1,
    "descricao": "APTO. 2 QUARTOS, SALA, COZINA, BANHEIRO.\r\n3º ANDAR. CONDOMINIO COM ÁREA DE LAZER COM ACADEMIA/PISCINA/PARQUE INFANTIL E CHURRASQUEIRA.\r\nBAIRRO RESIDENCIAL PALMEIRAS",
-   "caracteristicas": "Vaga de carro elétrico, Academia, Churrasqueira, Piscina, Playground, Varanda gourmet",
+   "caracteristicas": "Churrasqueira, Piscina, Playground",
    "bairro": "RESIDENCIAL PALMEIRAS",
    "cidade": "UBERABA",
    "aceitaNegociacao": false,
