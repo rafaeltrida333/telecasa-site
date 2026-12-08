@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:18:25.471Z",
+ "gerado": "2026-12-08T18:19:53.660Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -539,7 +539,9 @@
    "quartos": 3,
    "suites": 1,
    "banheiros": 2,
+   "vagas": 2,
    "descricao": "Um apartamento à venda no bairro São Sebastião, em Uberaba, com as informações abaixo. São 86 m² de área útil. São 3 quartos (sendo 1 suíte) e 2 banheiros. Valor de venda de R$ 600.000,00. Condomínio de R$ 650,00. Aceita financiamento. O imóvel está desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
+   "caracteristicas": "Churrasqueira, Área de serviço, Cozinha",
    "bairro": "SÃO SEBASTIÃO",
    "cidade": "UBERABA",
    "aceitaNegociacao": false,
