@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:24:28.564Z",
+ "gerado": "2026-12-08T17:30:07.652Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -392,7 +392,7 @@
   {
    "id": "crm-ao1n4sck34snhmk",
    "codigo": "AP0109",
-   "titulo": "Apartamento com 2 quartos para alugar, 42 m² - Jardim do Lago",
+   "titulo": "Apartamento para alugar 2 quartos no Jardim do Lago",
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 1290,
@@ -403,7 +403,8 @@
    "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "caracteristicas": "Interfone, Churrasqueira, Piscina, Playground, Quadra poliesportiva",
+   "descricao": "Apartamento para alugar no bairro Jardim do Lago, em Uberaba. São 42 m² de área útil. Tem 2 quartos, 1 banheiro e 1 vaga de garagem. Na parte de lazer, há churrasqueira, piscina, playground e quadra poliesportiva. Também tem interfone. Fica no condomínio Reserva do Lago. Aluguel de R$ 1.290,00 por mês. Condomínio de R$ 419,00. Imóvel desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
+   "caracteristicas": "Interfone, Portão eletrônico, Churrasqueira, Piscina, Playground, Quadra poliesportiva",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
