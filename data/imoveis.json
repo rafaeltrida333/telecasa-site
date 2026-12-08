@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:23:08.168Z",
+ "gerado": "2026-12-08T17:23:19.772Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -305,7 +305,7 @@
   {
    "id": "crm-kpzf8af6eitwh7h",
    "codigo": "AP0111",
-   "titulo": "Apartamento para alugar 3 quartos sendo 1 suíte",
+   "titulo": "Apartamento para alugar - 3 Quartos sendo 1 suíte",
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 2800,
@@ -314,14 +314,14 @@
    "areaUtil": 80,
    "quartos": 3,
    "suites": 1,
-   "banheiros": 3,
+   "banheiros": 2,
    "vagas": 2,
-   "descricao": "Apartamento no Residencial Lauro Fontoura \r\n\r\nÓtima localização \r\nSegundo andar \r\n3/4 sendo uma suíte \r\n3 banheiros \r\nSala de dois ambientes \r\nSacada com pia e churrasqueira \r\nCozinha e área de serviço \r\nArmário embutido em todos os cômodos \r\nTubulação para ar condicionado \r\nTela de proteção nas janelas e sacada \r\nPiscina aquecida \r\nSalão de festa \r\nAcademia \r\nPortaria 24 h \r\n2 vagas de garagem \r\nCondomínio no valor de R$ 656,00 incluso água e gás",
+   "descricao": "Apartamento no Residencial Lauro Fontoura \r\n\r\nÓtima localização \r\nSegundo andar \r\n3/4 sendo uma suíte \r\nSala de dois ambientes \r\nSacada com pia e churrasqueira \r\nCozinha e área de serviço \r\nArmário embutido em todos os cômodos \r\nTubulação para ar condicionado \r\nTela de proteção nas janelas e sacada \r\nPiscina aquecida \r\nSalão de festa \r\nAcademia \r\nPortaria 24 h \r\n2 vagas de garagem \r\nCondomínio no valor de R$ 656,00 incluso água e gás",
+   "caracteristicas": "Churrasqueira, Piscina, Área de serviço",
    "bairro": "STA MARIA",
    "cidade": "UBERABA",
    "aceitaNegociacao": false,
    "andar": "SEGUNDO ANDAR",
-   "empreendimento": "Condomínio Desembargador Lauro Fontoura",
    "destaque": false,
    "fotos": [
     "kpzf8af6eitwh7h_whats_app_image_2026_11_25_at_15_13_vuckl9gtau_1710",
