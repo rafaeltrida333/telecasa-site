@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:15:18.856Z",
+ "gerado": "2026-12-08T18:16:31.503Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -473,6 +473,7 @@
    "condominio": 1600,
    "iptu": 132.56,
    "areaUtil": 194,
+   "areaTotal": 3,
    "quartos": 3,
    "suites": 1,
    "banheiros": 4,
