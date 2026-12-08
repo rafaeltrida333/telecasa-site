@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T12:42:41.502Z",
+ "gerado": "2026-12-08T17:13:58.818Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -56,15 +56,18 @@
   {
    "id": "crm-6s3wyr1bzheyhqb",
    "codigo": "AP0113",
-   "titulo": "Apartamento com 2 quartos para alugar, 42 m² - RESIDENCIAL PALMEIRAS",
+   "titulo": "Apartamento 2 Quartos com Lazer Completo no Residencial Palmeiras",
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 1300,
+   "condominio": 420,
+   "iptu": 0,
    "areaUtil": 42,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "descricao": "APTO. 2 QUARTOS, SALA, COZINA, BANHEIRO.\r\n3º ANDAR. CONDOMINIO COM ÁREA DE LAZER COM ACADEMIA/PISCINA/PARQUE INFANTIL E CHURRASQUEIRA.\r\nBAIRRO RESIDENCIAL PALMEIRAS",
+   "descricao": "Excelente apartamento de 2 quartos no 3º andar, localizado no bairro Residencial Palmeiras. O imóvel conta com sala bem iluminada, cozinha funcional e banheiro social, lavanderia. Condomínio com lazer completo: piscina, academia, churrasqueira e parque infantil para toda família. Agende sua visita agora mesmo!",
    "caracteristicas": "Churrasqueira, Piscina, Playground",
    "bairro": "RESIDENCIAL PALMEIRAS",
    "cidade": "UBERABA",
