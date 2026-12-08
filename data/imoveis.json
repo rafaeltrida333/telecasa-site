@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:24:43.547Z",
+ "gerado": "2026-12-08T18:25:19.795Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2187,11 +2187,15 @@
    "pretensao": "Aluguel",
    "tipo": "Casa",
    "valorAluguel": 1200,
+   "iptu": 0,
    "areaUtil": 55,
    "areaTotal": 200,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
-   "descricao": "VENDE-SE CASA ILHA BELA COM 02 QUARTOS, COZINHA AMERICANA,, SALA, BANHEIRO, GARAGEM DESCOBERTA, VARANDA. EXCELENTE LOCAIZAÇÃO.VALOR:260.000,00",
+   "vagas": 3,
+   "descricao": "Conheça esta casa para alugar, localizada no bairro Ilha Bella, em Uberaba. São 55 m² de área construída em um terreno de 200 m². Conta com 2 quartos e 1 banheiro. Aluguel de R$ 1.200,00 por mês. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
+   "caracteristicas": "Churrasqueira, Quintal",
    "bairro": "Ilha Bella",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
