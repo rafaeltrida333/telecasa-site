@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:09:27.329Z",
+ "gerado": "2026-12-08T18:13:32.895Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -243,15 +243,19 @@
   {
    "id": "crm-fv476816u9y7na2",
    "codigo": "CA0163",
-   "titulo": "Casa à venda, 205 m² - Cyrella 1",
+   "titulo": "Casa a venda Condominio Cyrella 1 - Com 4 suites e piscina",
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 2380000,
+   "iptu": 0,
    "areaUtil": 205,
    "areaTotal": 448,
+   "quartos": 4,
+   "suites": 4,
+   "banheiros": 5,
    "vagas": 4,
-   "descricao": "Casa Nova\r\n4 suítes espaçosas\r\nSala com pé direito alto e iluminação natural\r\nCozinha integrada à área gourmet com churrasqueira\r\nPiscina com deck\r\nLavabo elegante\r\n4 vagas de garagem\r\n\r\nÁrea total do terreno: 448,13 m²\r\nÁrea construída: 223,05 m²",
-   "caracteristicas": "Pé direito duplo",
+   "descricao": "Uma casa à venda no bairro Cyrella 1, em Uberaba, com as informações abaixo. São 205 m² de área construída em um terreno de 448 m². São 4 vagas de garagem. Lazer com piscina. Outros itens: pé direito duplo. Armários em: área de serviço. Fica no condomínio Cyrella Landscape 1. Valor de venda de R$ 2.380.000,00. Aceita financiamento. Imóvel desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
+   "caracteristicas": "Ar condicionado, Interfone, Pé direito duplo, Academia, Churrasqueira, Piscina, Quintal, Área de serviço, Banheiro, Closet, Corredor, Cozinha, Dormitórios, Escritório, Sala",
    "bairro": "Cyrella 1",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
