@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:39:40.511Z",
+ "gerado": "2026-12-08T17:46:29.355Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -712,6 +712,7 @@
    "tipo": "Apartamento",
    "valorVenda": 480000,
    "condominio": 550,
+   "iptu": 0,
    "areaUtil": 102,
    "areaTotal": 122,
    "quartos": 3,
