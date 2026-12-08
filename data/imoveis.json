@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T11:25:52.184Z",
+ "gerado": "2026-12-08T11:26:39.627Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -387,7 +387,7 @@
    "titulo": "Apartamento para alugar, 42 m² - Jardim do Lago",
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
-   "valorAluguel": 1300,
+   "valorAluguel": 1290,
    "condominio": 419,
    "areaUtil": 42,
    "vagas": 1,
