@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:26:48.626Z",
+ "gerado": "2026-12-08T18:30:03.850Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1176,11 +1176,14 @@
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 1100,
+   "condominio": 0,
+   "iptu": 0,
    "areaUtil": 47,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "descricao": "Apartamento térreo para locação no Condomínio Residencial Park Uberaba.Valor: 1.100,00 incluso condominio.2 quartosSalaCozinha AmericanaEstacionamento",
+   "descricao": "Ótima opção de apartamento para alugar no bairro Jardim Libânio, em Uberaba. São 47 m² de área útil. São 2 quartos, 1 banheiro e 1 vaga de garagem. Fica no Park Uberaba. Aluguel de R$ 1.100,00 por mês. Imóvel desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "caracteristicas": "Piscina, Churrasqueira, Lavanderia, Vestiário",
    "bairro": "Jardim Libânio",
    "cidade": "Uberaba",
