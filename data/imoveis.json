@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T19:00:59.709Z",
+ "gerado": "2026-12-08T19:04:26.062Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2491,7 +2491,9 @@
    "pretensao": "Aluguel",
    "tipo": "Casa",
    "valorAluguel": 15000,
+   "iptu": 0,
    "banheiros": 4,
+   "vagas": 0,
    "descricao": "ENDEREÇO: Rua Capitão Domingos nº384CARACTERISTICAS DO IMOVEL:PRIMEIRO PISOCirculação12 salasBanheiro masculinoBanheiro femininoÁrea coberta/varandaÁrea descobertaSEGUNDO PISORecepção/circulação3 salasBanheiro masculinoBanheiro femininoAuditório com 240 lugaresPalcoBanheirosOBSERVAÇÕES:O prédio possui AVCBO estado de conservação é muito bom",
    "caracteristicas": "Armários no banheiro, Piso laminado, Pé-direito duplo",
    "bairro": "Nossa Senhora da Abadia",
