@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:54:09.324Z",
+ "gerado": "2026-12-08T17:55:15.344Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -968,12 +968,13 @@
    "tipo": "Apartamento",
    "valorVenda": 370000,
    "condominio": 585,
+   "iptu": 0,
    "areaTotal": 52.87,
    "quartos": 2,
    "suites": 1,
    "banheiros": 2,
    "vagas": 1,
-   "descricao": "52,87m² de área privativa-Dois quartos sendo 1 súite, sala com sacada- com armário em todos ambientes- blindex nos 2 banheiros- espelho nos 2 banheiros-1 vaga de garagem descoberta- área de lazer mobiliadas e decoradasCONDOMINIO: AGUA E GAS INCLUSO : 560,00ALUGUEL: 2.500,00",
+   "descricao": "Um apartamento à venda no bairro Jardim do Lago, em Uberaba, com as informações abaixo. A área total é de 52,87 m². São 2 quartos (sendo 1 suíte), 2 banheiros e 1 vaga de garagem. Fica no Condominio Debran Residence. Valor de venda de R$ 370.000,00. Condomínio de R$ 585,00. Aceita financiamento. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
    "caracteristicas": "Piscina, Churrasqueira, Armários na cozinha, Armários no banheiro, Armários nos quartos, Elevador, Sacada",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
@@ -982,6 +983,7 @@
    "empreendimento": "Condominio Debran Residence",
    "destaque": true,
    "fotos": [
+    "https://lh3.googleusercontent.com/QwRPOhAQhJvDvCj5Y4glhUNhDjZyBqTa89MuCw5hhSSGGgSeOUxtAMItxnqVlQoVJkXFtIX9O1KY28GrG-XNFYdkxLO--8xIJkp2pSrWzbi-9us=w1920-h1080",
     "https://lh3.googleusercontent.com/Lm5cUBQfSCPaBWp8Tx_iZYlD4PclCeDgXZo1_N19WmQPJ3_ZsNJ_v9PJJ7buUKe4_oqootRLMtgdyRvalACZBBMNaOV0vzDTdqqawsAkoHeBjw=w1920-h1080",
     "https://lh3.googleusercontent.com/n8jR8wBiqfdchFQRybngUXa6PZM1grbWg7HJIjeUINsD0DQTt2cZ1_iREuj_bGsqP0iRIZ1zLIPePZVgThgqoHy8TWKe8sY-xjinrarO9rl3KrA=w1920-h1080",
     "https://lh3.googleusercontent.com/K6isUpYCG7y4Zl_60iqfBSJ35-J-QbS5D0mP2asXLCwvmyRm704t9Ma0SrwY6WoSpQZBmVvDOeej1G4dg32hluCh9l2gXvRsNlXbbUE9_StzgxpW=w1920-h1080",
@@ -990,7 +992,6 @@
     "https://lh3.googleusercontent.com/auC1tNQrWtb-I_4vo5tJ8YptDKhO4Z6fw5q15WH4S3UQmtZw2L8pfwFG6otwUUOYjI00rFkSVKil3bGrXMAefy4wzmRdlhK8QqKrwVH4UcLJ_Qk=w1920-h1080",
     "https://lh3.googleusercontent.com/hoMUHgl0Dni3KcJWUtZ2h091Pwc7Att2MIutoP3W6iuUu21166OG9MW1oHGcZfCNl_R_h-IPj9a-8iZOhh7KQJDL1vuZRYv9QaZjFpNcfoZ_LIxr=w1920-h1080",
     "https://lh3.googleusercontent.com/JCm8hLdAQ7nsBZLeO3Bf-uc3ICRFlaG8tyzmnFIjLMma_X06YNFq0qsKxX7CP9rCdXi67N20tLEB99l-1xRF2CvovwY4Pem_Bjsl_Ufv5m8URw=w1920-h1080",
-    "https://lh3.googleusercontent.com/QwRPOhAQhJvDvCj5Y4glhUNhDjZyBqTa89MuCw5hhSSGGgSeOUxtAMItxnqVlQoVJkXFtIX9O1KY28GrG-XNFYdkxLO--8xIJkp2pSrWzbi-9us=w1920-h1080",
     "https://lh3.googleusercontent.com/pFULJAUFo26u-vyJO5BagWny5zn2T09Do3qaZWv1qFJ0YIn5bpUyMxmaRAJYcrfI0zT6CtAsNLNrTQJS68GfcdG0QfQxTTZfhrzbP4tCRD_-NTE=w1920-h1080",
     "https://lh3.googleusercontent.com/RXF-2zIePyVbGiUStGYos-28drGaKfvCbQtOMovsS8h6kWhYyBUW94e3YD38XcxCVcPxXdFaAIYDNBHv6Oq_qmjcloyro9x5MzXa0j0poErWue36=w1920-h1080"
    ],
