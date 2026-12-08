@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:13:32.895Z",
+ "gerado": "2026-12-08T18:14:27.720Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -215,13 +215,18 @@
   {
    "id": "crm-v5qh5k49k0u7ym6",
    "codigo": "CA0164",
-   "titulo": "Casa à venda, 90 m² - Boa Vista",
+   "titulo": "Casa a venda Bairro Boa Vista - Com 4 quartos e 2 banheiros",
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 275000,
+   "iptu": 0,
    "areaUtil": 90,
    "areaTotal": 300,
-   "descricao": "Casa com 4 dormitórios 2 banheiros à venda por R$ 275.000 - Boa Vista - Uberaba/MG",
+   "quartos": 4,
+   "suites": 0,
+   "banheiros": 2,
+   "vagas": 4,
+   "descricao": "Casa à venda no bairro Boa Vista, em Uberaba. São 90 m² de área construída em um terreno de 300 m². Valor de venda de R$ 275.000,00. Aceita financiamento. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "bairro": "Boa Vista",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
