@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:03:51.585Z",
+ "gerado": "2026-12-08T18:05:53.913Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -138,11 +138,17 @@
   {
    "id": "crm-3y9l6w6oh2f5dyw",
    "codigo": "CA0166",
-   "titulo": "Casa para alugar, 310 m² - Estados Unidos",
+   "titulo": "Casa para alugar bairro Estados Unidos 5 quartos - 4 banheiros",
    "pretensao": "Aluguel",
    "tipo": "Casa",
    "valorAluguel": 7500,
+   "iptu": 0,
    "areaUtil": 310,
+   "areaTotal": 400,
+   "quartos": 5,
+   "suites": 2,
+   "banheiros": 4,
+   "vagas": 2,
    "descricao": "Excelente residência de alto padrão no Bairro Estados Unidos – 310 m² de área construída\r\n\r\nSe você busca espaço, conforto e lazer completo, esta casa é a escolha ideal. Com 310 m² muito bem distribuídos, o imóvel conta com acabamento clássico e funcional, destacando-se pelos armários em mogno em todos os quartos.\r\n\r\nÁrea íntima e social:\r\n\r\n4 dormitórios, sendo 3 suítes (incluindo 1 suíte americana), todos equipados com armários em mogno;\r\n\r\nSala ampla para 2 ambientes e sala de TV independente;\r\n\r\nEscritório privativo com armários planejados e hall de entrada planejado;\r\n\r\nBanheiro social.\r\n\r\nCozinha, serviços e lazer:\r\n\r\nCozinha rica em armários planejados e despensa;\r\n\r\nÁrea de serviço com lavanderia e banheiro de serviço;\r\n\r\nÁrea externa completa com varanda, quintal e piscina aquecida com bar molhado;\r\n\r\nGaragem para 2 veículos com portão eletrônico.",
    "caracteristicas": "Ar condicionado, Interfone, Portão eletrônico, Piscina, Área de serviço, Banheiro, Corredor, Cozinha, Dormitórios",
    "bairro": "Estados Unidos",
