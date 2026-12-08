@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:23:19.772Z",
+ "gerado": "2026-12-08T17:24:08.763Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -392,12 +392,16 @@
   {
    "id": "crm-ao1n4sck34snhmk",
    "codigo": "AP0109",
-   "titulo": "Apartamento para alugar, 42 m² - Jardim do Lago",
+   "titulo": "Apartamento para alugar 2 quartos no Jardim do Lago",
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 1290,
    "condominio": 419,
+   "iptu": 0,
    "areaUtil": 42,
+   "quartos": 2,
+   "suites": 0,
+   "banheiros": 1,
    "vagas": 1,
    "caracteristicas": "Interfone, Churrasqueira, Piscina, Playground, Quadra poliesportiva",
    "bairro": "Jardim do Lago",
