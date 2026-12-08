@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T19:17:46.423Z",
+ "gerado": "2026-12-08T19:35:06.708Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2486,10 +2486,10 @@
   },
   {
    "id": "kenlo-81380650",
-   "codigo": "CA0111",
+   "codigo": "SL0001",
    "titulo": "Escola / Auditorio / Teatro para alugar por R$ 15.000,00/mês - Nossa Senhora da Abadia - Uberaba/MG",
    "pretensao": "Aluguel",
-   "tipo": "Casa",
+   "tipo": "Sala / Loja",
    "valorAluguel": 15000,
    "iptu": 0,
    "banheiros": 4,
