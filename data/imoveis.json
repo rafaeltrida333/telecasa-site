@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T17:46:29.355Z",
+ "gerado": "2026-12-08T17:54:09.324Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -902,11 +902,14 @@
    "pretensao": "Aluguel",
    "tipo": "Apartamento",
    "valorAluguel": 1200,
+   "iptu": 0,
    "areaTotal": 46,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
-   "descricao": "Residencial Parque Andino46metros2Sala, cozinha com área de serviço, 02 quartos, banheiro. 01 vaga garagem. Valor: R$ 1.200,00 com condomínioCondomínio fechado, portaria humana 24h, com lazer completo e equipado, incluindo piscinas, espaço gourmet e playground.",
-   "caracteristicas": "Piscina, Churrasqueira, Piso laminado",
+   "vagas": 1,
+   "descricao": "Apartamento para alugar no bairro Loteamento Reserva Ushuaia, em Uberaba. A área total é de 46 m². Conta com 2 quartos e 1 banheiro. Fica no Park Andino. Aluguel de R$ 1.200,00 por mês. O imóvel está desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
+   "caracteristicas": "Portão eletrônico, Piscina, Churrasqueira, Piso laminado",
    "bairro": "Loteamento Reserva Ushuaia",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
