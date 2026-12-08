@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:07:52.613Z",
+ "gerado": "2026-12-08T18:09:27.329Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -181,12 +181,17 @@
   {
    "id": "crm-2v1eitg3aidm636",
    "codigo": "CA0165",
-   "titulo": "Casa à venda, 125 m² - Jardim Maria Alice",
+   "titulo": "Casa a venda com 02 quartos com piscina, Jardim Maria Alice",
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 450000,
+   "iptu": 0,
    "areaUtil": 125,
    "areaTotal": 262,
+   "quartos": 2,
+   "suites": 0,
+   "banheiros": 2,
+   "vagas": 3,
    "descricao": "Casa com 02 quartos, sala, cozinha e banheiro e com uma belíssima área de lazer ao fundo, com piscina, banheiro, churrasqueira e uma bela varanda. Garagem coberta para 03 carros, casa com cerca elétrica, concertina, câmeras de segurança e sistema de monitoramento 24 horas.\r\nCasa muito bem acabada com planejados e acabamentos de primeira qualidade.",
    "caracteristicas": "Churrasqueira, Piscina, Banheiro, Cozinha",
    "bairro": "Jardim Maria Alice",
