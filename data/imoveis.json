@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T18:48:38.712Z",
+ "gerado": "2026-12-08T18:54:15.858Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -658,8 +658,9 @@
    "quartos": 3,
    "suites": 3,
    "banheiros": 4,
-   "descricao": "Belíssima casa à venda no Condomínio Flamboyant III - 💎Alto Padrão.\r\nCondomínio Fechado, localizada em um dos condomínios mais desejados de Uberaba.\r\nBairro: Jardim do Lago\r\n📐Terreno: 308m² Construção: 190m².\r\n💰Valor para venda: R$ 2.200.000,00.\r\nO imóvel conta com:\r\n✅ 03 Suítes espaçosas, sendo 02 suítes com closet, suíte master com 02 cubas e 02 chuveiros;\r\n✅ Sala com 03 ambientes, integrada com a cozinha que é equipada com Cooktop, forno elétrico, micro-ondas e coifa;\r\n✅ Lavanderia;\r\n✅ Lavabo;\r\n✅ Piscina aquecida com hidromassagem e iluminação em led automatizada;\r\n✅ Deck;\r\n✨Destaques do imóvel:\r\nPossui: roupeiro, armários planejados em toda a casa, aquecimento solar...\r\nCaracterísticas do condomínio:\r\n✔ Condomínio fechado portaria 24 horas;\r\n✔ Área lazer completa;\r\n✔ Quadra Tênis;\r\n✔ Quadra Beach Tênnis;\r\n✔ Play ground;\r\n✔ Academia;\r\n✔ Campo mini society;\r\n✔ Salão festas;\r\n✔ Imóveis: Casas de alto padrão;\r\n✔ Localização: Situado em uma área valorizada de Uberaba.\r\nSe você busca não apenas uma casa, mas sim um lugar para criar memórias inesquecíveis, este imóvel é a escolha certa!",
-   "caracteristicas": "Aquecimento de água c/ energia solar, Piscina, Playground, Quadra de tênis, Banheiro, Closet, Cozinha, Dormitórios, Hidromassagem, Deck, Lavabo, Lavanderia, Armários na cozinha, Armários nos quartos, Armários no banheiro, Aquecimento solar, Condomínio fechado, Portaria 24 horas, Academia, Salão de festas",
+   "vagas": 4,
+   "descricao": "Ótima opção de casa à venda no bairro Jardim do Lago, em Uberaba. O imóvel tem 190 m² de área construída e 308 m² de terreno. Tem 3 quartos (3 suítes) e 4 banheiros. Lazer com piscina, playground e quadra de tênis. Também tem aquecimento de água c/ energia solar. Armários em: banheiro, closet, cozinha e dormitórios. Fica no Condomínio Flamboyant III. Valor de venda de R$ 2.200.000,00. Aceita financiamento. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
+   "caracteristicas": "Ar condicionado, Aquecimento de água c/ energia solar, Interfone, Academia, Campo de futebol, Churrasqueira, Piscina, Playground, Quadra de tênis, Área de serviço, Banheiro, Closet, Cozinha, Dormitórios, Hidromassagem, Deck, Lavabo, Lavanderia, Armários na cozinha, Armários nos quartos, Armários no banheiro, Aquecimento solar, Condomínio fechado, Portaria 24 horas, Salão de festas",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
