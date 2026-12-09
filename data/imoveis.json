@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:31:06.297Z",
+ "gerado": "2026-12-09T19:32:16.903Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1921,14 +1921,19 @@
    "tipo": "Apartamento",
    "valorVenda": 240000,
    "condominio": 395,
-   "areaTotal": 40,
+   "iptu": 0,
+   "areaUtil": 39,
+   "areaTotal": 0,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
+   "vagas": 0,
    "descricao": "Apartamento a venda, Residencial Spazio Unita. 2 Quartos, Sala, Cozinha, Area de Serviço, Banheiro, 1 vaga de garagem coberta. Portaria 24hs.VALOR 240.000,00ACEITA NEGOCIAÇÃO",
-   "caracteristicas": "Aceita financiamento, Aceita permuta",
+   "caracteristicas": "Interfone, Portão eletrônico, Quintal, Aceita financiamento, Aceita permuta",
    "bairro": "Vila Celeste",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "Térreo",
    "empreendimento": "Spazio Unitá Uberaba",
    "destaque": true,
    "fotos": [
@@ -1937,10 +1942,10 @@
     "https://lh3.googleusercontent.com/FBP1dOi1qL7JTvf8xZCtaKL0-qdzYBV0DF5nbk_mE_C-3BTU3wc5CKGv7sqiKefLwXYVsYP_RCMsKNGlUraJ4w4I4vAzLzy0skCuMXTUm5IAFSFl=w1920-h1080",
     "https://lh3.googleusercontent.com/8nnWpSNhfSkrawHdZQ537g1Lgoir3x2cD049_doFNumS01tx38UWxOAr8pDb-CAQ7rfCbMaZDgEpI9sHak49G7SjdQnLjwzivU--nEorZVGU-tM1=w1920-h1080",
     "https://lh3.googleusercontent.com/05VPtKveo9Nm3M2yVgFHvMvQ4j-0goJeVV5zvmeUECManKNkjUHoMpzV-BH9B2JYOFz-T9EWqrGQf3TAdtYGkVh8xjnHK_J5EENs3Kp4a8xqww=w1920-h1080",
+    "https://lh3.googleusercontent.com/6j6dpGy9sHX9SSSNEzBjbQC6CdFmDFP6wdvVq82zvTPtFbG4nzM2lHCJx_kU-YJA8fVt0bXrNKPVQ-SsK8HfgjjY7SJVrw7uyHczg_rt7fmNZw=w1920-h1080",
     "https://lh3.googleusercontent.com/pr2XMjKtTKcYmoB0XJv5iNoC41CEFwFtA9iOndikHur7rrJPDx64aq9FkRw-a3yzWkoz9kes2OqiWQcxu1wsXHoNE0vUncj3qPF97W_pPTNjmg=w1920-h1080",
     "https://lh3.googleusercontent.com/A60Go3Wwn30Rwe0V8tzr6NqSoXSaBon4-Dwe6uEOG1-ExyQTrrhnuPXfwd7GRh6EsuBh4jNuFLF8SyTMxnAGQiSZ6mCswmJcCmRtIEeyZUfGWg=w1920-h1080",
     "https://lh3.googleusercontent.com/xFZllgEw1yDjwx0BaGoDEvyWV4kAssDB2F_xk016F1_vZUO4ttW3JDieq4RCMoFetqsAFq08XhyVn8DE-ItFSnAHjN1VAdPoWJU7S7Zmvm3Q1_M=w1920-h1080",
-    "https://lh3.googleusercontent.com/6j6dpGy9sHX9SSSNEzBjbQC6CdFmDFP6wdvVq82zvTPtFbG4nzM2lHCJx_kU-YJA8fVt0bXrNKPVQ-SsK8HfgjjY7SJVrw7uyHczg_rt7fmNZw=w1920-h1080",
     "https://lh3.googleusercontent.com/0eRt7GNsFS7_LUTXt4T8txuvkPkQ484waa7WVzm7NnRlkIqCIvzchSjYmnZCyonMfXcdMUiaI_sJFXyEKWW1TURjgQnRbgMm6MKRzflHYsXOMyo=w1920-h1080"
    ],
    "corretor": "Telecasa",
