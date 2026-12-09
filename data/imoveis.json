@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T15:08:07.880Z",
+ "gerado": "2026-12-09T15:11:26.860Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1460,13 +1460,15 @@
    "pretensao": "Venda",
    "tipo": "Chácara",
    "valorVenda": 150000,
+   "condominio": 0,
    "iptu": 0,
+   "areaUtil": 0,
    "areaTotal": 1000,
    "quartos": 0,
    "suites": 0,
    "banheiros": 0,
    "vagas": 0,
-   "descricao": "CHÁCARA MORAA DO VERDE, 1.000 METROS, MURADA, COM PORTÃO SOCIAL E GARAGEM, SRNSD 500 MTS DO ASFALTO. ÓTIMO ACESSO. EXCELENTE LOCALIZAÇÃO.  JÁ POSSUI PADRÃO 220 DA CEMIG",
+   "descricao": "Ótima opção de chácara à venda no bairro Jardim Belo Horizonte, em Uberaba. A área total é de 1000 m². Fica no condomínio Mirada do verde. Valor de venda de R$ 150.000,00. Aceita financiamento. O imóvel está desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
    "bairro": "Jardim Belo Horizonte",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
