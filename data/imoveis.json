@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T15:12:52.350Z",
+ "gerado": "2026-12-09T15:16:09.158Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2221,7 +2221,7 @@
   {
    "id": "kenlo-84397236",
    "codigo": "CA0144",
-   "titulo": "Casa com 2 dormitórios à venda, 55 m² por R$ 260.000 - Ilha Bella - Uberaba/MG",
+   "titulo": "Casa para alugar com 2 dormitórios  - Ilha Bella 1 - Uberaba/MG",
    "pretensao": "Aluguel",
    "tipo": "Casa",
    "valorAluguel": 1200,
@@ -2234,7 +2234,7 @@
    "vagas": 3,
    "descricao": "Conheça esta casa para alugar, localizada no bairro Ilha Bella, em Uberaba. São 55 m² de área construída em um terreno de 200 m². Conta com 2 quartos e 1 banheiro. Aluguel de R$ 1.200,00 por mês. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "caracteristicas": "Churrasqueira, Quintal",
-   "bairro": "Ilha Bella",
+   "bairro": "Ilha Bella 1",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
    "destaque": false,
