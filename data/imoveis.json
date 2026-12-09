@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:17:56.929Z",
+ "gerado": "2026-12-09T19:19:50.576Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1324,14 +1324,16 @@
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 2000000,
+   "condominio": 0,
    "iptu": 0,
    "areaUtil": 330,
+   "areaTotal": 400,
    "quartos": 4,
    "suites": 4,
    "banheiros": 5,
    "vagas": 4,
    "descricao": "Detalhes do imóvel: Pavimento térreo: Garagem para até 4 carros Sala ampla integrada com cozinha americana  com armários projetados e muito bom gosto Área de serviço com armário planejado Despensa Área gourmet com churrasqueira, armário e painel planejado  ideal para confraternizações Banheiro social Piscina com aquecimento solar 1 suíte térrea  praticidade e acessibilidade para todas as idades Pavimento superior: Escritório  funcional e reservado para o dia a dia 4 suítes no total, sendo:2 suítes com banheiro integrado e guarda-roupas1 suíte com guarda-roupa1 suíte master com guarda-roupa, closet e banheiro com banheira de hidromassagem  conforto elevado ao máximo Aquecimento solar em toda a casa  economia e sustentabilidade Um imóvel completo, moderno e muito bem distribuído, dentro de um condomínio com toda a infraestrutura que você e sua família merecem!",
-   "caracteristicas": "Piscina, Churrasqueira, Lavabo, Área de serviço, Lavanderia, Copa, Despensa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Closet, Armário na sala, Armário na área de serviço, Piso porcelanato, Portão eletrônico, Ar-condicionado, Aquecimento solar, Terraço, Condomínio fechado",
+   "caracteristicas": "Alarme, Interfone, Portão eletrônico, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Quintal, Varanda gourmet, Área de serviço, Banheiro, Cozinha, Dormitórios, Lavabo, Lavanderia, Copa, Despensa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Closet, Armário na sala, Armário na área de serviço, Piso porcelanato, Ar-condicionado, Aquecimento solar, Terraço, Condomínio fechado",
    "bairro": "Parque do Mirante",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
