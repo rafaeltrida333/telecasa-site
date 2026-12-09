@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:29:35.417Z",
+ "gerado": "2026-12-09T19:29:41.832Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1499,7 +1499,12 @@
    "pretensao": "Venda",
    "tipo": "Terreno",
    "valorVenda": 165000,
+   "iptu": 0,
    "areaTotal": 360,
+   "quartos": 0,
+   "suites": 0,
+   "banheiros": 0,
+   "vagas": 0,
    "descricao": "Terreno de esquina 12x30 bairro de Lourdes próx avenida ótima localização",
    "bairro": "Lourdes",
    "cidade": "Uberaba",
