@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T15:03:47.663Z",
+ "gerado": "2026-12-09T15:06:52.988Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -791,11 +791,14 @@
    "tipo": "Apartamento",
    "valorVenda": 350000,
    "condominio": 350,
+   "iptu": 0,
+   "areaUtil": 74,
    "areaTotal": 130,
    "quartos": 3,
    "suites": 1,
+   "banheiros": 2,
    "vagas": 1,
-   "descricao": "Apartamento a venda, edifício Caravelas, 130m², com 3 quartos, sendo uma suite, banheiro social, sala, cozinha lavanderia. 1 vaga garagem. Próximo a Santos Dumont Condomínio 350Venda 380.000Avenida Alexandre Campos",
+   "descricao": "Conheça este apartamento à venda, localizado no bairro Jardim Alexandre Campos, em Uberaba. O imóvel tem 74 m² de área construída e 130 m² de terreno. Tem 3 quartos (sendo 1 suíte), 2 banheiros e 1 vaga de garagem. Fica no Edificio Caravelas. Valor de venda de R$ 350.000,00. Condomínio de R$ 350,00. Aceita financiamento. O imóvel está desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
    "caracteristicas": "Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Piso de taco",
    "bairro": "Jardim Alexandre Campos",
    "cidade": "Uberaba",
