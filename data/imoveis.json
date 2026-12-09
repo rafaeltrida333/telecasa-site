@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T16:44:34.990Z",
+ "gerado": "2026-12-09T19:17:05.389Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2512,10 +2512,12 @@
    "tipo": "Sala / Loja",
    "valorAluguel": 15000,
    "iptu": 0,
+   "areaUtil": 829,
+   "areaTotal": 760,
    "banheiros": 4,
    "vagas": 0,
    "descricao": "Conheça esta Escola / Auditorio para alugar, localizada no bairro Nossa Senhora da Abadia, em Uberaba. Conta com 4 banheiros. Aluguel de R$ 15.000,00 por mês. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
-   "caracteristicas": "Quintal, Armários no banheiro, Piso laminado, Pé-direito duplo",
+   "caracteristicas": "Quintal, Cozinha, Armários no banheiro, Piso laminado, Pé-direito duplo",
    "bairro": "Nossa Senhora da Abadia",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
