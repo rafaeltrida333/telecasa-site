@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:23:49.685Z",
+ "gerado": "2026-12-09T19:26:07.017Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1386,15 +1386,19 @@
    "tipo": "Casa",
    "valorVenda": 830000,
    "condominio": 300,
+   "iptu": 0,
    "areaUtil": 248,
-   "quartos": 3,
+   "areaTotal": 248,
+   "quartos": 0,
    "suites": 3,
-   "banheiros": 3,
-   "descricao": "VENDE-SE CASA CONDOMINIO VILLA REAL / SANTA MARIASENDO 3 SUITES (SENDO UMA COM CLOSET), 2 SALAS, COZINHA, ÁREA DE SERVIÇO, MÓVEIS PLANEJADOS EM TODOS AMBIENTES, ETC.  VALOR 890.000,00   ACEITA PERMUTA",
-   "caracteristicas": "Lavabo, Área de serviço, Lavanderia, Copa, Piso porcelanato",
+   "banheiros": 4,
+   "vagas": 0,
+   "descricao": "Uma casa à venda no bairro Santa Maria, em Uberaba, com as informações abaixo. O imóvel tem 248 m² de área construída e 248 m² de terreno. São 4 banheiros. Outros itens: interfone. Valor de venda de R$ 830.000,00. Condomínio de R$ 300,00. Aceita financiamento. O imóvel está desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
+   "caracteristicas": "Interfone, Lavabo, Área de serviço, Lavanderia, Copa, Piso porcelanato",
    "bairro": "Santa Maria",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "0",
    "destaque": false,
    "fotos": [
     "https://lh3.googleusercontent.com/p7zm5qKf6bvO0LsiyBBvUiVtelrHQvuEkQuyNVAeOJvNeJ3olcEX3sfxTyjX_8PW7jgWaQVhARhhLoIGO65JzRu4_zB3V1G7gngxQz4Gd7PbJmY=w1920-h1080",
