@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:30:12.553Z",
+ "gerado": "2026-12-09T19:30:33.562Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1639,12 +1639,18 @@
    "pretensao": "Venda",
    "tipo": "Chácara",
    "valorVenda": 900000,
+   "iptu": 0,
    "areaTotal": 2500,
+   "quartos": 1,
+   "suites": 4,
+   "banheiros": 4,
+   "vagas": 100,
    "descricao": "VENDE-SE CHÁCARA PARA FESTAS, COM TODA INFRA ESTRUTURA, PRONTA COM ÁREA DE LAZER COMPLETA.EXCELENTE NEGÓCIOVALOR: 900.000,00",
-   "caracteristicas": "Condomínio fechado",
+   "caracteristicas": "Internet, Mobiliado, Portão eletrônico, Campo de futebol, Churrasqueira, Piscina, Quintal, Varanda gourmet, Vestiário, Condomínio fechado",
    "bairro": "Chácaras Vila Real",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "0",
    "empreendimento": "Villa Real",
    "destaque": false,
    "fotos": [
