@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T15:07:14.136Z",
+ "gerado": "2026-12-09T15:08:07.880Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1137,16 +1137,19 @@
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 170000,
+   "condominio": 0,
+   "iptu": 0,
    "areaUtil": 44,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "descricao": "Apto Park UniclassUmuarama2 quartos, Sala Cozinha e BanheiroArmarios em todos os comodoscombinar valor da pintura1 vaga estacionamentoR$ 170.000,00 Falta 40.000,00 para quitar.",
+   "descricao": "Um apartamento à venda no bairro Conjunto Umuarama, em Uberaba, com as informações abaixo. São 44 m² de área útil. Tem 2 quartos, 1 banheiro e 1 vaga de garagem. Fica no Park Uniclass. Valor de venda de R$ 170.000,00. Aceita financiamento. Imóvel desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
    "caracteristicas": "Churrasqueira, Armários na cozinha, Armários no banheiro, Armários nos quartos",
    "bairro": "Conjunto Umuarama",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
-   "andar": 3,
+   "andar": "3",
    "empreendimento": "Park Uniclass",
    "destaque": false,
    "fotos": [
