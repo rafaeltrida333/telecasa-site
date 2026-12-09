@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:26:07.017Z",
+ "gerado": "2026-12-09T19:28:41.566Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1941,17 +1941,20 @@
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 290000,
-   "areaTotal": 54.85,
+   "condominio": 0,
+   "iptu": 0,
+   "areaUtil": 54.85,
+   "areaTotal": 360,
    "quartos": 2,
    "suites": 1,
    "banheiros": 2,
-   "vagas": 1,
-   "descricao": "APARTAMENTO PRIMEIRO ANDAR, 2 QUARTOS SENDO UMA SUITE, SALA, COZINHA, BANHEIRO, 02 VAGAS DE GARAGEM. EXCELENTE OPORTUNIDADE.VALOR: 290.000,00",
-   "caracteristicas": "Aceita financiamento",
+   "vagas": 2,
+   "descricao": "Ótima opção de apartamento à venda no bairro Parque das Américas, em Uberaba. São 54,85 m² de área construída em um terreno de 360 m². Conta com 2 quartos (sendo 1 suíte), 2 banheiros e 2 vagas de garagem. Conta ainda com imóvel sem condomínio, interfone e portão eletrônico. Armários em: área de serviço, banheiro, corredor, cozinha, dormitórios e sala. Fica no Residencial Betel. Valor de venda de R$ 290.000,00. Aceita financiamento. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente.",
+   "caracteristicas": "Imóvel sem condomínio, Interfone, Portão eletrônico, Área de serviço, Banheiro, Corredor, Cozinha, Dormitórios, Sala, Aceita financiamento",
    "bairro": "Parque das Américas",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
-   "andar": 1,
+   "andar": "1",
    "empreendimento": "Residencial Betel",
    "destaque": true,
    "fotos": [
