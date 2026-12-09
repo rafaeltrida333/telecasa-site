@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-09T19:20:52.747Z",
+ "gerado": "2026-12-09T19:23:49.685Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -759,11 +759,12 @@
    "suites": 1,
    "banheiros": 2,
    "vagas": 2,
-   "descricao": "Bairro São Benedito Area total: 122m²Area útil: 102m²3 quartos sendo 1 suite com closet Todos com planejadosSacada com churrasqueiraSala 2 ambientesCozinha planejadaArea de serviço2 vagas de garagemElevador400 metros do Shopping UberabaLocalizacao privilegiada400 metros do Shopping UberabaR$ 480.000,00Não aceita permuta",
-   "caracteristicas": "Churrasqueira, Área de serviço, Armários na cozinha, Armários no banheiro, Armários nos quartos, Closet, Piso porcelanato, Elevador",
+   "descricao": "Conheça este apartamento à venda, localizado no bairro São Benedito, em Uberaba. São 102 m² de área construída em um terreno de 122 m². São 3 quartos (sendo 1 suíte), 2 banheiros e 2 vagas de garagem. Fica no Residencial França. Valor de venda de R$ 480.000,00. Condomínio de R$ 550,00. Aceita financiamento. Imóvel desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
+   "caracteristicas": "Alarme, Ar condicionado, Elevador, Interfone, Portão eletrônico, Área de serviço, Banheiro, Closet, Cozinha, Dormitórios, Sala, Churrasqueira, Armários na cozinha, Armários no banheiro, Armários nos quartos, Piso porcelanato",
    "bairro": "São Benedito",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "4",
    "empreendimento": "Residencial França",
    "destaque": false,
    "fotos": [
