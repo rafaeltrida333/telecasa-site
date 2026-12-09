@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-08T19:55:48.423Z",
+ "gerado": "2026-12-09T13:23:16.735Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1509,10 +1509,11 @@
    "banheiros": 4,
    "vagas": 2,
    "descricao": "Um apartamento duplex à venda e para locação no bairro Santa Maria, em Uberaba, com as informações abaixo. São 172 m² de área útil. Tem 4 quartos (2 suítes), 4 banheiros e 2 vagas de garagem. Fica no Edificio Summerville. Valor de venda de R$ 900.000,00 e aluguel de R$ 6.000,00 por mês. Condomínio de R$ 550,00. Aceita financiamento. O imóvel está desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
-   "caracteristicas": "Varanda gourmet, Lavabo, Lavanderia, Copa, Despensa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Closet, Piso porcelanato, Portão eletrônico, Ar-condicionado, Elevador, Terraço, Ofurô, Aceita permuta",
+   "caracteristicas": "Ar condicionado, Elevador, Terraço, Churrasqueira, Varanda gourmet, Lavabo, Lavanderia, Copa, Despensa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Closet, Piso porcelanato, Portão eletrônico, Ar-condicionado, Ofurô, Aceita permuta",
    "bairro": "Santa Maria",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "Cobertura",
    "empreendimento": "Edificio Summerville",
    "destaque": true,
    "fotos": [
