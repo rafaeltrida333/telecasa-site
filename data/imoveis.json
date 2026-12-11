@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:35:19.672Z",
+ "gerado": "2026-12-11T15:46:01.549Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2092,6 +2092,7 @@
    "pretensao": "Venda",
    "tipo": "Terreno",
    "valorVenda": 440000,
+   "iptu": 0,
    "areaTotal": 415,
    "descricao": "TERRENO DHAMA III, 415 M2EXCELENTE LOCALIZAÇÃO",
    "caracteristicas": "Portão eletrônico, Guarita",
