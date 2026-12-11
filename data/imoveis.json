@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:52:46.394Z",
+ "gerado": "2026-12-11T15:53:21.523Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2438,8 +2438,12 @@
    "pretensao": "Venda",
    "tipo": "Terreno",
    "valorVenda": 130000,
+   "iptu": 0,
    "areaTotal": 273,
-   "descricao": "VENDE-SE LOTE NO JARDIM ESPANHA II COM METRAGE 13x21VALOR 130.000,00EXCELENTE LOCALIZAÇÃO.",
+   "quartos": 0,
+   "suites": 0,
+   "banheiros": 0,
+   "descricao": "Ótima opção de terreno à venda no bairro Jardim Espanha, em Uberaba. A área total é de 273 m². Valor de venda de R$ 130.000,00. Aceita financiamento. O imóvel está desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "bairro": "Jardim Espanha",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
