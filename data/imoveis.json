@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:53:21.523Z",
+ "gerado": "2026-12-11T15:54:42.144Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2549,7 +2549,10 @@
    "tipo": "Apartamento",
    "valorVenda": 170000,
    "condominio": 314.17,
+   "iptu": 0,
+   "areaUtil": 40,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
    "descricao": "VENDO Apartamento de 2 Quartos Bairro Cidade Jardim - Atrás da Mata do YpêR. Osório Joaquim Guimarães, 281  Spazio Up Life, Bloco 2 / Apto 203100% NASCENTE -  Localização PrivilegiadaAtrás da Mata do Ype. Condomínio Completo: Salão de festas Playground + parquinho Espaço gourmet com churrasqueira Espaço fitness Gazebo Segurança com cerca elétrica, câmeras de vigilância e portaria 24h O Apartamento: Piso em cerâmica na sala, cozinha, banheiro e quartos Bancada em granito Armários na cozinha e no quarto Banheiro com box de vidro, espelho e chuveiro 1 vaga de garagem COBERTA VALOR: R$ 170.000,00 Condomínio: R$314,17 (água + gás encanado inclusos)",
@@ -2557,14 +2560,13 @@
    "bairro": "Parque São Geraldo",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
-   "andar": 2,
+   "andar": "2",
    "empreendimento": "Spazio Up Life",
    "destaque": false,
    "fotos": [
+    "https://lh3.googleusercontent.com/NkaMJ_TgrqB5EDYMIGko0s8zXgQADUBowSxe_p43BHHDHvnyVzkXWlqs6eYdL6OvMfhEZBv-ZoVhKQYQCqLqcxy6ebkdL-yR3W4CM2MijjCwVLtT=w1920-h1080",
     "https://lh3.googleusercontent.com/WOsWvA-IP7oJMGbkkrZWd4W2eVrHR8aawQeYRjOq9x0dYnYMZqqhsYUi3-aPzEzvltOJOYuMLRtkA8Tuya6wv7pcyeTey8N1uMXZ1kfX1t4vRoA=w1920-h1080",
     "https://lh3.googleusercontent.com/N4H6FL4kdj2-LjFnonUkXEIAdRgYHRg8qTYl1WjPWXlhwyztTwrlmVB8jKPzj5Uy5lib0hLRoH7dpaD881FnaFxeKTv7cm6u_3N3mNZdk_AeYSPG=w1920-h1080",
-    "https://lh3.googleusercontent.com/NkaMJ_TgrqB5EDYMIGko0s8zXgQADUBowSxe_p43BHHDHvnyVzkXWlqs6eYdL6OvMfhEZBv-ZoVhKQYQCqLqcxy6ebkdL-yR3W4CM2MijjCwVLtT=w1920-h1080",
-    "https://lh3.googleusercontent.com/9wtKlqm-UjfLRZ1HWHFff4XBJDHHLGKFiMhti7n_kRZKL6Z6oYM81i4t6HuYTeD-GG-OnQjM4Yk7dXDaVtPDp8H6IcgvPyb8xRPwsLKsSs7WMd8=w1920-h1080",
     "https://lh3.googleusercontent.com/Yle3QUe-u82zEhFWxS_hPV3dpG_y8yobBcARalK-KXo6sZZwj0g3lhIqjb3szG44kiuITrqd4e29xbpOTAJabACG1yjuoT4P_AqGKXpGipay2Eic=w1920-h1080",
     "https://lh3.googleusercontent.com/0KE4rr4FqmsV3S0aS0LM_QWu5AbxiDVPXPi0R0NgYAun90DyYZqB9Oz7cyA6GPaLfxKBJML9y9luLsGKueT5pNfTT9EGEsqhPMjjkGXP2_GG0UFO=w1920-h1080",
     "https://lh3.googleusercontent.com/Q4yFjd8etQJND4iIu4kmPBp3HSPUuYQjeOG9MJcpo8kD5klc0SI0shH-ttzOk3_l8UUOk_wZ_6okHS7RPPTWBbeu0nfeFs49GYxLwLk3kvz7Xgw=w1920-h1080",
