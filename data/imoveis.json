@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T16:01:15.218Z",
+ "gerado": "2026-12-11T16:02:04.353Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1925,8 +1925,11 @@
    "tipo": "Galpão",
    "valorVenda": 1150000,
    "valorAluguel": 7500,
+   "iptu": 0,
    "areaUtil": 326,
    "areaTotal": 700,
+   "quartos": 0,
+   "suites": 0,
    "banheiros": 4,
    "descricao": "Galpão para alugar ou vender, no Jardim Maracanã. Uberaba MG RUA ARLINDO MANZI, 273. Jardim maracanã cep 38041-101  ALUGUEL: R$ 7,5 mil/mês + IPTU e Seguro VENDA: R$ 900 mil Excelente localização, perto da BR 050 Construção em isopainel, que proporciona ótimo isolamento térmico. Ótimo para laboratórios e empresas que desejam maior eficácia nos sistemas de refrigeração do ambiente e consequente economia de energia. São 17 cômodos, alguns com janela e outros sem. Todos com portas de correr, o que proporciona melhor aproveitamento do espaço. Área coberta ao fundo com grande tanque de inox, retangular, com sistema de bombas para a lavagem de materiais Grande área de estacionamento com piso em brita, inclusive para caminhões. Área administrativa com 2 salas amplas, piso em epóxi e banheiro social, com chuveiro. Teto em isopainel com fácil acesso e passarela em aço, para a instalação de aparelhos de ar condicionado e outros equipamentos. Dois amplos portões elétricos na frente, com fechamento rápido. Cerca em concertina Sistema de vigilância por câmeras, acionamento remoto por celular e empresa especializada. Alarmes e barreiras de perímetro. Área de operação com banheiros masculino, feminino e área de conforto do pessoal.  Cozinha com fogão, armário e pia. Com tela contra insetos. Portas da frente e dos fundos com 2 tetra-chaves, tanto nas portas como em suas grades. Quadro de disjuntores completo e para muitas áreas do imóvel Padrão CEMIG 120 AMPÉRES, industrial Caixa de água tipo torre, para 10 mil litros ÁREA CONSTRUIDA: 285,45 m2 mais área coberta atrás, com cerca de 30 m2  em terreno de 700 m2 .",
    "caracteristicas": "Portão eletrônico",
