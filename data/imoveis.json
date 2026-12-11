@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T13:38:13.775Z",
+ "gerado": "2026-12-11T13:54:40.539Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1025,18 +1025,21 @@
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 180000,
+   "iptu": 0,
+   "areaUtil": 44,
    "areaTotal": 44.4,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "descricao": "APTO 403 BL0344,4m² de área privativa2 quartos1 vaga de garagemArmário na cozinha e nos quartosVentilador de teto na sala e quartosValor Aluguel: R$1600,00 (condomínio incluso)Valor venda: R$180.000,00",
-   "caracteristicas": "Piscina, Armários na cozinha, Armários no banheiro, Armários nos quartos",
+   "descricao": "Apartamento à venda no bairro Santa Maria, em Uberaba. A área total é de 44,4 m². Tem 2 quartos, 1 banheiro e 1 vaga de garagem. Fica no Condominio Up Valle. Valor de venda de R$ 180.000,00. Aceita financiamento. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
+   "caracteristicas": "Cozinha, Dormitórios, Piscina, Armários na cozinha, Armários no banheiro, Armários nos quartos",
    "bairro": "Santa Maria",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
    "andar": "4",
    "empreendimento": "Condominio Up Valle",
-   "destaque": true,
+   "destaque": false,
    "fotos": [
     "https://lh3.googleusercontent.com/hwIiFhcwgJ5a1ZfPSaK78G1T38XWD8aylmxMt5WGdUQxVd8PdIuvhzncuueL-xON9YsAB5sXOaJSrrr_NIbfGuBlewgkAWfLPHEHKyLTlK4GghE=w1920-h1080",
     "https://lh3.googleusercontent.com/6swqMBTXlvAHrd-plVC6_hPaI-Pwo33n2gqruwqc3rEjKwg6avwOKgdPCB7cSscmI894WqWhERxiZQNcAg1OdIZZsaqC1Qf-Usaylr9wgiHCbw=w1920-h1080",
