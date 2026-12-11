@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T14:16:48.885Z",
+ "gerado": "2026-12-11T15:25:36.560Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2215,15 +2215,18 @@
   {
    "id": "kenlo-83266045",
    "codigo": "CA0132",
-   "titulo": "Casa com 5 dormitórios à venda, 150 m² por R$ 400.000,00 - Centro - Uberaba/MG",
+   "titulo": "Casa com 5 dormitórios à venda, 150 m² por R$ 399.000,00 - Centro - Uberaba/MG",
    "pretensao": "Venda",
    "tipo": "Casa",
-   "valorVenda": 400000,
+   "valorVenda": 399000,
+   "iptu": 0,
    "areaUtil": 150.38,
    "areaTotal": 287.15,
    "quartos": 5,
+   "suites": 0,
    "banheiros": 2,
-   "descricao": "São 2 quartos com banheiros.tipo suíte mais simples .3 quartos bem espaçoso, (TOTAL 5 QUARTOS ).2 salas.2 banheiros social.1 cozinha pequena .lavanderia pequena . Garagem pra 5 carros .Documentação está td em dia os IPTU td certo",
+   "vagas": 3,
+   "descricao": "Ótima opção de casa à venda no bairro Centro, em Uberaba. São 150,38 m² de área construída em um terreno de 287,15 m². Conta com 5 quartos e 2 banheiros. Valor de venda de R$ 399.000,00. Aceita financiamento. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "bairro": "Centro",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
