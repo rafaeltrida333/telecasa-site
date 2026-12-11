@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:49:06.295Z",
+ "gerado": "2026-12-11T15:51:10.620Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1728,13 +1728,15 @@
    "tipo": "Apartamento",
    "valorVenda": 240000,
    "condominio": 419,
+   "iptu": 0,
    "areaUtil": 42,
    "areaTotal": 46,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "descricao": "Vende apto 303 no segundo andar, Torre 3, bloco D,    Churrasqueira, academia, salão de festa, piscina, car wash, portaria 24hrs.Valor: 250.000,00  Condominio: 450,00",
-   "caracteristicas": "Portão eletrônico, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Área de serviço, Banheiro, Cozinha, Dormitórios, Sala, Copa, Armários na cozinha",
+   "descricao": "Conheça este apartamento à venda, localizado no bairro Jardim do Lago, em Uberaba. São 42 m² de área construída em um terreno de 46 m². Conta com 2 quartos, 1 banheiro e 1 vaga de garagem. Para o lazer: academia, churrasqueira, piscina, playground e quadra poliesportiva. Conta ainda com portão eletrônico. Armários em: área de serviço, banheiro, cozinha, dormitórios e sala. Fica no condomínio Jardim do Lago. Valor de venda de R$ 240.000,00. Condomínio de R$ 419,00. Aceita financiamento. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente.",
+   "caracteristicas": "Interfone, Portão eletrônico, Portaria 24hs, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Área de serviço, Banheiro, Cozinha, Dormitórios, Sala, Copa, Armários na cozinha",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
