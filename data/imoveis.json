@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T14:11:43.896Z",
+ "gerado": "2026-12-11T14:16:48.885Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1214,7 +1214,7 @@
   {
    "id": "kenlo-86184525",
    "codigo": "AP0098",
-   "titulo": "Apartamento com 2 dormitórios à venda, 47 m² por R$ 200.000 - Parque dos Buritis - Uberaba/MG",
+   "titulo": "Apartamento com 2 dormitórios à venda, 47 m² por R$ 198.000,00 - Parque dos Buritis - Uberaba/MG",
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 198000,
@@ -1226,7 +1226,7 @@
    "banheiros": 1,
    "vagas": 1,
    "descricao": "Ótima opção de apartamento à venda no bairro Parque dos Buritis, em Uberaba. São 47 m² de área útil. Conta com 2 quartos, 1 banheiro e 1 vaga de garagem. Fica no condomínio Cond. Park Austral. Valor de venda de R$ 198.000,00. Aceita financiamento. Imóvel desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente.",
-   "caracteristicas": "Piscina, Armários na cozinha, Armários no banheiro, Piso laminado, Zelador",
+   "caracteristicas": "Piscina, Box Blindex no Banheiro, Banheiro, Cozinha, Armários na cozinha, Armários no banheiro, Piso laminado, Zelador",
    "bairro": "Parque dos Buritis",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
