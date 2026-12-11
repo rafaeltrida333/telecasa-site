@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T13:25:45.566Z",
+ "gerado": "2026-12-11T13:29:51.855Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1826,11 +1826,12 @@
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 550000,
+   "iptu": 0,
    "quartos": 3,
    "suites": 1,
    "banheiros": 3,
    "vagas": 2,
-   "descricao": "CASA A VENDA NA VILA CELESTE.3 QUARTOS, SENDO UMA SUITE, SALA AMLPLA PARA DOIS AMBIENTES, COZINHA COM ARMÁRIOS, BANHEIRO SOCIAL, QUINTAL, ÁREA DE SERVIÇO, QUARTO COM BANHEIRO, QUINTAL. EXCELENTE LOCALIZAÇÃO.",
+   "descricao": "Conheça esta casa à venda, localizada no bairro Vila Celeste, em Uberaba. São 3 quartos (sendo 1 suíte), 3 banheiros e 2 vagas de garagem. Valor de venda de R$ 550.000,00. Aceita financiamento. Imóvel desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "caracteristicas": "Área de serviço, Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Edícula",
    "bairro": "Vila Celeste",
    "cidade": "Uberaba",
