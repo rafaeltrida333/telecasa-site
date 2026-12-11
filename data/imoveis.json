@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:54:42.144Z",
+ "gerado": "2026-12-11T15:55:36.028Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1641,44 +1641,6 @@
    ],
    "corretor": "Telecasa",
    "publicadoEm": "2026-08-07T10:00:43"
-  },
-  {
-   "id": "kenlo-82428282",
-   "codigo": "AP0067",
-   "titulo": "Apartamento com 2 dormitórios à venda, 41 m² por R$ 137.000,00 - Bom Retiro - Uberaba/MG",
-   "pretensao": "Venda",
-   "tipo": "Apartamento",
-   "valorVenda": 137000,
-   "condominio": 330,
-   "areaUtil": 41,
-   "quartos": 2,
-   "banheiros": 1,
-   "vagas": 1,
-   "descricao": "Rua Jacutinga, 240  Condomínio Parque Urban Life Localização privilegiada! Próximo à ABCZ, FIAT, Shopping Uberaba e FACTHUS.Ambiente familiar e muito tranquilo! Conforto e Qualidade com Excelente Custo-Benefício! 1 quarto amplo e aconchegante Acabamento diferenciado  bancada e pias em granito Móveis planejados: armários na cozinha, área de serviço, banheiro e quarto Banheiro com box de vidro e espelho 1 vaga de garagem coberta",
-   "caracteristicas": "Piscina, Churrasqueira, Área de serviço, Armários na cozinha, Armários no banheiro, Armários nos quartos, Portão eletrônico, Hidromassagem",
-   "bairro": "Bom Retiro",
-   "cidade": "Uberaba",
-   "aceitaNegociacao": false,
-   "andar": 1,
-   "empreendimento": "Pq Urban Life",
-   "destaque": false,
-   "fotos": [
-    "https://lh3.googleusercontent.com/qPGVDTE9lWQ9cxyyMsVLN6g25KsITqJ2gnNubOjeEy6dLS5iHlqOTb-cQSayI4swKPv1-r0_MovST_QEWmhPAqqTx-GSLMJMLl1CKMD-KIl5YIhp=w1920-h1080",
-    "https://lh3.googleusercontent.com/vE6MLZu93tMy9bl4WE1Z6MvZvQnfe7mT7EfLae3s_RGAviWTRMZM-g6pbPzI5spQ9xEMF6qC6BITngEZd3pezK_bOCOy1RfrWS41yH4j-UZnCynM=w1920-h1080",
-    "https://lh3.googleusercontent.com/8MjgT-Q8teD3fHyt0bBuzrN9H0rSYAcWRRPHb-5XRI_NXvpzWieGMI-1ZoK-pFzqUAqObo7-pGCbqzUx1UUQsgVZDk2OJ6QUzzA_dKDE6qCGEJs=w1920-h1080",
-    "https://lh3.googleusercontent.com/eWT6uaQPuiFsczcySL9OZkJuRp-z0hvFiAbMTc0FKA3KUmZjJy4exKvteBXM1_fYatiyHbHKD8kS6_D26a4jbLAIzMCSUiO7WTM9zehC0ikt-Os=w1920-h1080",
-    "https://lh3.googleusercontent.com/yX5gzZ_jgTa7aU-vSN7UJhDBrCYRktzrf0JCS5ksrkFjpTmtSWyvJ00_xe_NZbCMBAcVqe8lRNzc_YoDlK_uwhPW-GKl5SocCP8v9rJSpKtIaH6l=w1920-h1080",
-    "https://lh3.googleusercontent.com/zdCx8gY-Xd0725hG4Ess2rzqPW1kweMRHWCNSefJ6sEZuZt1jedj12Df03D37BaTTK1LGLLuAa9a6mJHx87tVJY_7obDmZoz_fZ8CtE-QCI4-0A=w1920-h1080",
-    "https://lh3.googleusercontent.com/d9YxIC8ZIgF0o1Ku-ZNPKvO-a43dY9Hkv0Yqn3cXYUtBZXz245npyM72Yg7MFI19xRfqJ3BVDqcB9XZCSLAdNKdEI3vC5iZTSqlIi3v6S4ET9Zk=w1920-h1080",
-    "https://lh3.googleusercontent.com/6ItOwNloAKcHEziFJjj9Kaq3ICtRhsjpPbC8K5LjY09fCL_zjkvDSaSmAiH3m-MyZ_lxCkDhd5C0WX78M0zbv96wOVY04sSMxphTFh1ZIZr-z3E=w1920-h1080",
-    "https://lh3.googleusercontent.com/tAgeeIo8EqYNCfATH_sgfdm0BKJ6PqNr1YDJ7ynzO_5A47QAfKd_7nTfNA3gzOXC-Rom9v8F3P-XRY2HMp780IpJq6S6Xx5QY4KA6RYw22xZqQ=w1920-h1080",
-    "https://lh3.googleusercontent.com/vIVGlKE_AopxH3eeDMK2G9dcadcMbzM7TGcrW-Y-aN7-QMMmh7amEZeH549Vajf83W1b1P9yyK6l_mZQWX_agmvNJt0WmJKjTlz2-H8YWDLQ-5c=w1920-h1080",
-    "https://lh3.googleusercontent.com/65MHBv5Y8owqJgz9kmWmqRZoSIySxNnz-CMWoSEwPFmBvI1AhUC1N7IgTwW7mQN9cKTOE2zQArSQb5dREcHqixUg6CAojpfe58MqcMfg_RdXxg=w1920-h1080",
-    "https://lh3.googleusercontent.com/kzFFCQREB8g2DgI86nZj57iq4Rx-sFtOHkOJlb2Hp8aakYz3D4xU9UeyOGwtkmS7jayZAythZ5wVKDlrH58k_jdslt7mWymZg3EkyloHee13GA=w1920-h1080",
-    "https://lh3.googleusercontent.com/pSmINLgPJPGP2dBsUyr0mI6n80OyB_-NFUPau57-uMI-BL3PhUJ-WCBWVQx5fuMv4g6kAvaZzMvpv7LHhcdhSxxgPZD4Wrj9SOi8QhwPRRkm_4c=w1920-h1080"
-   ],
-   "corretor": "Telecasa",
-   "publicadoEm": "2026-08-03T17:28:09"
   },
   {
    "id": "kenlo-84103155",
