@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T16:01:08.408Z",
+ "gerado": "2026-12-11T16:01:15.218Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2468,12 +2468,19 @@
    "pretensao": "Venda",
    "tipo": "Terreno",
    "valorVenda": 220000,
+   "condominio": 0,
+   "iptu": 0,
    "areaTotal": 248.44,
-   "descricao": "VENDE-SE LOTE NO CONDOMINIO BRAHMAN I , LOTE DE ESQUINA.ACEITA PERMUTA/ CARRO NO VALOR TOTAL.",
-   "caracteristicas": "Condomínio fechado",
+   "quartos": 0,
+   "suites": 0,
+   "banheiros": 0,
+   "vagas": 0,
+   "descricao": "Terreno à venda no bairro Recreio dos Bandeirantes, em Uberaba. A área total é de 248,44 m². Fica no condomínio Brahman I. Valor de venda de R$ 220.000,00. Aceita financiamento. O imóvel está desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
+   "caracteristicas": "Interfone, Portão eletrônico, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Condomínio fechado",
    "bairro": "Recreio dos Bandeirantes",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
+   "andar": "0",
    "empreendimento": "Brahman I",
    "destaque": false,
    "fotos": [
