@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T13:29:51.855Z",
+ "gerado": "2026-12-11T13:38:13.775Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -1061,13 +1061,14 @@
    "valorVenda": 370000,
    "condominio": 585,
    "iptu": 0,
+   "areaUtil": 52,
    "areaTotal": 52.87,
    "quartos": 2,
    "suites": 1,
    "banheiros": 2,
    "vagas": 1,
    "descricao": "Um apartamento à venda no bairro Jardim do Lago, em Uberaba, com as informações abaixo. A área total é de 52,87 m². São 2 quartos (sendo 1 suíte), 2 banheiros e 1 vaga de garagem. Fica no Condominio Debran Residence. Valor de venda de R$ 370.000,00. Condomínio de R$ 585,00. Aceita financiamento. Entre em contato com a Telecasa Imobiliária para agendar sua visita.",
-   "caracteristicas": "Piscina, Churrasqueira, Armários na cozinha, Armários no banheiro, Armários nos quartos, Elevador, Sacada",
+   "caracteristicas": "Elevador, Interfone, Portão eletrônico, Sacada, Portaria 24hs, Academia, Churrasqueira, Piscina, Playground, Quadra poliesportiva, Car Wash, Sala de Jogos, Coworker, Mini Mercado, Área de serviço, Banheiro, Cozinha, Dormitórios, Armários na cozinha, Armários no banheiro, Armários nos quartos",
    "bairro": "Jardim do Lago",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
