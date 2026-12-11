@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T13:18:20.496Z",
+ "gerado": "2026-12-11T13:21:35.813Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -843,13 +843,14 @@
    "banheiros": 2,
    "vagas": 1,
    "descricao": "Conheça este apartamento à venda, localizado no bairro Jardim Alexandre Campos, em Uberaba. O imóvel tem 74 m² de área construída e 130 m² de terreno. Tem 3 quartos (sendo 1 suíte), 2 banheiros e 1 vaga de garagem. Fica no Edificio Caravelas. Valor de venda de R$ 350.000,00. Condomínio de R$ 350,00. Aceita financiamento. O imóvel está desocupado. Fale com a Telecasa Imobiliária para mais informações e para agendar uma visita.",
-   "caracteristicas": "Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Piso de taco",
+   "caracteristicas": "Banheiro, Dormitórios, Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Piso de taco",
    "bairro": "Jardim Alexandre Campos",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
    "empreendimento": "Edificio Caravelas",
    "destaque": false,
    "fotos": [
+    "https://lh3.googleusercontent.com/04Rm0mK7qtlqwqXSxb3bevo7Ohs0HKkgKnN_uwKEdrF6YU8a5FVU-qlxutsQFe2403djzmwIFXHcpyYzxyopwRwVhu8Inf-S9uwrH08mxbSMxA=w1920-h1080",
     "https://lh3.googleusercontent.com/UeXj6MteGRYiUi44JneBi2DFM-cByIUf9IOZDYnIJmfjP8wccB517wXALnxCiAB9HDqpWvMFMA_YBJLZC7UDDTgvKJQg73XzbP3aLcMwxTr1FbEH=w1920-h1080",
     "https://lh3.googleusercontent.com/FmbFunyANSP8OGJdWYDWFwDyKRinx8oIny5aVNEnri_p81YqLae3hzUQ7Zh1ZvAH4QxDibTqGKLaAViH79tkwsc8kY2fgLg04YaEfA3qEjNPww=w1920-h1080",
     "https://lh3.googleusercontent.com/3wHYl6WP2Y4Q4mDSutCtAN5mHDiKdXzOXcl8DHuQarEmUL-bvKVZVExvOYB1ddWHJuqTCcNdCP-KDE84YA58gLIJ5jL_ThHr92kVsSVv55upNDZu=w1920-h1080",
@@ -862,11 +863,9 @@
     "https://lh3.googleusercontent.com/SVHOGFieLzvLSsK6ZdGKpQi5G917-fxW-ldBXhKasfKiFQ_4iK0R4dUkmRtfevhJl0oe4i3KTyvLbM5Z-atTtBus5cgSSrAbVBuhJ33OfYvvsv8=w1920-h1080",
     "https://lh3.googleusercontent.com/vEkz2TX86arJYkcatpTTXWJCYuhEvdqo5B_wCUxdpXdx0Tmu-Xe9i-miKY84e03fc4uH_E-qr0-VSZ1f7n6YYRgNP7LKIqLBoYK4eq7tu0T5k1Or=w1920-h1080",
     "https://lh3.googleusercontent.com/94khTH4Oj8C3hIIvyWBPM-jMOvJSHACdt-HzdfIcZeF_mMk6hT1X4boQINdVTBa6jVjLq-lKY32iTovUqobRafmtuB4b1OEgXmipz6iDkj3ucZsO=w1920-h1080",
-    "https://lh3.googleusercontent.com/04Rm0mK7qtlqwqXSxb3bevo7Ohs0HKkgKnN_uwKEdrF6YU8a5FVU-qlxutsQFe2403djzmwIFXHcpyYzxyopwRwVhu8Inf-S9uwrH08mxbSMxA=w1920-h1080",
     "https://lh3.googleusercontent.com/DLAn7MArNeR2ipE4qfCvWETmf3woenfMQQEBtZM7dCqNJhNa9DS5bjuqGcMcsYJ3mvMDlfiVoRSAI-lnKu7MLxpE-90b0IhcEhWOiJmCtFIs6sdv=w1920-h1080",
     "https://lh3.googleusercontent.com/wYuAPLvO_aMjbVntzeqOHJnPMWRjlkpcg49ziGT3fS4Jj03R82ztH0BrPNbFD7yZAe9CnxmmNrTynCggrdgP0FSRsJSVbnOywGa3qncqCKRkor1E=w1920-h1080",
-    "https://lh3.googleusercontent.com/ZTrBINixELqOZvb-G1JW-q4JpXEZ5gCgSzvpoYot1nQguWIuh5N8MdisNnYpxoxXTHEI01Emt7AkzjZpqVJKtMFhPTNH0KLVSeYJiV-M0TJdrrc=w1920-h1080",
-    "https://lh3.googleusercontent.com/q830Y-rP7xPKimX2hv_ybeP5Hu-7DVwh4JJCKxi5ts-JPWTGZ2BpzdkCJCzmWMlXFlpfzFZxp28cADQaGdziUrDNxqsIOhFRtrQr10IoActGaA=w1920-h1080"
+    "https://lh3.googleusercontent.com/ZTrBINixELqOZvb-G1JW-q4JpXEZ5gCgSzvpoYot1nQguWIuh5N8MdisNnYpxoxXTHEI01Emt7AkzjZpqVJKtMFhPTNH0KLVSeYJiV-M0TJdrrc=w1920-h1080"
    ],
    "corretor": "Telecasa",
    "publicadoEm": "2026-10-14T15:23:15"
