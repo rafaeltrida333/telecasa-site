@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:46:01.549Z",
+ "gerado": "2026-12-11T15:46:18.040Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2185,6 +2185,7 @@
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 475000,
+   "iptu": 0,
    "areaUtil": 193,
    "areaTotal": 360,
    "quartos": 3,
