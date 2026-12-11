@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T15:51:10.620Z",
+ "gerado": "2026-12-11T15:52:46.394Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2406,10 +2406,14 @@
    "pretensao": "Venda",
    "tipo": "Apartamento",
    "valorVenda": 180000,
+   "condominio": 0,
+   "iptu": 0,
+   "areaUtil": 40,
    "quartos": 2,
+   "suites": 0,
    "banheiros": 1,
    "vagas": 1,
-   "descricao": "Vende apto no condominio UNIORTE: 02 quartos, sala cozinha, banheiro. Com móveis planejados.Condominio com área de lazer com churrasqueira, piscina e playground.",
+   "descricao": "Apartamento à venda no bairro Recreio dos Bandeirantes, em Uberaba. São 2 quartos, 1 banheiro e 1 vaga de garagem. Fica no condomínio Uniorte. Valor de venda de R$ 180.000,00. Aceita financiamento. Imóvel desocupado. Entre em contato com a Telecasa Imobiliária para agendar sua visita. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
    "caracteristicas": "Piscina, Piso laminado, Portão eletrônico",
    "bairro": "Recreio dos Bandeirantes",
    "cidade": "Uberaba",
@@ -2417,12 +2421,12 @@
    "empreendimento": "Uniorte",
    "destaque": false,
    "fotos": [
+    "https://lh3.googleusercontent.com/yhKHs9pU61PQss308MTvo3tp6WYC1ZSXnnmS1QygTMKq6_txVGYl55GqzQoNIIOr0HGxTe7WzI7rktwconjSbW-JI36RXyw56z0wqypsbWJLxPU=w1920-h1080",
     "https://lh3.googleusercontent.com/8A0M5-U1IrLzOmySPCXip680-zzhomgm1HV3Xl0HHPljiUnD_acg_wOskdJflIvVCsmbPcbh-luosgXe8n7xkF6YWmy_B0qZK4AznG6YzMDmgUY=w1920-h1080",
     "https://lh3.googleusercontent.com/yUbdjI19On1vQdxY5cVgLbUIKPmTKEiOnrRRht9vlKVpn4TJI-er2RYIr5vjiWe7qv6AD6EkZ32qBuwfu8K_rpycYeJAb7hrsd3xsCbqXY4Hqw=w1920-h1080",
     "https://lh3.googleusercontent.com/HtDBmtQjAO53Hja6sUqNE94GHv_rO0loiZbV8aMzmoNbOpoRyiQCuEMyBNRAiPNKM3AXLAkMhNIVa-a7TSdiS-1bYzdU6c7mK9t7gTsXO2OTk6M=w1920-h1080",
     "https://lh3.googleusercontent.com/-4zUwMCHiyAF35O33y_gu5ouUV7dn5-1pisNYyzKg2au_JQKtEinsCor6qZifH7TLVk5_Zdf-msxwKVv39NwCIKdPO6qc9yrZOXvMY6ok3xFRQ=w1920-h1080",
-    "https://lh3.googleusercontent.com/Jy68k8jG-JP6GrxvdpN2VmpZd9NLa9x7I11vydE7uDqPtC21qxMymXkA-ZqONJCYJAYRxi5yWKGG4_xEjWxhuVP4rlDLX-TKNFMm7W8Tmj7LF5M=w1920-h1080",
-    "https://lh3.googleusercontent.com/yhKHs9pU61PQss308MTvo3tp6WYC1ZSXnnmS1QygTMKq6_txVGYl55GqzQoNIIOr0HGxTe7WzI7rktwconjSbW-JI36RXyw56z0wqypsbWJLxPU=w1920-h1080"
+    "https://lh3.googleusercontent.com/Jy68k8jG-JP6GrxvdpN2VmpZd9NLa9x7I11vydE7uDqPtC21qxMymXkA-ZqONJCYJAYRxi5yWKGG4_xEjWxhuVP4rlDLX-TKNFMm7W8Tmj7LF5M=w1920-h1080"
    ],
    "corretor": "Telecasa",
    "publicadoEm": "2025-09-30T15:35:39"
