@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-11T16:02:04.353Z",
+ "gerado": "2026-12-11T16:04:05.046Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -2355,11 +2355,13 @@
    "pretensao": "Venda",
    "tipo": "Casa",
    "valorVenda": 750000,
+   "iptu": 0,
    "quartos": 3,
    "suites": 1,
    "banheiros": 3,
-   "descricao": "2 quartos1 suíte com banheira Sala e copaCozinha com armários Piscina com churrasqueira SaunaGaragem 3 carros  VALOR: 750.000,00",
-   "caracteristicas": "Piscina, Área de serviço, Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Armário na área de serviço",
+   "vagas": 4,
+   "descricao": "Uma casa à venda no bairro Olinda, em Uberaba, com as informações abaixo. Conta com 3 quartos (sendo 1 suíte) e 3 banheiros. Valor de venda de R$ 750.000,00. Aceita financiamento. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
+   "caracteristicas": "Interfone, Churrasqueira, Piscina, Quintal, Sauna, Banheiro, Cozinha, Dormitórios, Área de serviço, Lavanderia, Copa, Armários na cozinha, Armários no banheiro, Armários nos quartos, Armário na área de serviço",
    "bairro": "Olinda",
    "cidade": "Uberaba",
    "aceitaNegociacao": false,
