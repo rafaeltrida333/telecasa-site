@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-16T14:25:55.638Z",
+ "gerado": "2026-12-16T14:28:54.359Z",
  "substituiKenlo": true,
  "imoveis": [
   {
@@ -11,9 +11,11 @@
    "valorAluguel": 3000,
    "condominio": 0,
    "iptu": 0,
+   "quartos": 3,
    "suites": 2,
    "banheiros": 3,
    "descricao": "Ótima opção de apartamento para alugar no bairro Sao Sebastião, em Uberaba. Conta com 3 banheiros. Aluguel de R$ 3.000,00 por mês. O imóvel está desocupado. Agende uma visita com a Telecasa Imobiliária e conheça pessoalmente. Peça mais fotos e informações sobre este imóvel e as condições de negócio pelo nosso atendimento.",
+   "caracteristicas": "Elevador, Interfone, Portão eletrônico, Churrasqueira, Piscina, Área de serviço, Banheiro, Corredor, Cozinha, Dormitórios, Sala",
    "bairro": "SAO SEBASTIÃO",
    "cidade": "UBERABA",
    "aceitaNegociacao": false,
