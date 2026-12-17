@@ -1,7 +1,38 @@
 {
- "gerado": "2026-12-16T19:56:10.357Z",
+ "gerado": "2026-12-17T13:17:55.662Z",
  "substituiKenlo": true,
  "imoveis": [
+  {
+   "id": "crm-fwvaqkz090ebpe7",
+   "codigo": "TE0028",
+   "titulo": "Lote de 300 m² no 1º Bairro Planejado de Uberaba — Smart Urba | Parcelas a partir de R$ 699",
+   "pretensao": "Venda",
+   "tipo": "Terreno",
+   "valorVenda": 112900,
+   "condominio": 0,
+   "iptu": 0,
+   "areaUtil": 300,
+   "areaTotal": 300,
+   "quartos": 0,
+   "suites": 0,
+   "banheiros": 0,
+   "descricao": "Terreno à venda no Smart Urba, o primeiro bairro totalmente planejado de Uberaba, em uma localização estratégica e de grande potencial de valorização.\r\n\r\nTerreno a partir de 300 m² (ótimo aproveitamento para construir do seu jeito)\r\n\r\nParcelas a partir de R$ 699,00 financiamento direto com a loteadora. \"NEGATIVADOS TEM OPORTUNIDADE DE COMPRA\"\r\n\r\nInfraestrutura completa e projeto paisagístico\r\n\r\nPraça de esportes para lazer e qualidade de vida\r\n\r\nMonitoramento 24h e associação de moradores\r\n\r\nGaranta seu espaço em um bairro pensado para o futuro. Entre em contato com a Telecasa Imobiliária para agendar sua visita, solicitar mais fotos e conferir as condições facilitadas de negócio com nossa equipe.",
+   "bairro": "Boa Vista",
+   "cidade": "Uberaba",
+   "aceitaNegociacao": false,
+   "empreendimento": "Smart Urba",
+   "destaque": false,
+   "fotos": [
+    "fwvaqkz090ebpe7_whats_app_image_2026_12_17_at_9_55_ils9bzvowe_27AM",
+    "fwvaqkz090ebpe7_17a1xas2s2v_98how9w0lm",
+    "fwvaqkz090ebpe7_2znezkmjqn3_0fbs8n8w81",
+    "fwvaqkz090ebpe7_whats_app_image_2026_12_17_at_9_42_9m7ff5msv2_20AM",
+    "fwvaqkz090ebpe7_whats_app_image_2026_12_17_at_9_46_g1dwkb4s0b_46AM",
+    "fwvaqkz090ebpe7_whats_app_image_2026_12_17_at_9_55_lgj0u98y2e_28AM"
+   ],
+   "corretor": "Telecasa",
+   "publicadoEm": "2026-12-17T13:17:47"
+  },
   {
    "id": "crm-vk06q6hp5o6cdlg",
    "codigo": "AP0116",
