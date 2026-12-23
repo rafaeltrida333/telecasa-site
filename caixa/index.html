@@ -77,18 +77,19 @@ td button{min-height:38px;padding:0 10px;font-size:14px}
 .alerta{background:var(--warn);color:var(--warni);border-radius:10px;padding:10px 12px;font-size:15px;margin-bottom:12px}
 .alerta:empty{display:none}
 </style>
-<header class="top"><div><h1 id="lojaNome">Caixa e Estoque</h1><div class="who" id="who"></div></div><div class="conta" id="conta" hidden><button type="button" id="minhaSenha">Trocar senha</button><button type="button" id="sair">Sair</button></div><nav class="tabs" aria-label="Seções"><a href="#caixa" data-v="caixa" hidden>Caixa</a><a href="#clientes" data-v="clientes" hidden>Clientes</a><a href="#estoque" data-v="estoque" hidden>Estoque</a><a href="#relatorio" data-v="relatorio" hidden>Relatório</a><a href="#valor" data-v="valor" hidden>Valor do estoque</a><a href="#equipe" data-v="equipe" hidden>Equipe e loja</a></nav></header>
+<header class="top"><div><h1 id="lojaNome">Caixa e Estoque</h1><div class="who" id="who"></div></div><div class="conta" id="conta" hidden><button type="button" id="minhaSenha">Trocar senha</button><button type="button" id="sair">Sair</button></div><nav class="tabs" aria-label="Seções"><a href="#caixa" data-v="caixa" hidden>Caixa</a><a href="#clientes" data-v="clientes" hidden>Clientes</a><a href="#estoque" data-v="estoque" hidden>Estoque</a><a href="#relatorio" data-v="relatorio" hidden>Relatório</a><a href="#valor" data-v="valor" hidden>Valor do estoque</a><a href="#equipe" data-v="equipe" hidden>Equipe e loja</a><a href="#lojas" data-v="lojas" hidden>Lojas</a></nav></header>
 <div class="note" id="note"></div>
 <main>
 <section class="view on" id="v-load"><div class="card lock"><h2>Verificando seu acesso…</h2><p class="sub">Só um instante.</p></div></section>
 <section class="view" id="v-sem"><div class="card lock"><h2>Sem acesso a esta loja</h2><p>Sua conta ainda não tem acesso ou o acesso foi desativado. Fale com o dono da loja.</p><button type="button" id="semSair">Sair</button></div></section>
 <section class="view" id="v-login"><div class="card lock" style="text-align:left">
  <div id="loginBox"><h2>Entrar</h2>
-  <form id="fLogin" autocomplete="on"><label style="display:block">E-mail<input id="lgE" type="email" autocomplete="username" required></label><label style="display:block;margin-top:10px">Senha<input id="lgS" type="password" autocomplete="current-password" required></label>
+  <form id="fLogin" autocomplete="on"><label style="display:block">Usuário ou e-mail<input id="lgE" autocomplete="username" autocapitalize="none" spellcheck="false" required></label><label style="display:block;margin-top:10px">Senha<input id="lgS" type="password" autocomplete="current-password" required></label>
   <div class="acts"><button class="red" style="flex:1">Entrar</button></div><button type="button" class="lnk" id="esqueci" style="margin-top:8px">Esqueci minha senha</button><div class="msg" id="msgLogin"></div></form></div>
- <div id="primeiroBox" hidden><h2>Primeiro acesso</h2><p class="sub" style="margin-top:0">Crie a conta do dono da loja. Ela tem acesso a tudo e é quem cria os acessos da equipe.</p>
-  <form id="fPrim" autocomplete="off"><div class="grid3"><label>Nome da loja<input id="prL"></label><label>Seu nome<input id="prN" required></label><label>Seu e-mail<input id="prE" type="email" required autocomplete="username"></label><label>Senha (mín. 6)<input id="prS" type="password" minlength="6" required autocomplete="new-password"></label><label>Repita a senha<input id="prS2" type="password" minlength="6" required autocomplete="new-password"></label></div>
-  <div class="acts"><button class="red">Criar conta do dono</button></div><div class="msg" id="msgPrim"></div></form></div>
+ <div id="primeiroBox" hidden><h2>Primeiro acesso ao sistema</h2><p class="sub" style="margin-top:0">Crie a conta do administrador geral. Ela vê todas as lojas, cria cada loja e define o dono de cada uma.</p>
+  <form id="fPrim" autocomplete="off"><div class="grid3"><label>Seu nome<input id="prN" required></label><label>Seu e-mail<input id="prE" type="email" required autocomplete="username"></label><label>Senha (mín. 6)<input id="prS" type="password" minlength="6" required autocomplete="new-password"></label><label>Repita a senha<input id="prS2" type="password" minlength="6" required autocomplete="new-password"></label></div>
+  <div class="acts"><button class="red">Criar conta de administrador</button></div><div class="msg" id="msgPrim"></div></form>
+  <div id="verifBox" hidden><p id="verifTxt">Enviamos um link de confirmação para <b id="verifEm"></b>. Abra seu e-mail, clique no link e depois toque em “Já confirmei”.</p><div class="acts"><button type="button" class="red" id="jaConf" style="flex:1">Já confirmei</button><button type="button" id="reenv">Reenviar e-mail</button><button type="button" id="verifSair">Sair</button></div><div class="msg" id="msgVerif"></div></div></div>
 </div></section>
 
 <!-- ================= CAIXA ================= -->
@@ -391,16 +392,26 @@ td button{min-height:38px;padding:0 10px;font-size:14px}
  </div>
  <div class="card" id="eqCard">
   <h2>Cargos</h2>
-  <p class="sub" style="margin-top:0">Cada pessoa entra com o próprio e-mail e senha. O cargo define o que ela vê e pode fazer, e o servidor garante isso.</p>
+  <p class="sub" style="margin-top:0">Cada pessoa entra com o próprio usuário (ou e-mail) e senha. O cargo define o que ela vê e pode fazer, e o servidor garante isso.</p>
   <div class="funcs" id="funcs"></div>
  </div>
  <div class="card" id="addCard"><h2>Criar acesso para uma pessoa</h2>
-  <form id="fAdd" autocomplete="off"><div class="grid3"><label>Nome<input id="adN" required></label><label>E-mail<input id="adE" type="email" required></label><label>Senha inicial<input id="adS" required minlength="6" placeholder="mínimo 6 caracteres"></label></div>
+  <form id="fAdd" autocomplete="off"><div class="grid3"><label>Nome<input id="adN" required></label><label>Usuário ou e-mail<input id="adE" required autocapitalize="none" spellcheck="false" placeholder="ex.: maria ou maria@email.com"></label><label>Senha inicial<input id="adS" required minlength="6" placeholder="mínimo 6 caracteres"></label></div>
   <div style="margin:12px 0 6px;font-size:14px;font-weight:600">Cargos (pode marcar mais de um)</div><div id="addFcs"></div>
   <div class="acts"><button class="red">Criar acesso</button></div><div class="msg" id="msgAdd"></div></form></div>
  <div class="card" id="memCard"><h2>Pessoas com acesso</h2><div id="mems"></div><div class="msg" id="msgEq"></div></div>
 </section>
+<!-- ================= LOJAS (administrador geral) ================= -->
+<section class="view" id="v-lojas">
+ <div class="card"><h2>Nova loja</h2><p class="sub" style="margin-top:0">Crie a loja e o acesso do dono dela. O dono entra com esse e-mail e senha e cria a própria equipe. Você continua vendo tudo.</p>
+  <form id="fNovaLoja" autocomplete="off"><div class="grid3"><label>Nome da loja<input id="nlN" required></label><label>Nome do dono<input id="nlD" required></label><label>Usuário ou e-mail do dono<input id="nlE" required autocapitalize="none" spellcheck="false" placeholder="ex.: joao.loja"></label><label>Senha inicial do dono<input id="nlS" placeholder="mínimo 6 caracteres"></label></div>
+  <div class="acts"><button class="red">Criar loja</button></div><div class="msg" id="msgNL"></div></form></div>
+ <div class="card"><h2>Lojas <span class="mute" id="lojasN"></span></h2><p class="sub" style="margin-top:0">“Entrar nesta loja” abre o caixa, estoque, relatórios e equipe dela como se você fosse o dono.</p><div id="lojasList"></div><div class="msg" id="msgLojas"></div></div>
+ <div class="card"><div class="bar"><h2>Todas as pessoas com acesso</h2><input id="todosBusca" placeholder="Buscar por nome, e-mail ou loja" style="max-width:300px" aria-label="Buscar pessoa"></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>Nome</th><th>E-mail</th><th>Loja</th><th>Papel</th><th>Situação</th><th class="r">Ações</th></tr></thead><tbody id="todosTab"></tbody></table></div><div class="msg" id="msgTodos"></div></div>
+</section>
 </main>
+<div class="camov" id="senhaOv" hidden role="dialog" aria-label="Trocar senha"><div class="camin"><h2>Trocar minha senha</h2><form id="fSenha"><label style="display:block">Nova senha (mín. 6)<input id="ns1" type="password" minlength="6" required autocomplete="new-password"></label><label style="display:block;margin-top:8px">Repita a nova senha<input id="ns2" type="password" minlength="6" required autocomplete="new-password"></label><div class="acts"><button class="red" style="flex:1">Salvar nova senha</button><button type="button" id="senhaX">Cancelar</button></div><div class="msg" id="msgSenha"></div></form></div></div>
 <div class="camov" id="camOv" hidden role="dialog" aria-label="Leitor de código de barras"><div class="camin"><div class="camv"><video id="camV" playsinline muted></video><i></i></div><div class="msg" id="camMsg"></div><div class="acts"><label class="pick">Usar foto<input type="file" id="camFoto" accept="image/*" capture="environment"></label><button type="button" class="red" id="camX" style="flex:1">Fechar câmera</button></div></div></div>
 <script src="config.js"></script>
 <script src="js/base.js"></script>

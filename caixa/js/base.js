@@ -25,6 +25,13 @@ const qx=(q,un)=>un==='kg'?qtxt(q,'kg')+' de ':String(r3(q)).replace('.',',')+'�
 const nomeP=p=>String(p.nome||'')+(p.varia?' — '+p.varia:'');
 const fone=s=>{let d=String(s||'').replace(/\D/g,'');if(d.length===10||d.length===11)d='55'+d;return d.length>=12?d:''};
 const waLink=(tel,txt)=>{const t=fone(tel);return 'https://wa.me/'+t+'?text='+encodeURIComponent(txt)};
+/* login por nome de usuário: vira um e-mail interno que nunca recebe mensagens */
+const LOGIN_DOM='usuarios.caixa-estoque-lojas.firebaseapp.com';
+const normUser=v=>String(v||'').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,'.').replace(/[^a-z0-9._-]/g,'');
+const paraEmail=v=>{v=String(v||'').trim().toLowerCase();return v.includes('@')?v:normUser(v)+'@'+LOGIN_DOM};
+const ehUsuario=em=>String(em||'').toLowerCase().endsWith('@'+LOGIN_DOM);
+const mostraLogin=em=>ehUsuario(em)?String(em).split('@')[0]:String(em||'');
+const loginOk=v=>{v=String(v||'').trim();return v.includes('@')?/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v):normUser(v).length>=3};
 const note=t=>{$('note').textContent=t};
 function msg(el,t,ok){el=typeof el==='string'?$(el):el;if(!el)return;el.textContent=t;el.style.color=ok===true?'var(--ok)':ok===false?'var(--red)':'var(--mute)'}
 function twoStep(btn,txt,fn){if(btn.dataset.arm){delete btn.dataset.arm;fn();return}const old=btn.textContent;btn.dataset.arm=1;btn.textContent=txt;setTimeout(()=>{if(btn.isConnected&&btn.dataset.arm){delete btn.dataset.arm;btn.textContent=old}},3500)}
@@ -42,11 +49,12 @@ const ALL=Object.fromEntries(Object.keys(PERMS).map(k=>[k,true]));
 /* estado global */
 let db=null,U=null,DL=null,myId=null,isAdm=false,modoLocal=false,teamOk=false,me=null;
 let equipe={},loja={},donoUid=null;
+let lojaAtual=null,souAdmin=false,adminUid=null,lojas={},todos={},lojaInfo=null;
 let prods=new Map(),custos=new Map(),taxas={debito:0,pix:0,credito:{}};
 let clientes=[];
 
 const has=k=>!!(me&&me[k]);
-const can=k=>{switch(k){
+const can=k=>{if(k==='lojas')return souAdmin&&!modoLocal;if(!modoLocal&&!lojaAtual)return false;switch(k){
  case 'equipe':return isAdm||modoLocal;
  case 'valor':case 'custo':return isAdm||modoLocal;
  case 'caixa':return has('caixa')||has('vender');
@@ -115,11 +123,11 @@ function FireDB(X){
 }
 
 /* ===== operações de dados ===== */
-const col=n=>db.collection(n);
+const col=n=>db.collection(n==='usuarios'||n==='lojas'?n:'lojas/'+lojaAtual+'/'+n);
 async function addMov(m){m={...m,ts:Date.now(),dia:hoje()};if(myId)m.por=myId;try{await col('movest').add(m)}catch(e){}}
 /* muda o estoque com trava, para dois caixas não se atropelarem */
 async function mexeEstoque(c,delta,mov){
- if(db._fb){const F=FBX.F,r=F.doc(FBX.db,'produtos/'+pid(c));
+ if(db._fb){const F=FBX.F,r=F.doc(FBX.db,'lojas/'+lojaAtual+'/produtos/'+pid(c));
   if(!mov){await F.updateDoc(r,{estoque:F.increment(r3(delta))});return null}
   const res=await F.runTransaction(FBX.db,async t=>{const s=await t.get(r);if(!s.exists())return null;const p=s.data(),antes=Number(p.estoque)||0,depois=r3(antes+delta);t.update(r,{estoque:depois});return{p,antes,depois}});
   if(res)await addMov({...mov,c:String(c),n:nomeP(res.p),delta:r3(delta),antes:res.antes,depois:res.depois});
