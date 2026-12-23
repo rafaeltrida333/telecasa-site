@@ -547,9 +547,6 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
-    # Sistema de caixa e estoque (app estático com login pelo Firebase), servido em /caixa/
-    if os.path.isdir(os.path.join(ROOT, "caixa")):
-        shutil.copytree(os.path.join(ROOT, "caixa"), os.path.join(OUT, "caixa"))
     imoveis = load_imoveis()
     write_fotos(imoveis)
     write("index.html", page_home(imoveis))
