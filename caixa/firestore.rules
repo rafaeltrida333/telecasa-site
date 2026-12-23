@@ -1,0 +1,89 @@
+rules_version = '2';
+// Regras de segurança do sistema Caixa e Estoque.
+// Cole este texto inteiro em Firebase > Firestore Database > Regras e toque em Publicar.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function logado() { return request.auth != null; }
+    function donoExiste() { return exists(/databases/$(database)/documents/config/dono); }
+    function ehDono() { return logado() && donoExiste() && get(/databases/$(database)/documents/config/dono).data.uid == request.auth.uid; }
+    function meuDoc() { return /databases/$(database)/documents/usuarios/$(request.auth.uid); }
+    function ativo() { return logado() && exists(meuDoc()) && get(meuDoc()).data.get('ativo', false) == true; }
+    function membro() { return ehDono() || ativo(); }
+    function pode(p) { return ehDono() || (ativo() && get(meuDoc()).data.get('perms', {}).get(p, false) == true); }
+    function soEstoque() { return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['estoque']); }
+    function feitoPorMim() { return request.resource.data.get('por', '') == request.auth.uid; }
+
+    // Quem é o dono: criado uma única vez, no primeiro acesso.
+    match /config/dono {
+      allow read: if true;
+      allow create: if logado() && !donoExiste() && request.resource.data.uid == request.auth.uid;
+      allow update, delete: if false;
+    }
+    // Nome da loja aparece na tela de login.
+    match /config/loja {
+      allow read: if true;
+      allow write: if ehDono();
+    }
+    // Outras configurações: só o dono altera.
+    match /config/{doc} {
+      allow read: if membro();
+      allow write: if ehDono();
+    }
+    // Contas da equipe: cada um lê a própria; só o dono cria e muda cargos.
+    match /usuarios/{uid} {
+      allow read: if membro() || (logado() && request.auth.uid == uid);
+      allow write: if ehDono();
+    }
+    // Produtos: estoquista cadastra; caixa e quem estorna só mexem na quantidade.
+    match /produtos/{id} {
+      allow read: if membro();
+      allow create, delete: if pode('estoque');
+      allow update: if pode('estoque') || ((pode('caixa') || pode('estornar')) && soEstoque());
+    }
+    // Valor pago e taxas da maquininha: só o dono vê.
+    match /custos/{id} { allow read, write: if ehDono(); }
+    match /privado/{id} { allow read, write: if ehDono(); }
+    // Vendas
+    match /vendas/{id} {
+      allow read: if pode('relatorio') || pode('caixa') || pode('clientes') || pode('estornar')
+                  || (membro() && (resource.data.get('vend', '') == request.auth.uid || resource.data.get('por', '') == request.auth.uid));
+      allow create: if pode('caixa') && feitoPorMim();
+      allow update, delete: if pode('estornar');
+    }
+    // Pedidos do vendedor esperando o caixa
+    match /abertos/{id} {
+      allow read: if pode('caixa') || pode('vender');
+      allow create: if pode('vender') && request.resource.data.get('vend', '') == request.auth.uid;
+      allow update: if pode('caixa') || pode('vender');
+      allow delete: if pode('caixa');
+    }
+    // Clientes
+    match /clientes/{id} {
+      allow read: if membro();
+      allow create, update: if pode('caixa') || pode('vender') || pode('clientes') || pode('estornar');
+      allow delete: if pode('clientes');
+    }
+    // Histórico do estoque: ninguém apaga nem altera.
+    match /movest/{id} {
+      allow read: if pode('estoque');
+      allow create: if membro() && feitoPorMim();
+      allow update, delete: if false;
+    }
+    // Gaveta e turno do caixa
+    match /caixa/{doc} {
+      allow read, write: if pode('caixa') || pode('estornar');
+    }
+    match /caixamov/{id} {
+      allow read: if pode('caixa') || pode('relatorio');
+      allow create: if (pode('caixa') || pode('estornar')) && feitoPorMim();
+      allow update, delete: if false;
+    }
+    // Fechamentos de caixa
+    match /turnos/{id} {
+      allow read: if pode('caixa') || pode('relatorio');
+      allow create: if pode('caixa');
+      allow update, delete: if ehDono();
+    }
+  }
+}
