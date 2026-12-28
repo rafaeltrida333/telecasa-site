@@ -279,10 +279,10 @@ function tab(o){curT=o;const t=o.t;$('tbh').textContent='Quadra '+o.q+', lote '+
  const R=(a,b,c)=>{const r=el('div','row'+(c?' big':''));r.append(el('span',null,a),el('b',null,'R$ '+b));return r};
  const B=[R('Valor total',t.vt)];if(t.ds){B.push(R('Desconto da tabela',t.ds));B.push(R('Valor com desconto',t.vd,1))}
  for(const [n,it] of t.pl){const g=el('div','grp pl');g.append(el('h4',null,n));for(const [a,b] of it)g.append(R(a,b));B.push(g)}
- $('tbb').replaceChildren(...B);$('tbw').hidden=false;$('tbf').focus()}
+ if(t.ob){const n=el('p','nt',t.ob);n.style.cssText='background:#fff4d6;color:#5b4300;border-radius:8px;padding:8px 10px';B.splice(t.ds?3:1,0,n)}$('tbb').replaceChildren(...B);$('tbw').hidden=false;$('tbf').focus()}
 $('tbf').onclick=()=>{$('tbw').hidden=true};$('tbw').onclick=e=>{if(e.target===$('tbw'))$('tbw').hidden=true};
 addEventListener('keydown',e=>{if(e.key==='Escape')$('tbw').hidden=true});
-$('tbc').onclick=async()=>{const o=curT,t=o.t;const x=[nm(o)+' · Quadra '+o.q+', lote '+o.n+' ('+t.a+' m²)','Valor total: R$ '+t.vt,...(t.ds?['Desconto: R$ '+t.ds,'Valor com desconto: R$ '+t.vd]:[]),''];for(const [n,it] of t.pl){x.push(n+':');for(const [a,b] of it)x.push('• '+a+': R$ '+b);x.push('')}x.push('Valores da tabela de preços, sujeitos a alteração.');
+$('tbc').onclick=async()=>{const o=curT,t=o.t;const x=[nm(o)+' · Quadra '+o.q+', lote '+o.n+' ('+t.a+' m²)','Valor total: R$ '+t.vt,...(t.ds?['Desconto: R$ '+t.ds,'Valor com desconto: R$ '+t.vd]:[]),''];for(const [n,it] of t.pl){x.push(n+':');for(const [a,b] of it)x.push('• '+a+': R$ '+b);x.push('')}x.push(t.ob||'Valores da tabela de preços, sujeitos a alteração.');
  try{await navigator.clipboard.writeText(x.join('\n'));$('tbc').textContent='Copiado'}catch(e){$('tbc').textContent='Não foi possível copiar'}setTimeout(()=>$('tbc').textContent='Copiar valores',1800)};
 const PP=new Map();let mv=0,last=0;
 cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);if(!PP.size)mv=0;PP.set(e.pointerId,[e.clientX,e.clientY]);if(PP.size>1)mv=99});
