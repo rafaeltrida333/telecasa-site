@@ -547,6 +547,8 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, "assets"), os.path.join(OUT, "assets"))
+    if os.path.isdir(os.path.join(ROOT, "lotes")):
+        shutil.copytree(os.path.join(ROOT, "lotes"), os.path.join(OUT, "lotes"))
     imoveis = load_imoveis()
     write_fotos(imoveis)
     write("index.html", page_home(imoveis))
