@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>Lotes · TeleCasa</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+:root{color-scheme:dark;--bg:#20262b;--ink:#fff;--mut:#c9d1d6;--card:#2d353b;--ac:#f28c28}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+[hidden]{display:none!important}
+.btn{height:48px;border:0;border-radius:10px;background:var(--ac);color:#1b1206;font-weight:700;padding:0 20px;cursor:pointer}
+.btn2{height:44px;border:1px solid #66727b;border-radius:22px;background:none;padding:0 16px;cursor:pointer}
+.fld{display:grid;gap:6px;margin-bottom:14px}
+.fld input,.fld select{height:48px;border-radius:10px;border:1px solid #66727b;background:#1a1f23;padding:0 14px;font-size:16px}
+.err{color:#ff8a80;min-height:22px;margin:4px 0 0}
+.brand{font-weight:800;letter-spacing:-.01em}.brand b{color:var(--ac)}
+</style></head><body>
+<style>
+#entrar{flex:1;overflow:auto;display:grid;place-items:center;padding:24px 16px;background:radial-gradient(120% 80% at 50% 0,#2f3a42,#20262b 70%)}
+#entrar form{width:min(100%,380px)}
+#entrar h1{font-size:40px;line-height:1.05;margin:0}
+#entrar .sl{color:var(--mut);margin:6px 0 26px}
+#entrar .btn{width:100%}
+#esq{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;padding:12px 0;margin-top:6px}
+</style>
+<section id="entrar" hidden><form id="fl" novalidate>
+<h1 class="brand">Tele<b>Casa</b></h1>
+<p class="sl">Não é o que se vende, é como se vende.<br>Entre para ver os mapas de lotes.</p>
+<label class="fld">E-mail<input id="le" type="email" autocomplete="username" required></label>
+<label class="fld">Senha<input id="ls" type="password" autocomplete="current-password" required></label>
+<button class="btn" id="lb">Entrar</button>
+<p class="err" id="lr" role="alert"></p>
+<button type="button" id="esq">Esqueci minha senha</button>
+</form></section>
+<style>
+#home{flex:1;overflow:auto;padding:20px 16px calc(28px + env(safe-area-inset-bottom,0px))}
+#home .top,#adm .top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:900px;margin:0 auto 18px}
+#home .top .brand,#adm .top .brand{font-size:24px;flex:1 0 auto}
+#home h2{font-size:30px;line-height:1.1;margin:0 auto 4px;max-width:900px}
+#home .val{color:var(--mut);margin:0 auto 20px;max-width:900px}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px;max-width:900px;margin:0 auto}
+#cards a{display:block;border-radius:16px;overflow:hidden;background:var(--card);color:inherit;text-decoration:none;border:2px solid transparent}
+#cards a:hover{border-color:#fff}
+#cards .ph{height:190px;background-size:cover;background-position:center;background-color:#3a4a35}
+#cards div.t{padding:14px 16px 16px}
+#cards b{display:block;font-size:22px;line-height:1.15}
+#cards span{color:var(--mut);font-size:15px}
+#bloq{max-width:520px;margin:40px auto;text-align:center}
+#bloq h2{margin-bottom:10px}
+</style>
+<section id="home" hidden>
+<div class="top"><div class="brand">Tele<b>Casa</b></div><button class="btn2" id="badm" hidden>Administrar acessos</button><button class="btn2" id="bsair">Sair</button></div>
+<div id="hok"><h2 id="hn"></h2><p class="val" id="hv"></p><div id="cards"></div></div>
+<div id="bloq" hidden><h2>Acesso não liberado</h2><p class="val" id="bm"></p><p class="val">Fale com a TeleCasa pelo WhatsApp (34) 99939-4386.</p></div>
+</section>
+<style>
+#adm{flex:1;overflow:auto;padding:20px 16px 40px}
+#adm .wrap{max-width:900px;margin:0 auto}
+#adm h2{font-size:26px;margin:0 0 4px}
+#adm .card{background:var(--card);border-radius:14px;padding:16px;margin:16px 0}
+#adm h3{margin:0 0 12px;font-size:19px}
+#adm .row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:0 14px}
+#adm .chk{display:flex;gap:16px;flex-wrap:wrap;margin:0 0 14px}
+#adm .chk label{display:flex;align-items:center;gap:8px;min-height:44px;background:#1a1f23;border-radius:10px;padding:0 14px;cursor:pointer}
+#adm .chk input{width:20px;height:20px;accent-color:var(--ac)}
+#adm .qk{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 14px}
+#adm .qk button{height:40px;border-radius:20px;border:1px solid #66727b;background:none;padding:0 12px;cursor:pointer}
+#adm .acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#adm .ok{color:#8be28f;min-height:22px;margin:6px 0 0}
+#ul{display:grid;gap:10px}
+#ul .u{display:flex;align-items:center;gap:12px;background:#1a1f23;border-radius:12px;padding:12px 14px;flex-wrap:wrap}
+#ul .u div{flex:1;min-width:200px}
+#ul .u b{display:block}
+#ul .u span{color:var(--mut);font-size:14px}
+#ul .tag{font-size:13px;font-weight:700;padding:4px 10px;border-radius:12px}
+.t-ok{background:#1f6b35;color:#fff}.t-ven{background:#8a5a00;color:#fff}.t-blo{background:#8b1d1d;color:#fff}
+#ul .u button{height:40px;border-radius:20px;border:1px solid #66727b;background:none;padding:0 14px;cursor:pointer}
+</style>
+<section id="adm" hidden><div class="wrap">
+<div class="top"><div class="brand">Tele<b>Casa</b></div><button class="btn2" id="avol">← Mapas</button><button class="btn2" id="asair">Sair</button></div>
+<h2>Administrar acessos</h2><p class="val" style="color:var(--mut);margin:0">Crie o login de cada pessoa, escolha os empreendimentos e até quando o acesso vale.</p>
+<div class="card"><h3 id="fh">Novo acesso</h3>
+<form id="fu" novalidate>
+<div class="row2"><label class="fld">Nome<input id="un" required></label><label class="fld">E-mail (login)<input id="ue" type="email" autocomplete="off" required></label></div>
+<div class="row2"><label class="fld" id="usl">Senha (mínimo 6 caracteres)<input id="us" type="text" autocomplete="new-password"></label><label class="fld">Acesso válido até<input id="uv" type="date" required></label></div>
+<div class="qk"><button type="button" data-d="7">+7 dias</button><button type="button" data-d="30">+30 dias</button><button type="button" data-d="90">+90 dias</button><button type="button" data-d="365">+1 ano</button></div>
+<div class="chk" role="group" aria-label="Empreendimentos liberados"><label><input type="checkbox" id="pd"> Damha Fit II</label><label><input type="checkbox" id="pu"> Smart e Estilo Urba</label><label id="lat" hidden><input type="checkbox" id="ua"> Acesso ativo</label></div>
+<div class="acts"><button class="btn" id="usv">Criar acesso</button><button type="button" class="btn2" id="ucn" hidden>Cancelar edição</button></div>
+<p class="err" id="ur" role="alert"></p><p class="ok" id="uo" role="status"></p>
+</form></div>
+<div class="card"><h3>Acessos criados</h3><div id="ul"><p style="color:var(--mut)">Carregando…</p></div></div>
+<div class="card"><h3>Atualizar dados dos mapas</h3><p style="color:var(--mut);margin-top:0">Envie o arquivo de dados que o Claude preparar (urba.json ou damha.json). Ele substitui a disponibilidade e os valores daquele empreendimento.</p>
+<div class="acts"><label class="btn2" style="display:inline-flex;align-items:center;cursor:pointer">Escolher arquivo<input id="fj" type="file" accept=".json,application/json" hidden></label><span id="fjn" style="color:var(--mut)"></span></div>
+<p class="err" id="fr" role="alert"></p><p class="ok" id="fo" role="status"></p></div>
+</div></section>
+<style>
+#app{flex:1;display:flex;flex-direction:column;min-height:0}
+header{padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+#bk{height:44px;border-radius:22px;border:1px solid #66727b;background:none;padding:0 14px;cursor:pointer;flex:none}
+h2{font-size:21px;line-height:1.1;margin:0;font-weight:700;flex:1}
+h2 small{display:block;font-size:13px;font-weight:400;margin-top:4px;color:var(--mut)}
+#b{display:flex;gap:8px}
+#b input{width:215px;height:44px;border-radius:8px;border:1px solid #66727b;background:var(--card);padding:0 12px}
+#b button{height:44px;border:0;border-radius:8px;background:#fff;color:#20262b;padding:0 16px;font-weight:600;cursor:pointer}
+#f{display:flex;gap:8px;padding:0 16px 10px;overflow-x:auto}
+#f button{flex:none;height:44px;border-radius:22px;border:2px solid transparent;background:var(--card);padding:0 14px 0 10px;display:flex;align-items:center;gap:8px;cursor:pointer;font-size:15px}
+#f button[aria-pressed=true]{border-color:#fff}
+#f .p{padding:0 14px;border-color:#66727b;font-weight:600}#f .p[aria-pressed=true]{background:#fff;color:#20262b}
+#f i{width:16px;height:16px;border-radius:4px}
+main{position:relative;flex:1;min-height:0;overflow:hidden;background:#3a4a35}
+canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+#z{position:absolute;right:12px;top:12px;display:grid;gap:8px}
+#z button{width:46px;height:46px;border-radius:23px;border:0;background:#fff;color:#20262b;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 1px 5px #0007}
+#c{position:absolute;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-width:420px;background:#fff;color:#20262b;border-radius:12px;padding:14px 16px;display:flex;flex-wrap:wrap;align-items:center;gap:10px;box-shadow:0 3px 16px #0008}
+#c b{display:block;font-size:18px;line-height:1.2}
+#c span{flex:1}
+#c em{font-style:normal;font-weight:600;padding:6px 12px;border-radius:16px;color:#fff}
+#c .x{background:#e6eaec;width:44px;height:44px;border:0;border-radius:8px;font-size:20px;cursor:pointer}
+#c .v{flex-basis:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid #e1e5e8;padding-top:10px}
+#c .v strong{font-size:22px}
+#c .s{height:44px;border:0;border-radius:8px;background:#178a3c;color:#fff;padding:0 18px;font-weight:700;cursor:pointer}
+#l{position:absolute;inset:0;display:grid;place-content:center;background:#20262b;text-align:center;padding:20px}
+@media(max-width:600px){#b{width:100%}#b input{flex:1;width:auto}h2{font-size:19px}}
+</style>
+<section id="app" hidden>
+<header><button id="bk">← Início</button><h2 id="tt"></h2>
+<form id="b"><input id="q" aria-label="Buscar lote" autocomplete="off" autocapitalize="characters"><button>Buscar</button></form></header>
+<div id="f" role="group" aria-label="Mostrar no mapa"></div>
+<main><canvas id="m" role="img" aria-label="Mapa do loteamento com os lotes vendidos em vermelho"></canvas>
+<div id="z"><button id="zi" aria-label="Aproximar">+</button><button id="zo" aria-label="Afastar">−</button><button id="zt" aria-label="Ver o mapa todo" style="font-size:20px">⤢</button></div>
+<div id="c" role="status" hidden></div>
+<div id="l">Carregando o mapa…</div></main>
+</section>
+<style>
+#sim{position:fixed;inset:0;background:#000a;display:flex;align-items:flex-end;justify-content:center;z-index:5}
+#sim>div{background:#fff;color:#20262b;width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;padding:18px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+#sim h3{margin:0;font-size:22px;line-height:1.15}
+#sim .sub{color:#5a646b;margin:2px 0 14px}
+#sim .row{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #e6eaec}
+#sim .row b{white-space:nowrap}
+#sim .big{font-size:20px}
+#sim .grp{background:#f1f4f5;border-radius:10px;padding:10px 12px;margin:10px 0}
+#sim .grp h4{margin:0 0 4px;font-size:15px;color:#178a3c}
+#sim label{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0}
+#sim select,#sim input{height:44px;border-radius:8px;border:1px solid #b9c2c8;background:#fff;color:#20262b;padding:0 10px;font-size:16px}
+#sim input{width:90px}
+#sim .tl{margin:12px 0;padding:0;list-style:none}
+#sim .tl li{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #e6eaec}
+#sim .tl li span:first-child{flex:none;width:92px;color:#5a646b;font-size:14px;padding-top:2px}
+#sim .tl li span:last-child{flex:1}
+#sim .nt{font-size:14px;color:#5a646b;margin:10px 0}
+#sim .bt{display:flex;gap:10px;margin-top:12px}
+#sim .bt button{flex:1;height:48px;border:0;border-radius:10px;font-weight:700;cursor:pointer}
+#cp{background:#178a3c;color:#fff}#fe{background:#e6eaec;color:#20262b}
+</style>
+<div id="sim" hidden><div role="dialog" aria-modal="true" aria-labelledby="sh">
+<h3 id="sh"></h3><p class="sub" id="ss"></p>
+<div class="row"><span>Valor do lote (tabela)</span><b id="sv"></b></div>
+<label>Desconto em R$<input id="dc" type="text" inputmode="decimal" placeholder="0,00" style="width:140px"></label>
+<p class="nt" id="dn" style="margin:0 0 4px"></p>
+<div class="row big" id="rvf"><span>Valor com desconto</span><b id="svf"></b></div>
+<div class="grp"><h4>Entrada</h4>
+<div class="row"><span>Ato, na assinatura do contrato (1,3% Damha)</span><b id="sa"></b></div>
+<label>Parte da imobiliária (negociável), em %<input id="ip" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="6"></label>
+<div class="row"><span id="il">Imobiliária</span><b id="si"></b></div>
+<label>Dividir a parte da imobiliária em<select id="ix"><option value="1">1x</option><option value="2">2x</option><option value="3">3x</option><option value="4">4x</option><option value="5">5x</option></select></label>
+<div class="row"><span>Total da entrada</span><b id="se"></b></div>
+</div>
+<div class="grp"><h4>Depois da entrada</h4>
+<div class="row"><span>36 parcelas mensais, corrigidas pelo IPCA</span><b>R$ 899,00</b></div>
+<div class="row"><span>Parcela 37: saldo devedor</span><b id="sd"></b></div>
+</div>
+<ul class="tl" id="tl"></ul>
+<p class="nt">As 36 parcelas e o saldo devedor têm correção pelo IPCA; os valores acima ainda não incluem essa correção. O desconto é de até R$ 30.000 e o lote não pode ficar abaixo de R$ 160.000. Com desconto, a entrada e o saldo são calculados sobre o valor com desconto. Saldo devedor = valor do lote − entrada − 36 × R$ 899. Simulação ilustrativa, sujeita à aprovação da Damha. Valores da tabela gerada em 01/12/2026.</p>
+<div class="bt"><button id="cp">Copiar simulação</button><button id="fe">Fechar</button></div>
+</div></div>
+<script type="module" src="tc.js"></script>
+<script>
+{
+const TIPOS={v:['Vendido','#d81f26','Vendidos'],d:['Disponível','#178a3c','Disponíveis'],r:['Reservado','#c96f00','Reservados'],e:['Em processo','#1673e6','Em processo']};
+const COR={r:'#ff9408',e:'#1673e6'};
+const $=i=>document.getElementById(i),cv=$('m'),g=cv.getContext('2d');
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+const PROJ={
+ urba:{t:'Smart Urba e Estilo Urba',img:'mapa.jpg',W:3560,H:2144,hint:'Buscar lote, ex.: K 25',kinds:['v','d','r','e'],
+  load:d=>{const st={};[['DISPONIVEIS','d'],['RESERVADOS','r'],['EM_PROCESSO','e']].forEach(([s,k])=>d.status[s].forEach(n=>st[n]=k));const mk=e=>([q,n,m,p])=>({e,q,n,a:m,p:path(p),c:cen(p),k:st[q+n]||'v'});return[...d.lotes.map(mk(false)),...d.estilo.map(mk(true))]},
+  find:t=>{const m=t.replace(/QUADRA|LOTE|QD|LT/g,'').match(/([A-V])\W*0*(\d+)|0*(\d+)\W*([A-V])/);return m&&{q:m[1]||m[4],n:+(m[2]||m[3])}}},
+ damha:{t:'Damha Fit II',img:'damha.jpg',W:3221,H:1813,hint:'Buscar lote, ex.: 5 12',kinds:['v','d'],
+  load:d=>d.lotes.map(([q,n,m,v,p])=>({d:1,q,n,a:m,v,p:path(p),c:cen(p),k:v?'d':'v'})),
+  find:t=>{const m=t.replace(/QUADRA|LOTE|QD|LT/g,' ').match(/(\d+)\D+(\d+)/);return m&&{q:+m[1],n:+m[2]}}}
+};
+const cache={};
+let P0=null,L=[],Q=[],W=1,H=1,pr=null,img,s=1,x=0,y=0,min=.1,sel=null,fil=null,w=0,h=0,raf=0;
+const path=a=>{const p=new Path2D();for(let i=0;i<a.length;i+=2)i?p.lineTo(a[i],a[i+1]):p.moveTo(a[i],a[i+1]);p.closePath();return p};
+const cen=a=>{let A=0,X=0,Y=0,n=a.length;for(let i=0;i<n;i+=2){const j=(i+2)%n,c=a[i]*a[j+1]-a[j]*a[i+1];A+=c;X+=(a[i]+a[j])*c;Y+=(a[i+1]+a[j+1])*c}return[X/3/A,Y/3/A]};
+const dim=o=>(fil&&fil!==o.k)||(pr&&pr!==(o.e?'e':'s'));
+const ask=()=>{raf||=requestAnimationFrame(draw)};
+function clamp(){s=Math.min(Math.max(s,min),4);const mx=w*.5,my=h*.5;x=Math.min(mx,Math.max(w-W*s-mx,x));y=Math.min(my,Math.max(h-H*s-my,y))}
+function draw(){raf=0;if(!img)return;clamp();const d=cv.width/w;g.setTransform(1,0,0,1,0,0);g.fillStyle='#3a4a35';g.fillRect(0,0,cv.width,cv.height);
+ g.setTransform(d*s,0,0,d*s,d*x,d*y);g.imageSmoothingQuality='high';g.drawImage(img,0,0);
+ const txt=s>.42;g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';
+ for(const o of L){if(dim(o)){g.fillStyle='rgba(50,58,64,.78)';g.fill(o.p);continue}
+  if(o.k==='v'){g.fillStyle='rgba(216,31,38,.88)';g.fill(o.p);g.strokeStyle='#ffffffaa';g.lineWidth=Math.max(1,.5/s);g.stroke(o.p)}
+  else if(COR[o.k]){g.fillStyle=COR[o.k];g.fill(o.p);g.strokeStyle='#fff';g.lineWidth=Math.max(1,.5/s);g.stroke(o.p)}
+  if(txt&&o.k==='d'&&o.d){g.font='700 15px system-ui,sans-serif';g.lineWidth=3.5;g.strokeStyle='#fff';g.strokeText(o.n,o.c[0],o.c[1]);g.fillStyle='#14181b';g.fillText(o.n,o.c[0],o.c[1])}
+  if(txt&&o.k!=='d'){g.fillStyle=o.k==='r'?'#20262b':'#fff';g.font='700 15px system-ui,sans-serif';g.fillText(o.n,o.c[0],o.c[1])}}
+ for(const o of L)if(o.k==='d'){if(dim(o))continue;g.strokeStyle=o.e?'#c8ff4d':o.d?'#0b5d22':'#0b7a2f';g.lineWidth=o.e?Math.max(2.5,1.3/s):Math.max(3,1.8/s);g.stroke(o.p)}
+ const f=Math.min(60,Math.max(22,15/s));g.font='700 '+f+'px system-ui,sans-serif';
+ for(const q of Q){g.beginPath();g.arc(q[1],q[2],f*.72,0,7);g.fillStyle='#fff';g.fill();g.strokeStyle='#20262b';g.lineWidth=f*.06;g.stroke();g.fillStyle='#20262b';g.fillText(q[0],q[1],q[2]+f*.05)}
+ if(sel){g.strokeStyle='#000';g.lineWidth=Math.max(8,6/s);g.stroke(sel.p);g.strokeStyle='#0ff';g.lineWidth=Math.max(5,3/s);g.stroke(sel.p)}}
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);if(!r.width||!r.height)return;const ox=(w/2-x)/s,oy=(h/2-y)/s,first=!w;w=r.width;h=r.height;cv.width=w*d;cv.height=h*d;min=Math.min(w/(W*.97),h/(H*.96));if(first)all();else{x=w/2-ox*s;y=h/2-oy*s}ask()}
+function all(){s=min;x=(w-W*s)/2;y=(h-H*s)/2;ask()}
+function zoom(f,px=w/2,py=h/2){const n=Math.min(Math.max(s*f,min),4);x=px-(px-x)*n/s;y=py-(py-y)*n/s;s=n;ask()}
+function go(o){s=Math.max(s,1.1);x=w/2-o.c[0]*s;y=h/2-o.c[1]*s;show(o)}
+const el=(t,c,txt)=>{const e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e};
+function show(o){sel=o;const c=$('c');c.hidden=!o;c.replaceChildren();if(o){const a=el('span'),b=el('b',null,'Quadra '+o.q+', lote '+o.n),e=el('em',null,TIPOS[o.k][0]),z=el('button','x','×');
+ a.append(b,o.d?(o.a?o.a+'\u00a0m²':'Damha Fit II'):(o.e?'Estilo Urba':'Smart Urba')+', '+o.a.replace(',00','')+'\u00a0m²');e.style.background=TIPOS[o.k][1];z.ariaLabel='Fechar';z.onclick=()=>show(null);c.append(a,e,z);
+ if(o.d&&o.v){const v=el('div','v'),t=el('span'),sb=el('button','s','Simular');t.append('Valor ',el('strong',null,brl(o.v)));sb.onclick=()=>sim(o);v.append(t,sb);c.append(v)}}ask()}
+function msg(t){sel=null;const c=$('c');c.hidden=false;c.replaceChildren(t);ask()}
+// SIMULAÇÃO DAMHA FIT II
+const PARC=899,NP=36;let cur=null;
+function calc(){const o=cur,T0=o.v,dmax=Math.max(0,Math.min(30000,T0-160000)),dw=Math.max(0,parseFloat(($('dc').value||'0').replace(/\./g,'').replace(',','.'))||0),dc=Math.min(dw,dmax),V=T0-dc,ip=Math.max(0,+$('ip').value||0),ix=+$('ix').value,ato=V*.013,im=V*ip/100,ent=ato+im,sd=V-ent-PARC*NP;return{T0,dmax,dw,dc,V,ip,ix,ato,im,ent,sd}}
+function render(){const r=calc(),o=cur;$('sh').textContent='Quadra '+o.q+', lote '+o.n;$('ss').textContent='Damha Fit II · '+o.a+' m²';
+ $('sv').textContent=brl(r.T0);$('svf').textContent=brl(r.V);$('rvf').hidden=!r.dc;$('dn').textContent='Desconto máximo neste lote: '+brl(r.dmax)+(r.dw>r.dmax?'. O valor digitado passou do limite, então usei o máximo.':'');$('dn').style.color=r.dw>r.dmax?'#b3261e':'#5a646b';$('sa').textContent=brl(r.ato);$('il').textContent='Imobiliária ('+String(r.ip).replace('.',',')+'%)'+(r.ix>1?', '+r.ix+'x de '+brl(r.im/r.ix):'');$('si').textContent=brl(r.im);$('se').textContent=brl(r.ent)+' ('+String(+(1.3+r.ip).toFixed(2)).replace('.',',')+'%)';$('sd').textContent=brl(r.sd);
+ const T=[['Assinatura','Ato de '+brl(r.ato)+' para a Damha']];
+ T.push([r.ix>1?'Meses 1 a '+r.ix:'Mês 1',(r.ix>1?r.ix+' parcelas de '+brl(r.im/r.ix):brl(r.im))+' para a imobiliária']);
+ T.push(['Meses '+(r.ix+1)+' a '+(r.ix+NP),NP+' parcelas de '+brl(PARC)+' com correção pelo IPCA']);
+ T.push(['Mês '+(r.ix+NP+1),'Parcela 37: saldo devedor de '+brl(r.sd)+', mais a correção']);
+ $('tl').replaceChildren(...T.map(([a,b])=>{const li=el('li');li.append(el('span',null,a),el('span',null,b));return li}))}
+function sim(o){cur=o;$('ip').value=6;$('ix').value=1;$('dc').value='';render();$('sim').hidden=false;$('fe').focus()}
+['ip','ix','dc'].forEach(i=>$(i).addEventListener('input',()=>cur&&render()));
+$('fe').onclick=()=>{$('sim').hidden=true};$('sim').onclick=e=>{if(e.target===$('sim'))$('sim').hidden=true};
+addEventListener('keydown',e=>{if(e.key==='Escape')$('sim').hidden=true});
+$('cp').onclick=async()=>{const r=calc(),o=cur;const t=['Damha Fit II · Quadra '+o.q+', lote '+o.n+' ('+o.a+' m²)','Valor do lote: '+brl(r.T0),...(r.dc?['Desconto: '+brl(r.dc),'Valor com desconto: '+brl(r.V)]:[]),'','Entrada:','• Ato na assinatura (1,3%): '+brl(r.ato),'• Imobiliária ('+String(r.ip).replace('.',',')+'%): '+(r.ix>1?r.ix+'x de '+brl(r.im/r.ix):brl(r.im))+', a partir do mês seguinte','','Depois da entrada: 36x de '+brl(PARC)+', corrigidas pelo IPCA','Parcela 37 (saldo devedor): '+brl(r.sd)+', mais a correção','','Simulação ilustrativa, sujeita à aprovação.'].join('\n');
+ try{await navigator.clipboard.writeText(t);$('cp').textContent='Copiado'}catch(e){$('cp').textContent='Não foi possível copiar'}setTimeout(()=>$('cp').textContent='Copiar simulação',1800)};
+const PP=new Map();let mv=0,last=0;
+cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);if(!PP.size)mv=0;PP.set(e.pointerId,[e.clientX,e.clientY]);if(PP.size>1)mv=99});
+cv.addEventListener('pointermove',e=>{const p=PP.get(e.pointerId);if(!p)return;const r=cv.getBoundingClientRect(),n=[e.clientX,e.clientY];
+ if(PP.size===1){x+=n[0]-p[0];y+=n[1]-p[1];mv+=Math.hypot(n[0]-p[0],n[1]-p[1])}
+ else{const o=[...PP].find(v=>v[0]!==e.pointerId)[1],a=Math.hypot(p[0]-o[0],p[1]-o[1]),b=Math.hypot(n[0]-o[0],n[1]-o[1]);x+=(n[0]-p[0])/2;y+=(n[1]-p[1])/2;if(a>0)zoom(b/a,(n[0]+o[0])/2-r.left,(n[1]+o[1])/2-r.top)}
+ PP.set(e.pointerId,n);ask()});
+cv.addEventListener('pointerup',e=>{if(!PP.delete(e.pointerId)||PP.size||mv>8)return;const r=cv.getBoundingClientRect(),X=(e.clientX-r.left-x)/s,Y=(e.clientY-r.top-y)/s;g.setTransform(1,0,0,1,0,0);const o=L.find(o=>g.isPointInPath(o.p,X,Y));
+ if(e.timeStamp-last<300&&s<1)zoom(2.4,e.clientX-r.left,e.clientY-r.top);last=e.timeStamp;show(o||null)});
+cv.addEventListener('pointercancel',e=>PP.delete(e.pointerId));
+cv.addEventListener('wheel',e=>{e.preventDefault();const r=cv.getBoundingClientRect();zoom(Math.exp(-e.deltaY*.0016),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+$('zi').onclick=()=>zoom(1.6);$('zo').onclick=()=>zoom(1/1.6);$('zt').onclick=all;
+$('b').onsubmit=e=>{e.preventDefault();$('q').blur();const k=P0&&P0.find($('q').value.toUpperCase());const o=k&&L.find(o=>o.q===k.q&&o.n===k.n);o?go(o):msg(k?'Esse lote não está no mapa.':'Digite a quadra e o número, por exemplo '+P0.hint.split('ex.: ')[1]+'.')};
+$('bk').onclick=()=>{location.hash='inicio'};
+new ResizeObserver(size).observe(cv);
+const pic=u=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=u});
+function chips(){const P=P0,b=[];
+ if(P===PROJ.urba)b.push(...[['s','Smart Urba'],['e','Estilo Urba']].map(([k,t])=>{const n=el('button','p',t);n.id='p'+k;n.ariaPressed=String(pr===k);n.onclick=()=>{pr=pr===k?null:k;chips();$('p'+k).focus();ask()};return n}));
+ b.push(...P.kinds.map(k=>{const t=TIPOS[k],n=el('button'),z=el('i');n.id='t'+k;z.style.background=k==='v'?'#d81f26':COR[k]||(P===PROJ.damha?'linear-gradient(135deg,#d9622c 50%,#d6b532 50%)':pr==='e'?'#6c9977':pr==='s'?'#f1b98a':'linear-gradient(135deg,#f1b98a 50%,#6c9977 50%)');if(k==='d')z.style.boxShadow='0 0 0 3px '+(pr==='e'?'#c8ff4d':'#0b9a3b');n.append(z,t[2]+' '+L.filter(o=>o.k===k&&(!pr||pr===(o.e?'e':'s'))).length);n.ariaPressed=String(fil===k);n.onclick=()=>{fil=fil===k?null:k;chips();$('t'+k).focus();ask()};return n}));
+ $('f').replaceChildren(...b)}
+let tok=0;
+function openMap(id){const P=PROJ[id];$('sim').hidden=true;
+ P0=P;document.title=P.t+' · TeleCasa';$('tt').replaceChildren(P.t,el('small',null,''));$('q').value='';$('q').placeholder=P.hint;
+ pr=null;fil=null;sel=null;show(null);img=null;L=[];Q=[];W=P.W;H=P.H;w=0;$('f').replaceChildren();$('l').hidden=false;$('l').textContent='Carregando o mapa…';
+ const my=++tok;cache[id]??=Promise.all([TC.dados(id),pic(P.img)]);
+ cache[id].then(([d,i])=>{if(my!==tok)return;L=P.load(d);Q=d.Q||[];$('tt').lastChild.textContent=d.sub||'';img=i;chips();$('l').hidden=true;size()}).catch(e=>{delete cache[id];if(my===tok)$('l').textContent=e&&e.code==='permission-denied'?'Seu acesso a este empreendimento não está liberado ou já venceu.':'Não foi possível carregar o mapa. Atualize a página para tentar de novo.'})}
+const MAPA={openMap,reset:()=>{for(const k in cache)delete cache[k]}};
+// ----- LOGIN, INÍCIO E ADMINISTRAÇÃO -----
+const NOMES={damha:['Damha Fit II','Uberaba · metragem, valor e simulação de cada lote','damha.jpg'],urba:['Smart Urba e Estilo Urba','Uberaba · vendidos, disponíveis, reservados e em processo','mapa.jpg']};
+let ME=null;
+const vis=id=>['entrar','home','adm','app'].forEach(s=>$(s).hidden=s!==id);
+const dfmt=d=>d.toLocaleDateString('pt-BR');
+const fimDia=s=>{const [a,m,d]=s.split('-').map(Number);return new Date(a,m-1,d,23,59,59)};
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const valido=u=>u.admin||(u.ativo&&u.validade&&u.validade>new Date());
+const ERR={'auth/invalid-credential':'E-mail ou senha incorretos.','auth/wrong-password':'E-mail ou senha incorretos.','auth/user-not-found':'E-mail ou senha incorretos.','auth/too-many-requests':'Muitas tentativas. Espere alguns minutos e tente de novo.','auth/email-already-in-use':'Já existe um acesso com esse e-mail.','auth/invalid-email':'E-mail inválido.','auth/weak-password':'A senha precisa ter pelo menos 6 caracteres.','auth/network-request-failed':'Sem conexão. Verifique a internet.'};
+const em=e=>ERR[e&&e.code]||'Não deu certo. Tente de novo.';
+function route(){
+ if(!ME){vis('entrar');return}
+ const h=location.hash.slice(1);
+ if(h==='admin'&&ME.admin){vis('adm');listar();return}
+ if(PROJ[h]&&valido(ME)&&ME.projetos.includes(h)){vis('app');openMap(h);return}
+ vis('home');$('badm').hidden=!ME.admin;
+ const ok=valido(ME)&&ME.projetos.length;$('hok').hidden=!ok;$('bloq').hidden=!!ok;
+ if(!ok){$('bm').textContent=!ME.ativo?'Seu acesso está bloqueado.':ME.validade&&ME.validade<=new Date()?'Seu acesso venceu em '+dfmt(ME.validade)+'.':'Nenhum empreendimento foi liberado para você ainda.';return}
+ $('hn').textContent='Olá'+(ME.nome&&!ME.admin?', '+ME.nome.split(' ')[0]:'')+'. Escolha o empreendimento.';
+ $('hv').textContent=ME.admin?'Você é o administrador.':'Seu acesso vale até '+dfmt(ME.validade)+'.';
+ $('cards').replaceChildren(...ME.projetos.filter(p=>NOMES[p]).map(p=>{const a=el('a'),ph=el('div','ph'),t=el('div','t');a.href='#'+p;ph.style.backgroundImage='url('+NOMES[p][2]+')';t.append(el('b',null,NOMES[p][0]),el('span',null,NOMES[p][1]));a.append(ph,t);return a}));
+}
+addEventListener('hashchange',()=>{if(ME&&!ME.admin)TC.eu().then(u=>{ME=u;route()}).catch(route);else route()});
+$('fl').onsubmit=async e=>{e.preventDefault();$('lr').textContent='';$('lb').disabled=true;$('lb').textContent='Entrando…';
+ try{await TC.login($('le').value,$('ls').value)}catch(x){$('lr').textContent=em(x)}$('lb').disabled=false;$('lb').textContent='Entrar'};
+$('esq').onclick=async()=>{if(!$('le').value){$('lr').textContent='Digite seu e-mail acima e toque de novo em "Esqueci minha senha".';return}
+ try{await TC.reset($('le').value);$('lr').textContent='Se o e-mail tiver acesso, enviamos um link para criar uma nova senha.'}catch(x){$('lr').textContent=em(x)}};
+const sair=()=>{TC.sair();MAPA.reset();location.hash=''};
+$('bsair').onclick=sair;$('asair').onclick=sair;$('badm').onclick=()=>location.hash='admin';$('avol').onclick=()=>location.hash='inicio';
+// administração
+let US=[],ed=null;
+function form(u){ed=u||null;$('fh').textContent=u?'Editar acesso de '+u.nome:'Novo acesso';$('usv').textContent=u?'Salvar alterações':'Criar acesso';$('ucn').hidden=!u;$('usl').hidden=!!u;$('lat').hidden=!u;$('ue').disabled=!!u;
+ $('un').value=u?u.nome:'';$('ue').value=u?u.email:'';$('us').value='';$('uv').value=u&&u.validade?iso(u.validade):iso(new Date(Date.now()+30*864e5));
+ $('pd').checked=u?u.projetos.includes('damha'):true;$('pu').checked=u?u.projetos.includes('urba'):false;$('ua').checked=u?u.ativo:true;$('ur').textContent='';$('uo').textContent=''}
+document.querySelectorAll('#adm .qk button').forEach(b=>b.onclick=()=>{const base=ed&&ed.validade&&ed.validade>new Date()?ed.validade:new Date();$('uv').value=iso(new Date(base.getTime()+b.dataset.d*864e5))});
+$('ucn').onclick=()=>form(null);
+$('fu').onsubmit=async e=>{e.preventDefault();$('ur').textContent='';$('uo').textContent='';
+ const nome=$('un').value.trim(),email=$('ue').value.trim(),senha=$('us').value,proj=[...($('pd').checked?['damha']:[]),...($('pu').checked?['urba']:[])];
+ if(!nome)return $('ur').textContent='Digite o nome.';
+ if(!ed&&!/^\S+@\S+\.\S+$/.test(email))return $('ur').textContent='Digite um e-mail válido.';
+ if(!ed&&senha.length<6)return $('ur').textContent='A senha precisa ter pelo menos 6 caracteres.';
+ if(!$('uv').value)return $('ur').textContent='Escolha até quando o acesso vale.';
+ if(!proj.length)return $('ur').textContent='Marque pelo menos um empreendimento.';
+ const v=fimDia($('uv').value);$('usv').disabled=true;
+ try{if(ed){await TC.salvar(ed.uid,{nome,projetos:proj,validade:v,ativo:$('ua').checked});$('uo').textContent='Alterações salvas.'}
+  else{await TC.criar({nome,email,senha,projetos:proj,validade:v});$('uo').textContent='Acesso criado. Envie para '+nome.split(' ')[0]+': o link, o e-mail '+email+' e a senha que você escolheu.'}
+  const msg=$('uo').textContent;form(null);$('uo').textContent=msg;listar()}catch(x){$('ur').textContent=em(x)}$('usv').disabled=false};
+async function listar(){try{US=(await TC.usuarios()).sort((a,b)=>a.nome.localeCompare(b.nome))}catch(x){$('ul').replaceChildren(el('p','err',em(x)));return}
+ if(!US.length){$('ul').replaceChildren(el('p',null,'Nenhum acesso criado ainda.'));return}
+ $('ul').replaceChildren(...US.map(u=>{const r=el('div','u'),d=el('div'),st=!u.ativo?['Bloqueado','t-blo']:u.validade<=new Date()?['Vencido','t-ven']:['Ativo','t-ok'],b=el('button',null,'Editar');
+  d.append(el('b',null,u.nome),el('span',null,u.email+' · '+u.projetos.map(p=>NOMES[p]?NOMES[p][0]:p).join(' e ')+' · até '+(u.validade?dfmt(u.validade):'—')));b.onclick=()=>{form(u);$('fu').scrollIntoView({behavior:'smooth'})};r.append(d,el('span','tag '+st[1],st[0]),b);return r}))}
+$('fj').onchange=async()=>{const f=$('fj').files[0];$('fr').textContent='';$('fo').textContent='';if(!f)return;$('fjn').textContent=f.name;
+ try{const o=JSON.parse(await f.text()),p=o.lotes&&o.estilo&&o.status?'urba':o.lotes&&!o.estilo?'damha':null;if(!p)throw{code:'formato'};
+  await TC.subirDados(p,o);MAPA.reset();$('fo').textContent='Dados de '+NOMES[p][0]+' atualizados.'}catch(x){$('fr').textContent=x&&x.code==='formato'?'Esse arquivo não é de dados de mapa.':em(x)}$('fj').value=''};
+form(null);
+const start=()=>TC.onAuth(async u=>{if(!u){ME=null;route();return}try{ME=await TC.eu()}catch(x){ME={nome:'',projetos:[],ativo:false}}route()});
+window.TC?start():addEventListener('tc-pronto',start,{once:true});
+
+}
+</script></body></html>
