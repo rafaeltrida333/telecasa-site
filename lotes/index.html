@@ -330,7 +330,7 @@ function route(){
  if(!ok){$('bm').textContent=!ME.ativo?'Seu acesso está bloqueado.':ME.validade&&ME.validade<=new Date()?'Seu acesso venceu em '+dfmt(ME.validade)+'.':'Nenhum empreendimento foi liberado para você ainda.';return}
  $('hn').textContent='Olá'+(ME.nome&&!ME.admin?', '+ME.nome.split(' ')[0]:'')+'. Escolha o empreendimento.';
  $('hv').textContent=ME.admin?'Você é o administrador.':'Seu acesso vale até '+dfmt(ME.validade)+'.';
- $('cards').replaceChildren(...ME.projetos.filter(p=>NOMES[p]).map(p=>{const a=el('a'),ph=el('div','ph'),t=el('div','t');a.href='#'+p;ph.style.backgroundImage='url('+NOMES[p][2]+')';t.append(el('b',null,NOMES[p][0]),el('span',null,NOMES[p][1]));a.append(ph,t);return a}));
+ $('cards').replaceChildren(...ME.projetos.filter(p=>NOMES[p]).map(p=>{const a=el('a'),ph=el('div','ph'),t=el('div','t');a.href='#'+p;ph.style.backgroundImage='url('+NOMES[p][2]+')';t.append(el('b',null,NOMES[p][0]),el('span',null,NOMES[p][1]));a.append(ph,t);return a}),(()=>{const a=el('a'),ph=el('div','ph'),t=el('div','t');a.href='vitta/';ph.style.backgroundImage='url(vitta/img/chao_veredas.jpg)';t.append(el('b',null,'Apartamentos Vitta (3D)'),el('span',null,'Uberaba · Debran, Parque dos Buritis e Parque Veredas · disponibilidade e valores'));a.append(ph,t);return a})());
 }
 addEventListener('hashchange',()=>{if(ME&&!ME.admin)TC.eu().then(u=>{ME=u;route()}).catch(route);else route()});
 $('fl').onsubmit=async e=>{e.preventDefault();$('lr').textContent='';$('lb').disabled=true;$('lb').textContent='Entrando…';
