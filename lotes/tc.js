@@ -21,6 +21,7 @@ window.TC={
  async convites(){const q=await getDocs(collection(db,'convites'));return q.docs.map(d=>({codigo:d.id,...d.data(),validade:d.data().validade.toDate()})).filter(c=>!c.usado)},
  async convidar({nome,projetos,validade}){const codigo=novoCodigo();await setDoc(doc(db,'convites',codigo),{nome,projetos,validade:Timestamp.fromDate(validade),usado:false,criado:serverTimestamp()});return codigo},
  apagarConvite:c=>deleteDoc(doc(db,'convites',c)),
+ salvarConvite:(c,projetos)=>updateDoc(doc(db,'convites',c),{projetos}),
  // primeiro acesso: a pessoa cria o login com o código
  async ativar({codigo,email,senha}){
   codigo=codigo.trim().toUpperCase();
