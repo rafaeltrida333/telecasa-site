@@ -13,7 +13,7 @@ window.TC={
  login:(e,s)=>signInWithEmailAndPassword(auth,e.trim(),s),
  sair:()=>signOut(auth),
  reset:e=>sendPasswordResetEmail(auth,e.trim()),
- async eu(){const u=auth.currentUser;if(!u)return null;if(isAdmin(u))return{admin:true,nome:'Administrador',email:u.email,projetos:['damha','urba','elvira'],ativo:true,validade:null};
+ async eu(){const u=auth.currentUser;if(!u)return null;if(isAdmin(u))return{admin:true,nome:'Administrador',email:u.email,projetos:['damha','urba','elvira','vitta'],ativo:true,validade:null};
   const s=await getDoc(doc(db,'usuarios',u.uid));return s.exists()?toUser(u.uid,s.data()):{nome:'',email:u.email,projetos:[],ativo:false,validade:null}},
  async dados(p){const s=await getDoc(doc(db,'dados',p));if(!s.exists())throw{code:'sem-dados'};return JSON.parse(s.data().json)},
  async temDados(){const r={};for(const p of ['urba','elvira','damha']){try{const s=await getDoc(doc(db,'dados',p));r[p]=s.exists()?(s.data().atualizado?s.data().atualizado.toDate():true):false}catch(e){r[p]=false}}return r},

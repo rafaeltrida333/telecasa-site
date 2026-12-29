@@ -48,6 +48,14 @@ button{font:inherit;cursor:pointer}
 </style>
 </head>
 <body>
+<div id="gate" style="position:fixed;inset:0;z-index:99;background:#0f1418;color:#cfd8de;display:flex;align-items:center;justify-content:center;font:15px system-ui">Verificando acesso…</div>
+<script type="module">
+import '../tc.js';
+const volta=()=>location.replace('../');
+TC.onAuth(async u=>{if(!u)return volta();try{const me=await TC.eu();
+ const ok=me&&(me.admin||(me.ativo&&me.validade&&me.validade>new Date()&&me.projetos.includes('vitta')));
+ if(!ok)return volta();document.getElementById('gate').remove()}catch(e){volta()}});
+</script>
 <div id="home">
   <a href="../" style="color:#cfe3f3;font-size:13px;text-decoration:none">← Mapas de lotes TeleCasa</a>
   <h1>Apartamentos Vitta</h1>
