@@ -109,7 +109,8 @@ button,input,select{font:inherit;color:inherit}
 <div class="row2"><label class="fld">Nome da pessoa<input id="un" required></label><label class="fld">Acesso válido até<input id="uv" type="date" required></label></div>
 <p id="uem" style="color:var(--mut);margin:-6px 0 14px" hidden></p>
 <div class="qk"><button type="button" data-d="7">+7 dias</button><button type="button" data-d="30">+30 dias</button><button type="button" data-d="90">+90 dias</button><button type="button" data-d="365">+1 ano</button></div>
-<div class="chk" role="group" aria-label="Empreendimentos liberados"><label><input type="checkbox" id="pd"> Damha Fit II</label><label><input type="checkbox" id="pu"> Smart e Estilo Urba</label><label><input type="checkbox" id="pel"> Residencial Elvira</label><label><input type="checkbox" id="pvi"> Apartamentos Vitta (3D)</label><label id="lat" hidden><input type="checkbox" id="ua"> Acesso ativo</label></div>
+<div class="chk" role="group" aria-label="Empreendimentos liberados"><label><input type="checkbox" id="pd"> Damha Fit II</label><label><input type="checkbox" id="pu"> Smart e Estilo Urba</label><label><input type="checkbox" id="pel"> Residencial Elvira</label><label><input type="checkbox" id="pvi"> Apartamentos Vitta (3D)</label>
+      <label><input type="checkbox" id="pbi"> Apartamentos Bild (3D)</label><label id="lat" hidden><input type="checkbox" id="ua"> Acesso ativo</label></div>
 <div class="acts"><button class="btn" id="usv">Gerar código de acesso</button><button type="button" class="btn2" id="ucn" hidden>Cancelar edição</button></div>
 <p class="err" id="ur" role="alert"></p><p class="ok" id="uo" role="status"></p>
 </form>
@@ -311,7 +312,7 @@ function openMap(id){const P=PROJ[id];$('sim').hidden=true;$('tbw').hidden=true;
  cache[id].then(([d,i])=>{if(my!==tok)return;L=P.load(d);Q=d.Q||[];$('tt').lastChild.textContent=d.sub||'';img=i;chips();$('l').hidden=true;size()}).catch(e=>{delete cache[id];if(my===tok)$('l').textContent=e&&e.code==='permission-denied'?'Seu acesso a este empreendimento não está liberado ou já venceu.':e&&e.code==='sem-dados'?'Os dados deste mapa ainda não foram enviados. O administrador precisa enviar em Administrar acessos > Atualizar dados dos mapas.':'Não foi possível carregar o mapa. Atualize a página para tentar de novo.'})}
 const MAPA={openMap,reset:()=>{for(const k in cache)delete cache[k]}};
 // ----- LOGIN, INÍCIO E ADMINISTRAÇÃO -----
-const NOMES={vitta:['Apartamentos Vitta (3D)','Uberaba · Debran, Parque dos Buritis e Parque Veredas · disponibilidade e valores','vitta/img/chao_veredas.jpg'],damha:['Damha Fit II','Uberaba · metragem, valor e simulação de cada lote','damha.jpg'],urba:['Smart Urba e Estilo Urba','Uberaba · Urba · disponibilidade e valores de cada lote','mapa.jpg'],elvira:['Residencial Elvira','Uberaba · Urba · disponibilidade e valores de cada lote','elvira.jpg']};
+const NOMES={bild:['Apartamentos Bild (3D)','Uberaba · Évros, Hiali, Turpan, ÉP7O e Portën · disponibilidade e valores','bild/img/foto_hiali.jpg'],vitta:['Apartamentos Vitta (3D)','Uberaba · Debran, Parque dos Buritis e Parque Veredas · disponibilidade e valores','vitta/img/chao_veredas.jpg'],damha:['Damha Fit II','Uberaba · metragem, valor e simulação de cada lote','damha.jpg'],urba:['Smart Urba e Estilo Urba','Uberaba · Urba · disponibilidade e valores de cada lote','mapa.jpg'],elvira:['Residencial Elvira','Uberaba · Urba · disponibilidade e valores de cada lote','elvira.jpg']};
 let ME=null;
 const vis=id=>['entrar','home','adm','app'].forEach(s=>$(s).hidden=s!==id);
 const dfmt=d=>d.toLocaleDateString('pt-BR');
@@ -330,7 +331,7 @@ function route(){
  if(!ok){$('bm').textContent=!ME.ativo?'Seu acesso está bloqueado.':ME.validade&&ME.validade<=new Date()?'Seu acesso venceu em '+dfmt(ME.validade)+'.':'Nenhum empreendimento foi liberado para você ainda.';return}
  $('hn').textContent='Olá'+(ME.nome&&!ME.admin?', '+ME.nome.split(' ')[0]:'')+'. Escolha o empreendimento.';
  $('hv').textContent=ME.admin?'Você é o administrador.':'Seu acesso vale até '+dfmt(ME.validade)+'.';
- $('cards').replaceChildren(...ME.projetos.filter(p=>NOMES[p]).map(p=>{const a=el('a'),ph=el('div','ph'),t=el('div','t');a.href=p==='vitta'?'vitta/':'#'+p;ph.style.backgroundImage='url('+NOMES[p][2]+')';t.append(el('b',null,NOMES[p][0]),el('span',null,NOMES[p][1]));a.append(ph,t);return a}));
+ $('cards').replaceChildren(...ME.projetos.filter(p=>NOMES[p]).map(p=>{const a=el('a'),ph=el('div','ph'),t=el('div','t');a.href=(p==='vitta'||p==='bild')?p+'/':'#'+p;ph.style.backgroundImage='url('+NOMES[p][2]+')';t.append(el('b',null,NOMES[p][0]),el('span',null,NOMES[p][1]));a.append(ph,t);return a}));
 }
 addEventListener('hashchange',()=>{if(ME&&!ME.admin)TC.eu().then(u=>{ME=u;route()}).catch(route);else route()});
 $('fl').onsubmit=async e=>{e.preventDefault();$('lr').textContent='';$('lb').disabled=true;$('lb').textContent='Entrando…';
@@ -355,14 +356,14 @@ let US=[],ed=null;
 const LINK=location.origin+location.pathname;
 function form(u){ed=u||null;$('fh').textContent=u?'Editar acesso de '+u.nome:'Novo acesso';$('fhs').hidden=!!u;$('usv').textContent=u?'Salvar alterações':'Gerar código de acesso';$('ucn').hidden=!u;$('lat').hidden=!u;$('uem').hidden=!u;$('uem').textContent=u?'Login: '+u.email:'';
  $('un').value=u?u.nome:'';$('uv').value=u&&u.validade?iso(u.validade):iso(new Date(Date.now()+30*864e5));
- $('pd').checked=u?u.projetos.includes('damha'):true;$('pu').checked=u?u.projetos.includes('urba'):false;$('pel').checked=u?u.projetos.includes('elvira'):false;$('pvi').checked=u?u.projetos.includes('vitta'):false;$('ua').checked=u?u.ativo:true;$('ur').textContent='';$('uo').textContent='';if(u)$('cvb').hidden=true}
+ $('pd').checked=u?u.projetos.includes('damha'):true;$('pu').checked=u?u.projetos.includes('urba'):false;$('pel').checked=u?u.projetos.includes('elvira'):false;$('pvi').checked=u?u.projetos.includes('vitta'):false;$('pbi').checked=u?u.projetos.includes('bild'):false;$('ua').checked=u?u.ativo:true;$('ur').textContent='';$('uo').textContent='';if(u)$('cvb').hidden=true}
 document.querySelectorAll('#adm .qk button').forEach(b=>b.onclick=()=>{const base=ed&&ed.validade&&ed.validade>new Date()?ed.validade:new Date();$('uv').value=iso(new Date(base.getTime()+b.dataset.d*864e5))});
 $('ucn').onclick=()=>form(null);
 const msgConvite=(nome,cod,proj,v)=>'Olá, '+nome.split(' ')[0]+'! Seu acesso aos mapas da TeleCasa ('+proj.map(p=>NOMES[p][0]).join(' e ')+') está liberado até '+dfmt(v)+'.\n\n1. Abra: '+LINK+'#codigo='+cod+'\n2. Confira o código: '+cod+'\n3. Digite seu e-mail e crie a sua senha.\n\nDepois é só entrar com o seu e-mail e a sua senha.';
 function mostra(nome,cod,proj,v){$('cvb').hidden=false;$('cvc').textContent=cod;$('cvt').value=msgConvite(nome,cod,proj,v);$('cvwa').href='https://wa.me/?text='+encodeURIComponent($('cvt').value)}
 $('cvcp').onclick=async()=>{try{await navigator.clipboard.writeText($('cvt').value);$('cvcp').textContent='Copiado'}catch(e){$('cvt').select();$('cvcp').textContent='Selecione e copie'}setTimeout(()=>$('cvcp').textContent='Copiar mensagem',1800)};
 $('fu').onsubmit=async e=>{e.preventDefault();$('ur').textContent='';$('uo').textContent='';
- const nome=$('un').value.trim(),proj=[...($('pd').checked?['damha']:[]),...($('pu').checked?['urba']:[]),...($('pel').checked?['elvira']:[]),...($('pvi').checked?['vitta']:[])];
+ const nome=$('un').value.trim(),proj=[...($('pd').checked?['damha']:[]),...($('pu').checked?['urba']:[]),...($('pel').checked?['elvira']:[]),...($('pvi').checked?['vitta']:[]),...($('pbi').checked?['bild']:[])];
  if(!nome)return $('ur').textContent='Digite o nome.';
  if(!$('uv').value)return $('ur').textContent='Escolha até quando o acesso vale.';
  if(!proj.length)return $('ur').textContent='Marque pelo menos um empreendimento.';
