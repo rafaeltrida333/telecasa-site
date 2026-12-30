@@ -372,7 +372,7 @@ $('fu').onsubmit=async e=>{e.preventDefault();$('ur').textContent='';$('uo').tex
  try{if(ed){await TC.salvar(ed.uid,{nome,projetos:proj,validade:v,ativo:$('ua').checked});form(null);$('uo').textContent='Alterações salvas.';listar()}
   else{const cod=await TC.convidar({nome,projetos:proj,validade:v});form(null);mostra(nome,cod,proj,v);$('uo').textContent='Código criado. Envie a mensagem abaixo para '+nome.split(' ')[0]+'.';listar()}}catch(x){$('ur').textContent=em(x)}$('usv').disabled=false};
 const ORD=['damha','urba','elvira','vitta','bild'];
-function chips(proj,salva){const w=el('div','pjs');let cur=[...proj];
+function pjChips(proj,salva){const w=el('div','pjs');let cur=[...proj];
  for(const p of ORD){const b=el('button',cur.includes(p)?'on':null,NOMES[p][0]);b.type='button';
   b.onclick=async()=>{const nv=cur.includes(p)?cur.filter(x=>x!==p):[...cur,p];if(!nv.length){alert('Deixe pelo menos um empreendimento liberado.');return}
    w.querySelectorAll('button').forEach(x=>x.disabled=true);try{await salva(nv);cur=nv;b.classList.toggle('on',cur.includes(p))}catch(x){alert(em(x))}w.querySelectorAll('button').forEach(x=>x.disabled=false)};w.append(b)}
@@ -380,12 +380,12 @@ function chips(proj,salva){const w=el('div','pjs');let cur=[...proj];
 async function listar(){
  TC.temDados().then(r=>{const d=$('dst');d.replaceChildren(el('h3',null,'Situação dos mapas'),...['urba','elvira','damha'].map(p=>{const ok=r[p];return el('p',ok?'dok':'dno',NOMES[p][0]+': '+(ok?'dados enviados'+(ok instanceof Date?' em '+dfmt(ok):''):'FALTA ENVIAR OS DADOS (use "Atualizar dados dos mapas" no fim da página)'))}))});
  try{const cs=(await TC.convites()).sort((a,b)=>a.nome.localeCompare(b.nome));
-  $('cl').replaceChildren(...(cs.length?cs.map(c=>{const r=el('div','u'),d=el('div'),bm=el('button',null,'Ver mensagem'),bx=el('button',null,'Cancelar');d.append(el('b',null,c.nome+' · '+c.codigo),el('span',null,'Código ainda não usado · até '+dfmt(c.validade)),chips(c.projetos,async nv=>{await TC.salvarConvite(c.codigo,nv);c.projetos=nv}));
+  $('cl').replaceChildren(...(cs.length?cs.map(c=>{const r=el('div','u'),d=el('div'),bm=el('button',null,'Ver mensagem'),bx=el('button',null,'Cancelar');d.append(el('b',null,c.nome+' · '+c.codigo),el('span',null,'Código ainda não usado · até '+dfmt(c.validade)),pjChips(c.projetos,async nv=>{await TC.salvarConvite(c.codigo,nv);c.projetos=nv}));
    bm.onclick=()=>{mostra(c.nome,c.codigo,c.projetos,c.validade);$('cvb').scrollIntoView({behavior:'smooth',block:'center'})};bx.onclick=async()=>{bx.disabled=true;try{await TC.apagarConvite(c.codigo);listar()}catch(x){bx.disabled=false}};r.append(d,bm,bx);return r}):[el('p',null,'Nenhum código pendente.')]))}catch(x){$('cl').replaceChildren(el('p','err',em(x)))}
  try{US=(await TC.usuarios()).sort((a,b)=>a.nome.localeCompare(b.nome))}catch(x){$('ul').replaceChildren(el('p','err',em(x)));return}
  if(!US.length){$('ul').replaceChildren(el('p',null,'Ninguém ativou um código ainda.'));return}
  $('ul').replaceChildren(...US.map(u=>{const r=el('div','u'),d=el('div'),st=!u.ativo?['Bloqueado','t-blo']:u.validade<=new Date()?['Vencido','t-ven']:['Ativo','t-ok'],b=el('button',null,'Editar nome/validade');
-  d.append(el('b',null,u.nome),el('span',null,u.email+' · até '+(u.validade?dfmt(u.validade):'—')),chips(u.projetos,async nv=>{await TC.salvar(u.uid,{nome:u.nome,projetos:nv,validade:u.validade||new Date(Date.now()+30*864e5),ativo:u.ativo});u.projetos=nv}));b.onclick=()=>{form(u);$('fu').scrollIntoView({behavior:'smooth'})};r.append(d,el('span','tag '+st[1],st[0]),b);return r}))}
+  d.append(el('b',null,u.nome),el('span',null,u.email+' · até '+(u.validade?dfmt(u.validade):'—')),pjChips(u.projetos,async nv=>{await TC.salvar(u.uid,{nome:u.nome,projetos:nv,validade:u.validade||new Date(Date.now()+30*864e5),ativo:u.ativo});u.projetos=nv}));b.onclick=()=>{form(u);$('fu').scrollIntoView({behavior:'smooth'})};r.append(d,el('span','tag '+st[1],st[0]),b);return r}))}
 $('fj').onchange=async()=>{const f=$('fj').files[0];$('fr').textContent='';$('fo').textContent='';if(!f)return;$('fjn').textContent=f.name;
  try{const o=JSON.parse(await f.text()),p=NOMES[o.p]?o.p:o.lotes&&o.estilo&&o.status?'urba':o.lotes&&!o.estilo?'damha':null;if(!p)throw{code:'formato'};
   await TC.subirDados(p,o);MAPA.reset();$('fo').textContent='Dados de '+NOMES[p][0]+' atualizados.';listar()}catch(x){$('fr').textContent=x&&x.code==='formato'?'Esse arquivo não é de dados de mapa.':em(x)}$('fj').value=''};
