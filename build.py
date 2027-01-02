@@ -427,6 +427,24 @@ def page_lista(imoveis, titulo="Imóveis", path="imoveis/", preset=None):
     return layout(f'{titulo} em {CFG["cidade"]} | {CFG["nome"]}', body, path=path)
 
 
+def lead_form(i, msg):
+    """Cadastro de interesse no imóvel: vai direto para o CRM (lead do corretor que captou, com aviso ao gerente).
+    Se o CRM não responder, o script abre o WhatsApp com os mesmos dados."""
+    api = CFG.get("crm_api", "")
+    if not api:
+        return ""
+    return f'''<form class="lform" data-api="{E(api)}" data-imovel="{E(i.get("id"))}" data-codigo="{E(i["codigo"])}" data-wa="{E(CFG["whatsapp"])}" data-assunto="{E(msg)}">
+        <label class="fld"><span>Nome *</span><input name="nome" autocomplete="name" required maxlength="80"></label>
+        <label class="fld"><span>Telefone / WhatsApp *</span><input name="tel" type="tel" inputmode="tel" autocomplete="tel" required maxlength="20" placeholder="(34) 99999-9999"></label>
+        <label class="fld"><span>E-mail</span><input name="email" type="email" autocomplete="email" maxlength="120"></label>
+        <label class="fld"><span>Mensagem</span><textarea name="msg" rows="3" maxlength="1000">Tenho interesse neste imóvel ({E(i["codigo"])}). Gostaria de mais informações.</textarea></label>
+        <label class="hp" aria-hidden="true">Não preencha<input name="hp" tabindex="-1" autocomplete="off"></label>
+        <button class="btn pri wide" type="submit">Quero ser contatado</button>
+        <p class="small lmsg" role="status" aria-live="polite"></p>
+        <p class="small">Seus dados vão só para a equipe da Telecasa, para falar sobre este imóvel. <a href="{BASE}privacidade/">Privacidade</a></p>
+      </form>'''
+
+
 def page_imovel(i):
     c = CFG
     fotos = i["fotos"]
@@ -461,8 +479,10 @@ def page_imovel(i):
       {f'<h2>Características</h2><ul class="feat">{"".join(f"<li>{E(x)}</li>" for x in car)}</ul>' if car else ''}
       {f'<h2>Custos mensais e anuais</h2><ul class="specs">{"".join(f"<li><span>{E(k)}</span><b>{E(v)}</b></li>" for k, v in custos)}</ul>' if custos else ''}
     </div>
-    <aside class="contact"><h2>Gostou deste imóvel?</h2><p>Fale com a Telecasa e agende uma visita.</p>
-      <a class="btn pri wide" href="{E(wa(msg))}" target="_blank" rel="noopener">{ICON["wa"]} Chamar no WhatsApp</a>
+    <aside class="contact"><h2>Gostou deste imóvel?</h2><p>Deixe seu contato que um corretor da Telecasa fala com você e agenda uma visita.</p>
+      {lead_form(i, msg)}
+      <p class="ou">ou fale agora</p>
+      <a class="btn wide" href="{E(wa(msg))}" target="_blank" rel="noopener">{ICON["wa"]} Chamar no WhatsApp</a>
       <a class="btn wide" href="tel:+{E(c["fone_fixo_digits"])}">{ICON["tel"]} Ligar {E(c["fone_fixo"])}</a>
       {f'<p class="small">Corretor responsável: {E(i.get("corretor"))}</p>' if i.get("corretor") not in (None, "", "Telecasa") else ''}
       <p class="small">CRECI {E(c["creci"])}</p></aside>
@@ -525,7 +545,7 @@ def static_pages():
 </div></section>''', path="quem-somos/")
     pages["politica-de-privacidade"] = layout(f'Política de privacidade | {c["nome"]}', f'''<section class="sec"><div class="wrap narrow">
   <h1 class="pt">Política de privacidade</h1>
-  <p>Este site não usa cadastro, não guarda dados pessoais e não usa cookies de rastreamento. Os formulários apenas abrem o WhatsApp com a mensagem que você escreveu; nada é enviado antes de você confirmar no aplicativo.</p>
+  <p>Este site não usa cookies de rastreamento. Na página de cada imóvel, o formulário "Quero ser contatado" envia seu nome, telefone, e-mail e mensagem para o sistema interno da Telecasa, para que um corretor fale com você sobre aquele imóvel. Os outros formulários apenas abrem o WhatsApp com a mensagem que você escreveu; nada é enviado antes de você confirmar no aplicativo.</p>
   <p>Os dados que você nos enviar pelo WhatsApp ou telefone são usados só para o atendimento sobre imóveis, conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018). Para pedir a exclusão dos seus dados, fale com a gente pelos contatos do rodapé.</p>
 </div></section>''', path="politica-de-privacidade/")
     pages["corretores"] = layout(f'Corretores | {c["nome"]}', f'''<section class="sec"><div class="wrap narrow">

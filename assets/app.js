@@ -75,6 +75,40 @@
     if (th.length) th[0].setAttribute("aria-current", "true");
   }
 
+  // Cadastro de interesse no imóvel: envia ao CRM (lead do corretor que captou + aviso ao gerente).
+  // Se o CRM estiver fora do ar, abre o WhatsApp com os mesmos dados para o cliente não se perder.
+  const t0 = Date.now();
+  for (const f of document.querySelectorAll(".lform")) {
+    const out = $(".lmsg", f), btn = $("button[type=submit]", f);
+    const say = (t, cls) => { out.textContent = t; out.className = "small lmsg " + (cls || "") };
+    const zap = () => {
+      const lines = [f.dataset.assunto];
+      for (const k of ["nome", "tel", "email", "msg"]) { const v = f.elements[k].value.trim(); if (v) lines.push(v) }
+      window.open("https://wa.me/" + f.dataset.wa + "?text=" + encodeURIComponent(lines.join("\n")), "_blank", "noopener");
+    };
+    f.addEventListener("submit", async e => {
+      e.preventDefault();
+      const v = k => f.elements[k].value.trim();
+      const dg = v("tel").replace(/\D/g, "").replace(/^55(?=\d{10,11}$)/, "");
+      if (dg.length < 10 || dg.length > 11) { say("Informe o telefone com DDD, por exemplo (34) 99999-9999.", "err"); f.elements.tel.focus(); return }
+      btn.disabled = true; say("Enviando...");
+      try {
+        const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 15000);
+        const r = await fetch(f.dataset.api, { method: "POST", headers: { "Content-Type": "application/json" }, signal: ctl.signal,
+          body: JSON.stringify({ imovel: f.dataset.imovel, codigo: f.dataset.codigo, nome: v("nome"), tel: v("tel"), email: v("email"), msg: v("msg"), hp: v("hp"), ms: Date.now() - t0 }) });
+        clearTimeout(tm);
+        const j = await r.json().catch(() => ({}));
+        if (r.ok && j.ok) { f.classList.add("done"); say("Recebemos seu contato! Um corretor da Telecasa vai falar com você em breve.", "ok"); return }
+        if (r.status === 400 && j.msg) { say(j.msg, "err"); btn.disabled = false; return }
+        throw new Error(j.msg || "HTTP " + r.status);
+      } catch (err) {
+        btn.disabled = false;
+        say("Não conseguimos enviar agora. Abrimos o WhatsApp com seus dados para você mandar direto para nós.", "err");
+        zap();
+      }
+    });
+  }
+
   // Formulários que abrem o WhatsApp com a mensagem pronta
   for (const w of document.querySelectorAll(".wform")) {
     w.addEventListener("submit", e => {
